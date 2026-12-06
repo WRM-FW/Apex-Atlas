@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <title>ApexAtlas — Concept C: Map pin</title>
-  <!-- Map pin for Atlas: a magenta location pin whose head contains a
-       white right-angle track corner line. -->
-  <rect width="64" height="64" fill="#101018"/>
-  <path d="M32 5 C43 5 50 13 50 23 C50 36 32 57 32 57 C32 57 14 36 14 23 C14 13 21 5 32 5 Z" fill="#e51073"/>
-  <path d="M23 16 V24 Q23 30 29 30 H40" fill="none" stroke="#f7f4f1" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
