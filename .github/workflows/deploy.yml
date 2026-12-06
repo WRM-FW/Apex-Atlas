@@ -16,46 +16,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # 发布前的质量闸门：路径规则 + 数据一致性。
-  # 仓库还没有站点文件时（例如刚建好的空骨架）整个流水线会跳过，保持绿色。
+  # 发布前的质量闸门：TypeScript 类型检查 + Vite 生产构建。
   check:
     runs-on: ubuntu-latest
-    outputs:
-      site: ${{ steps.detect.outputs.site }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Detect site files
-        id: detect
-        run: |
-          if [ -f index.html ] && [ -d data ]; then
-            echo "site=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "site=false" >> "$GITHUB_OUTPUT"
-            echo "No site files in this commit - pipeline will skip."
-          fi
-
-      - if: steps.detect.outputs.site == 'true'
-        uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.11'
+          node-version: 22
+          cache: npm
 
-      - if: steps.detect.outputs.site == 'true'
-        name: Validate site (relative paths, data, assets)
-        run: python tools/check_site.py .
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck and build
+        run: npm run build
 
   build:
     needs: check
-    if: needs.check.outputs.site == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Assemble static bundle
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install and build
         run: |
-          mkdir dist
-          cp index.html dist/
-          cp -r css js data assets dist/
+          npm ci
+          npm run build
           echo "ApexAtlas · $(find dist -type f | wc -l) files, $(du -sh dist | cut -f1)"
 
       - uses: actions/configure-pages@v5
@@ -65,7 +57,6 @@ jobs:
           path: dist
 
   # 部署只在合并后进行：Pull Request 不运行这个任务（人工审核闸门）。
-  # 万一从其他分支手动触发，也用 preview 模式，绝不写生产地址。
   deploy:
     needs: build
     if: github.event_name != 'pull_request' && needs.build.result == 'success'
