@@ -1,1 +1,187 @@
-aW1wb3J0IHsgQ2hlY2tib3ggYXMgQ2hlY2tib3hDb250cm9sIH0gZnJvbSAnQHVpLXNkay9yZWFjdC9jaGVja2JveCcKaW1wb3J0IHsgdXNlSWQsIHVzZVJlZiwgdHlwZSBSZWFjdE5vZGUgfSBmcm9tICdyZWFjdCcKCmltcG9ydCB7IHJvdW5kUmVjdCwgc2NhbGVPcHRpY3MgfSBmcm9tICcuL2dsYXNzL2RyYXcnCmltcG9ydCB7IFBSRVNTLCBwcmVzc2VkTGVucywgc2F0dXJhdGUsIHNsaWRlck9wdGljcywgc3RlcFNwcmluZywgdHlwZSBTcHJpbmcgfSBmcm9tICcuL2dsYXNzL3BoeXNpY3MnCmltcG9ydCB0eXBlIHsgR2xhc3NUb2tlbnMgfSBmcm9tICcuL2dsYXNzL3Rva2VucycKaW1wb3J0IHsgdXNlR2xhc3NDYW52YXMgfSBmcm9tICcuL2dsYXNzL3VzZUdsYXNzQ2FudmFzJwppbXBvcnQgeyBmb2N1c1JpbmcsIHVzZVN5bmNlZFN0YXRlLCB0eXBlIFRoZW1lIH0gZnJvbSAnLi9zaGFyZWQnCgpleHBvcnQgdHlwZSBDaGVja2JveFByb3BzID0gewogIGNoZWNrZWQ/OiBib29sZWFuCiAgb25DaGFuZ2U/OiAoY2hlY2tlZDogYm9vbGVhbikgPT4gdm9pZAogIGxhYmVsPzogc3RyaW5nCiAgZGVzY3JpcHRpb24/OiBzdHJpbmcKICB0aGVtZT86IFRoZW1lCiAgLyoqIENvbG91ciBvZiB0aGUgYm94IHdoaWxlIGNoZWNrZWQ6IGEgaGV4LCByZ2IoKSBvciBuYW1lZCBjb2xvdXIsIG5vdCBhIENTUyB2YXJpYWJsZS4gRGVmYXVsdHMgdG8gdGhlIGtpdCdzIGJsdWUuICovCiAgY29sb3I/OiBzdHJpbmcKICBzaGFwZT86ICdyb3VuZGVkJyB8ICdjaXJjbGUnCiAgc2l6ZT86ICdzbScgfCAnbWQnIHwgJ2xnJwogIGRpc2FibGVkPzogYm9vbGVhbgogIC8qKiBTdWJtaXRzIHdpdGggdGhlIGZvcm0gYXJvdW5kIGl0IHVuZGVyIHRoaXMgbmFtZSB3aGlsZSBjaGVja2VkLiAqLwogIG5hbWU/OiBzdHJpbmcKICAvKiogTGVucyBzd2VsbCB3aGlsZSBwcmVzc2VkLiAqLwogIHN3ZWxsPzogbnVtYmVyCn0KCmNvbnN0IGJveFNpemVzID0geyBzbTogMTgsIG1kOiAyMiwgbGc6IDI4IH0KLy8gQSAxMDAtdW5pdCBnbGFzcyBjYXAgb3ZlciBhIHJlY2Vzc2VkIGJveC4KY29uc3QgQk9YID0gMTAwCmNvbnN0IE1BUkdJTiA9IHsgeDogNDAsIHRvcDogNDAsIGJvdHRvbTogMTIwIH0KLy8gVGhlIGNhcCBvdmVyaGFuZ3MgdGhlIGJveCBhbmQgYmVuZHMgaXQgYXQgcmVzdCB0b28sIHNvIHRoZSBnbGFzcyBhbHdheXMgcmVhZHMgYXMgZ2xhc3MuCmNvbnN0IENBUCA9IDEuMgpjb25zdCBSRVNUX0JFTkQgPSAwLjU1CgovKiogU2hhcmVkIGJ5IENoZWNrYm94IGFuZCBSYWRpb0dyb3VwOiBhIGdsYXNzIGNhcCBvdmVyIGEgcmVjZXNzZWQgYm94IHdob3NlIG1hcmsgZHJhd3MgYmVuZWF0aCBpdC4gKi8KZXhwb3J0IGZ1bmN0aW9uIHVzZUdsYXNzQ2FwKHsKICBib3gsCiAgcmFkaXVzLAogIG9uLAogIHByZXNzZWQsCiAgc3dlbGwsCiAgY29sb3IsCiAgZHJhd01hcmssCn06IHsKICBib3g6IG51bWJlcgogIHJhZGl1czogbnVtYmVyCiAgb246IGJvb2xlYW4KICBwcmVzc2VkOiAoKSA9PiBib29sZWFuCiAgc3dlbGw6IG51bWJlcgogIGNvbG9yPzogc3RyaW5nCiAgZHJhd01hcms6IChjdHg6IENhbnZhc1JlbmRlcmluZ0NvbnRleHQyRCwgcHJvZ3Jlc3M6IG51bWJlciwgY3g6IG51bWJlciwgY3k6IG51bWJlciwgYm94OiBudW1iZXIsIHRva2VuczogR2xhc3NUb2tlbnMpID0+IHZvaWQKfSkgewogIGNvbnN0IHVuaXQgPSBib3ggLyBCT1gKICBjb25zdCBzaW0gPSB1c2VSZWYoeyBmaWxsOiB7IHg6IG9uID8gMSA6IDAsIHY6IDAgfSBhcyBTcHJpbmcsIHByZXNzOiB7IHg6IDAsIHY6IDAgfSBhcyBTcHJpbmcgfSkKICBjb25zdCBzaXplID0geyB3aWR0aDogKEJPWCArIE1BUkdJTi54ICogMikgKiB1bml0LCBoZWlnaHQ6IChCT1ggKyBNQVJHSU4udG9wICsgTUFSR0lOLmJvdHRvbSkgKiB1bml0IH0KCiAgY29uc3QgeyBjYW52YXNSZWYgfSA9IHVzZUdsYXNzQ2FudmFzKHsKICAgIC4uLnNpemUsCiAgICB1bml0LAogICAgY3Vyc29yTGlnaHQ6IHRydWUsCiAgICBzdGVwKGR0LCByZWR1Y2VkKSB7CiAgICAgIGNvbnN0IHMgPSBzaW0uY3VycmVudAogICAgICBpZiAocmVkdWNlZCkgewogICAgICAgIHMuZmlsbCA9IHsgeDogb24gPyAxIDogMCwgdjogMCB9CiAgICAgICAgcy5wcmVzcyA9IHsgeDogcHJlc3NlZCgpID8gMSA6IDAsIHY6IDAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgICB9CiAgICAgIGNvbnN0IGEgPSBzdGVwU3ByaW5nKHMuZmlsbCwgb24gPyAxIDogMCwgMTgsIDEsIGR0KQogICAgICBjb25zdCBiID0gc3RlcFNwcmluZyhzLnByZXNzLCBwcmVzc2VkKCkgPyAxIDogMCwgUFJFU1Mub21lZ2EsIFBSRVNTLnpldGEsIGR0KQogICAgICByZXR1cm4gYSB8fCBiCiAgICB9LAogICAgZHJhdyhiZywgX2ZnLCB0b2tlbnMpIHsKICAgICAgY29uc3QgcyA9IHNpbS5jdXJyZW50CiAgICAgIGNvbnN0IHggPSBNQVJHSU4ueCAqIHVuaXQKICAgICAgY29uc3QgeSA9IE1BUkdJTi50b3AgKiB1bml0CiAgICAgIGNvbnN0IHIgPSAocmFkaXVzIC8gQk9YKSAqIGJveAogICAgICAvLyBSZWNlc3NlZCBib3gsIGFjY2VudCBmaWxsLCB0aGVuIHRoZSBtYXJrIOKAlCBhbGwgYmVuZWF0aCB0aGUgZ2xhc3MuCiAgICAgIHJvdW5kUmVjdChiZywgeCwgeSwgYm94LCBib3gsIHIpCiAgICAgIGJnLmZpbGxTdHlsZSA9IHRva2Vucy53ZWxsCiAgICAgIGJnLmZpbGwoKQogICAgICBjb25zdCBwID0gc2F0dXJhdGUocy5maWxsLngpCiAgICAgIGlmIChwID4gMCkgewogICAgICAgIGJnLnNhdmUoKQogICAgICAgIGJnLmdsb2JhbEFscGhhID0gcAogICAgICAgIHJvdW5kUmVjdChiZywgeCwgeSwgYm94LCBib3gsIHIpCiAgICAgICAgYmcuZmlsbFN0eWxlID0gY29sb3IgPz8gdG9rZW5zLmFjY2VudAogICAgICAgIGJnLmZpbGwoKQogICAgICAgIGRyYXdNYXJrKGJnLCBwLCB4ICsgYm94IC8gMiwgeSArIGJveCAvIDIsIGJveCwgdG9rZW5zKQogICAgICAgIGJnLnJlc3RvcmUoKQogICAgICB9CiAgICAgIGNvbnN0IHNjYWxlZCA9IHNjYWxlT3B0aWNzKHNsaWRlck9wdGljcywgKEJPWCAqIENBUCAqIHN3ZWxsKSAvIDEyMCkKICAgICAgY29uc3QgbyA9IHsgLi4uc2NhbGVkLCByZXN0UmVmcmFjdGlvbjogc2NhbGVkLnJlZnJhY3Rpb24gKiBSRVNUX0JFTkQsIGNvcm5lclJhZGl1czogcmFkaXVzICogQ0FQICogc3dlbGwgfQogICAgICBjb25zdCBsZW5zID0gcHJlc3NlZExlbnMocy5wcmVzcy54LCB7IHc6IEJPWCAqIENBUCwgaDogQk9YICogQ0FQIH0sIHsgdzogQk9YICogQ0FQICogc3dlbGwsIGg6IEJPWCAqIENBUCAqIHN3ZWxsIH0sIDAsIG8pCiAgICAgIGxlbnMucmFkaXVzID0gcmFkaXVzICogKGxlbnMuaHkgLyAoQk9YIC8gMikpCiAgICAgIHJldHVybiB7IC4uLmxlbnMsIHg6IE1BUkdJTi54ICsgQk9YIC8gMiwgeTogTUFSR0lOLnRvcCArIEJPWCAvIDIsIHN0cmV0Y2hYOiAxLCBzdHJldGNoWTogMSwgc2hpZnRYOiAwIH0KICAgIH0sCiAgfSkKCiAgY29uc3QgY2FudmFzOiBSZWFjdE5vZGUgPSAoCiAgICA8Y2FudmFzCiAgICAgIHJlZj17Y2FudmFzUmVmfQogICAgICBhcmlhLWhpZGRlbj0idHJ1ZSIKICAgICAgY2xhc3NOYW1lPSJwb2ludGVyLWV2ZW50cy1ub25lIGFic29sdXRlIgogICAgICBzdHlsZT17eyBsZWZ0OiAtTUFSR0lOLnggKiB1bml0LCB0b3A6IC1NQVJHSU4udG9wICogdW5pdCwgLi4uc2l6ZSB9fQogICAgLz4KICApCiAgcmV0dXJuIGNhbnZhcwp9CgpleHBvcnQgZnVuY3Rpb24gQ2hlY2tib3goewogIGNoZWNrZWQgPSB0cnVlLAogIG9uQ2hhbmdlLAogIGxhYmVsID0gJ1JlbWVtYmVyIHRoaXMgZGV2aWNlJywKICBkZXNjcmlwdGlvbiwKICB0aGVtZSwKICBjb2xvciwKICBzaGFwZSA9ICdyb3VuZGVkJywKICBzaXplID0gJ21kJywKICBkaXNhYmxlZCA9IGZhbHNlLAogIG5hbWUsCiAgc3dlbGwgPSAxLjE4LAp9OiBDaGVja2JveFByb3BzKSB7CiAgY29uc3QgaWQgPSB1c2VJZCgpCiAgY29uc3QgW29uLCBzZXRPbl0gPSB1c2VTeW5jZWRTdGF0ZShjaGVja2VkLCBvbkNoYW5nZSkKICBjb25zdCBib3ggPSBib3hTaXplc1tzaXplXQogIGNvbnN0IHByZXNzZWRSZWYgPSB1c2VSZWYoZmFsc2UpCiAgY29uc3QgY2FudmFzID0gdXNlR2xhc3NDYXAoewogICAgYm94LAogICAgcmFkaXVzOiBzaGFwZSA9PT0gJ2NpcmNsZScgPyBCT1ggLyAyIDogMzAsCiAgICBvbiwKICAgIHByZXNzZWQ6ICgpID0+IHByZXNzZWRSZWYuY3VycmVudCwKICAgIHN3ZWxsLAogICAgY29sb3IsCiAgICBkcmF3TWFyayhjdHgsIHByb2dyZXNzLCBjeCwgY3ksIGIpIHsKICAgICAgaWYgKHByb2dyZXNzIDw9IDAuMDIpIHJldHVybgogICAgICAvLyBUaGUgY2hlY2sgc3Ryb2tlIGRyYXdzIGl0c2VsZiBpbiBhcyB0aGUgZmlsbCBhcnJpdmVzLgogICAgICBjb25zdCBwdHMgPSBbCiAgICAgICAgWy0wLjI3LCAwLjAyXSwKICAgICAgICBbLTAuMDgsIDAuMl0sCiAgICAgICAgWzAuMjksIC0wLjJdLAogICAgICBdLm1hcCgoW3B4LCBweV0pID0+IFtjeCArIHB4ICogYiwgY3kgKyBweSAqIGJdKQogICAgICBjb25zdCBsMSA9IE1hdGguaHlwb3QocHRzWzFdWzBdIC0gcHRzWzBdWzBdLCBwdHNbMV1bMV0gLSBwdHNbMF1bMV0pCiAgICAgIGNvbnN0IGwyID0gTWF0aC5oeXBvdChwdHNbMl1bMF0gLSBwdHNbMV1bMF0sIHB0c1syXVsxXSAtIHB0c1sxXVsxXSkKICAgICAgY3R4LnNhdmUoKQogICAgICBjdHguc3Ryb2tlU3R5bGUgPSAnI2ZmZmZmZicKICAgICAgY3R4LmxpbmVXaWR0aCA9IGIgKiAwLjEzCiAgICAgIGN0eC5saW5lQ2FwID0gJ3JvdW5kJwogICAgICBjdHgubGluZUpvaW4gPSAncm91bmQnCiAgICAgIGN0eC5zZXRMaW5lRGFzaChbbDEgKyBsMiwgbDEgKyBsMl0pCiAgICAgIGN0eC5saW5lRGFzaE9mZnNldCA9IChsMSArIGwyKSAqICgxIC0gcHJvZ3Jlc3MpCiAgICAgIGN0eC5iZWdpblBhdGgoKQogICAgICBjdHgubW92ZVRvKHB0c1swXVswXSwgcHRzWzBdWzFdKQogICAgICBjdHgubGluZVRvKHB0c1sxXVswXSwgcHRzWzFdWzFdKQogICAgICBjdHgubGluZVRvKHB0c1syXVswXSwgcHRzWzJdWzFdKQogICAgICBjdHguc3Ryb2tlKCkKICAgICAgY3R4LnJlc3RvcmUoKQogICAgfSwKICB9KQoKICByZXR1cm4gKAogICAgPGRpdiBkYXRhLXRoZW1lPXt0aGVtZX0gY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBpdGVtcy1zdGFydCBnYXAtMyI+CiAgICAgIDxDaGVja2JveENvbnRyb2wKICAgICAgICBpZD17aWR9CiAgICAgICAgY2hlY2tlZD17b259CiAgICAgICAgb25DaGVja2VkQ2hhbmdlPXsobmV4dCkgPT4gc2V0T24obmV4dCA9PT0gdHJ1ZSl9CiAgICAgICAgZGlzYWJsZWQ9e2Rpc2FibGVkfQogICAgICAgIG5hbWU9e25hbWV9CiAgICAgICAgb25Qb2ludGVyRG93bj17KCkgPT4gKHByZXNzZWRSZWYuY3VycmVudCA9IHRydWUpfQogICAgICAgIG9uUG9pbnRlclVwPXsoKSA9PiAocHJlc3NlZFJlZi5jdXJyZW50ID0gZmFsc2UpfQogICAgICAgIG9uUG9pbnRlckxlYXZlPXsoKSA9PiAocHJlc3NlZFJlZi5jdXJyZW50ID0gZmFsc2UpfQogICAgICAgIG9uUG9pbnRlckNhbmNlbD17KCkgPT4gKHByZXNzZWRSZWYuY3VycmVudCA9IGZhbHNlKX0KICAgICAgICBjbGFzc05hbWU9e2ByZWxhdGl2ZSBzaHJpbmstMCBjdXJzb3ItcG9pbnRlciBkaXNhYmxlZDpjdXJzb3Itbm90LWFsbG93ZWQgZGlzYWJsZWQ6b3BhY2l0eS00MCAke2ZvY3VzUmluZ31gfQogICAgICAgIHN0eWxlPXt7IHdpZHRoOiBib3gsIGhlaWdodDogYm94LCBib3JkZXJSYWRpdXM6IHNoYXBlID09PSAnY2lyY2xlJyA/IGJveCAvIDIgOiBib3ggKiAwLjMgfX0KICAgICAgPgogICAgICAgIHtjYW52YXN9CiAgICAgIDwvQ2hlY2tib3hDb250cm9sPgogICAgICB7bGFiZWwgJiYgKAogICAgICAgIDxsYWJlbCBodG1sRm9yPXtpZH0gY2xhc3NOYW1lPSJyZWxhdGl2ZSBmbGV4IGN1cnNvci1wb2ludGVyIGZsZXgtY29sIGp1c3RpZnktY2VudGVyIHNlbGVjdC1ub25lIiBzdHlsZT17eyBtaW5IZWlnaHQ6IGJveCB9fT4KICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTNweF0gbGVhZGluZy01IGZvbnQtbWVkaXVtIHRleHQtbmV1dHJhbC05MDAgZGFyazp0ZXh0LXdoaXRlIj57bGFiZWx9PC9zcGFuPgogICAgICAgICAge2Rlc2NyaXB0aW9uICYmIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTJweF0gdGV4dC1uZXV0cmFsLTUwMCI+e2Rlc2NyaXB0aW9ufTwvc3Bhbj59CiAgICAgICAgPC9sYWJlbD4KICAgICAgKX0KICAgIDwvZGl2PgogICkKfQoKZXhwb3J0IGRlZmF1bHQgQ2hlY2tib3gK
+import { Checkbox as CheckboxControl } from '@ui-sdk/react/checkbox'
+import { useId, useRef, type ReactNode } from 'react'
+
+import { roundRect, scaleOptics } from './glass/draw'
+import { PRESS, pressedLens, saturate, sliderOptics, stepSpring, type Spring } from './glass/physics'
+import type { GlassTokens } from './glass/tokens'
+import { useGlassCanvas } from './glass/useGlassCanvas'
+import { focusRing, useSyncedState, type Theme } from './shared'
+
+export type CheckboxProps = {
+  checked?: boolean
+  onChange?: (checked: boolean) => void
+  label?: string
+  description?: string
+  theme?: Theme
+  /** Colour of the box while checked: a hex, rgb() or named colour, not a CSS variable. Defaults to the kit's blue. */
+  color?: string
+  shape?: 'rounded' | 'circle'
+  size?: 'sm' | 'md' | 'lg'
+  disabled?: boolean
+  /** Submits with the form around it under this name while checked. */
+  name?: string
+  /** Lens swell while pressed. */
+  swell?: number
+}
+
+const boxSizes = { sm: 18, md: 22, lg: 28 }
+// A 100-unit glass cap over a recessed box.
+const BOX = 100
+const MARGIN = { x: 40, top: 40, bottom: 120 }
+// The cap overhangs the box and bends it at rest too, so the glass always reads as glass.
+const CAP = 1.2
+const REST_BEND = 0.55
+
+/** Shared by Checkbox and RadioGroup: a glass cap over a recessed box whose mark draws beneath it. */
+export function useGlassCap({
+  box,
+  radius,
+  on,
+  pressed,
+  swell,
+  color,
+  drawMark,
+}: {
+  box: number
+  radius: number
+  on: boolean
+  pressed: () => boolean
+  swell: number
+  color?: string
+  drawMark: (ctx: CanvasRenderingContext2D, progress: number, cx: number, cy: number, box: number, tokens: GlassTokens) => void
+}) {
+  const unit = box / BOX
+  const sim = useRef({ fill: { x: on ? 1 : 0, v: 0 } as Spring, press: { x: 0, v: 0 } as Spring })
+  const size = { width: (BOX + MARGIN.x * 2) * unit, height: (BOX + MARGIN.top + MARGIN.bottom) * unit }
+
+  const { canvasRef } = useGlassCanvas({
+    ...size,
+    unit,
+    cursorLight: true,
+    step(dt, reduced) {
+      const s = sim.current
+      if (reduced) {
+        s.fill = { x: on ? 1 : 0, v: 0 }
+        s.press = { x: pressed() ? 1 : 0, v: 0 }
+        return false
+      }
+      const a = stepSpring(s.fill, on ? 1 : 0, 18, 1, dt)
+      const b = stepSpring(s.press, pressed() ? 1 : 0, PRESS.omega, PRESS.zeta, dt)
+      return a || b
+    },
+    draw(bg, _fg, tokens) {
+      const s = sim.current
+      const x = MARGIN.x * unit
+      const y = MARGIN.top * unit
+      const r = (radius / BOX) * box
+      // Recessed box, accent fill, then the mark — all beneath the glass.
+      roundRect(bg, x, y, box, box, r)
+      bg.fillStyle = tokens.well
+      bg.fill()
+      const p = saturate(s.fill.x)
+      if (p > 0) {
+        bg.save()
+        bg.globalAlpha = p
+        roundRect(bg, x, y, box, box, r)
+        bg.fillStyle = color ?? tokens.accent
+        bg.fill()
+        drawMark(bg, p, x + box / 2, y + box / 2, box, tokens)
+        bg.restore()
+      }
+      const scaled = scaleOptics(sliderOptics, (BOX * CAP * swell) / 120)
+      const o = { ...scaled, restRefraction: scaled.refraction * REST_BEND, cornerRadius: radius * CAP * swell }
+      const lens = pressedLens(s.press.x, { w: BOX * CAP, h: BOX * CAP }, { w: BOX * CAP * swell, h: BOX * CAP * swell }, 0, o)
+      lens.radius = radius * (lens.hy / (BOX / 2))
+      return { ...lens, x: MARGIN.x + BOX / 2, y: MARGIN.top + BOX / 2, stretchX: 1, stretchY: 1, shiftX: 0 }
+    },
+  })
+
+  const canvas: ReactNode = (
+    <canvas
+      ref={canvasRef}
+      aria-hidden="true"
+      className="pointer-events-none absolute"
+      style={{ left: -MARGIN.x * unit, top: -MARGIN.top * unit, ...size }}
+    />
+  )
+  return canvas
+}
+
+export function Checkbox({
+  checked = true,
+  onChange,
+  label = 'Remember this device',
+  description,
+  theme,
+  color,
+  shape = 'rounded',
+  size = 'md',
+  disabled = false,
+  name,
+  swell = 1.18,
+}: CheckboxProps) {
+  const id = useId()
+  const [on, setOn] = useSyncedState(checked, onChange)
+  const box = boxSizes[size]
+  const pressedRef = useRef(false)
+  const canvas = useGlassCap({
+    box,
+    radius: shape === 'circle' ? BOX / 2 : 30,
+    on,
+    pressed: () => pressedRef.current,
+    swell,
+    color,
+    drawMark(ctx, progress, cx, cy, b) {
+      if (progress <= 0.02) return
+      // The check stroke draws itself in as the fill arrives.
+      const pts = [
+        [-0.27, 0.02],
+        [-0.08, 0.2],
+        [0.29, -0.2],
+      ].map(([px, py]) => [cx + px * b, cy + py * b])
+      const l1 = Math.hypot(pts[1][0] - pts[0][0], pts[1][1] - pts[0][1])
+      const l2 = Math.hypot(pts[2][0] - pts[1][0], pts[2][1] - pts[1][1])
+      ctx.save()
+      ctx.strokeStyle = '#ffffff'
+      ctx.lineWidth = b * 0.13
+      ctx.lineCap = 'round'
+      ctx.lineJoin = 'round'
+      ctx.setLineDash([l1 + l2, l1 + l2])
+      ctx.lineDashOffset = (l1 + l2) * (1 - progress)
+      ctx.beginPath()
+      ctx.moveTo(pts[0][0], pts[0][1])
+      ctx.lineTo(pts[1][0], pts[1][1])
+      ctx.lineTo(pts[2][0], pts[2][1])
+      ctx.stroke()
+      ctx.restore()
+    },
+  })
+
+  return (
+    <div data-theme={theme} className="inline-flex items-start gap-3">
+      <CheckboxControl
+        id={id}
+        checked={on}
+        onCheckedChange={(next) => setOn(next === true)}
+        disabled={disabled}
+        name={name}
+        onPointerDown={() => (pressedRef.current = true)}
+        onPointerUp={() => (pressedRef.current = false)}
+        onPointerLeave={() => (pressedRef.current = false)}
+        onPointerCancel={() => (pressedRef.current = false)}
+        className={`relative shrink-0 cursor-pointer disabled:cursor-not-allowed disabled:opacity-40 ${focusRing}`}
+        style={{ width: box, height: box, borderRadius: shape === 'circle' ? box / 2 : box * 0.3 }}
+      >
+        {canvas}
+      </CheckboxControl>
+      {label && (
+        <label htmlFor={id} className="relative flex cursor-pointer flex-col justify-center select-none" style={{ minHeight: box }}>
+          <span className="text-[13px] leading-5 font-medium text-neutral-900 dark:text-white">{label}</span>
+          {description && <span className="text-[12px] text-neutral-500">{description}</span>}
+        </label>
+      )}
+    </div>
+  )
+}
+
+export default Checkbox

@@ -1,1 +1,87 @@
-aW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAnQHVpLXNkay9yZWFjdC9idXR0b24nCmltcG9ydCB7IENoaWxkcmVuLCBjbG9uZUVsZW1lbnQsIHR5cGUgQ29tcG9uZW50UHJvcHMsIHR5cGUgUmVhY3RFbGVtZW50LCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gJ3JlYWN0JwoKaW1wb3J0IHR5cGUgeyBHbGFzc1RlbXBvIH0gZnJvbSAnLi9lbmdpbmUnCmltcG9ydCB7IEdsYXNzTGF5ZXIsIEdsYXNzU3dhcCwgdHlwZSBHbGFzc01hdGVyaWFsIH0gZnJvbSAnLi9nbGFzcy1sYXllcicKCmV4cG9ydCB0eXBlIEdsYXNzQnV0dG9uU2l6ZSA9ICdzbScgfCAnbWQnIHwgJ2xnJyB8ICd4bCcKCmV4cG9ydCB0eXBlIEdsYXNzQnV0dG9uUHJvcHMgPSB7CiAgY2hpbGRyZW4/OiBSZWFjdE5vZGUKICAvKiogR2xhc3MgbG9vay4gRGVmYXVsdCBgY2xlYXJgLiAqLwogIG1hdGVyaWFsPzogR2xhc3NNYXRlcmlhbAogIHNpemU/OiBHbGFzc0J1dHRvblNpemUKICAvKiogQW4gaWNvbiBlbGVtZW50IChlLmcuIGEgSHVnZWljb25zIGljb24pLiAqLwogIGljb24/OiBSZWFjdE5vZGUKICBpY29uUG9zaXRpb24/OiAnc3RhcnQnIHwgJ2VuZCcKICAvKiogQ2xlYXIgZ2xhc3M6IGhvdyBtdWNoIHRpbnQgY292ZXJzIHRoZSBiYWNrZHJvcCAoMOKAkzEpLiAqLwogIHRpbnQ/OiBudW1iZXIKICAvKiogSG9sZCBhbmQgZHJhZzogdGhlIGJ1dHRvbiBmb2xsb3dzIHRoZSBwb2ludGVyIGEgbGl0dGxlIHdheSwgc3RyZXRjaGVzIGFsb25nIHRoZSBwdWxsIGFuZCBzd2luZ3MgYmFjayB3aGVuIGxldCBnby4gRGVmYXVsdCBgdHJ1ZWAuICovCiAgcHVsbD86IGJvb2xlYW4KICAvKiogUmVuZGVyIHRoZSBnbGFzcyBvbiB0aGUgc2luZ2xlIGNoaWxkIGVsZW1lbnQgKGUuZy4gYSByb3V0ZXIgYDxMaW5rPmApIGluc3RlYWQgb2YgYSBgPGJ1dHRvbj5gLiAqLwogIGFzQ2hpbGQ/OiBib29sZWFuCiAgLyoqIGBxdWlja2A6IGEgbGFiZWwgb3IgYW4gaWNvbiB0aGF0IGNoYW5nZXMgY29tZXMgaW4gb3ZlciAyNTAgbXMgaW5zdGVhZCBvZiBhYm91dCA0MDAgKEVtaWwgS293YWxza2kncyB0aW1pbmdzKS4gRGVmYXVsdDogdGhlIHBhZ2UncyB0ZW1wbyAoYHNldEdsYXNzVGVtcG9gKSwgZWxzZSBgZGVmYXVsdGAuICovCiAgdGVtcG8/OiBHbGFzc1RlbXBvCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0gJiBPbWl0PENvbXBvbmVudFByb3BzPHR5cGVvZiBCdXR0b24+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4KCmNvbnN0IHNpemVzOiBSZWNvcmQ8R2xhc3NCdXR0b25TaXplLCBzdHJpbmc+ID0gewogIHNtOiAnaC04IGdhcC0xLjUgcHgtNCB0ZXh0LVsxM3B4XSBbJl9zdmddOnNpemUtMy41JywKICBtZDogJ2gtMTAgZ2FwLTIgcHgtNSB0ZXh0LXNtIFsmX3N2Z106c2l6ZS00JywKICBsZzogJ2gtMTIgZ2FwLTIgcHgtNiB0ZXh0LVsxNXB4XSBbJl9zdmddOnNpemUtWzE4cHhdJywKICB4bDogJ2gtMTYgZ2FwLTIuNSBweC04IHRleHQtbGcgWyZfc3ZnXTpzaXplLTUnLAp9CgovLyBUaGUgbG9vayBiZWZvcmUgdGhlIGdsYXNzIGRyYXdzIChmaXJzdCBwYWludCwgYW5kIHRoZSBwZXJtYW5lbnQgbG9vayB3aXRob3V0IFdlYkdMMikuCmNvbnN0IGZhbGxiYWNrOiBSZWNvcmQ8R2xhc3NNYXRlcmlhbCwgc3RyaW5nPiA9IHsKICAvLyBUZXh0IGZvbGxvd3MgdGhlIGdsYXNzJ3Mgb3duIHRvbmUgb25jZSBpdCBkcmF3cywgc28gaXQgcmVhZHMgb24gYW55IGJhY2tkcm9wLgogIGNsZWFyOgogICAgJ2JvcmRlciBib3JkZXItYmxhY2svMTAgYmctd2hpdGUvNjAgdGV4dC1uZXV0cmFsLTkwMCBzaGFkb3ctc20gYmFja2Ryb3AtYmx1ci1tZCBkYXJrOmJvcmRlci13aGl0ZS8xNSBkYXJrOmJnLXdoaXRlLzEwIGRhcms6dGV4dC13aGl0ZSBkYXRhLVtnbGFzcy10b25lPWRhcmtdOnRleHQtd2hpdGUgZGF0YS1bZ2xhc3MtdG9uZT1saWdodF06dGV4dC1uZXV0cmFsLTkwMCcsCiAgdGludGVkOiAnJywKfQoKZXhwb3J0IGZ1bmN0aW9uIEdsYXNzQnV0dG9uKHsKICBjaGlsZHJlbiwKICBtYXRlcmlhbCA9ICdjbGVhcicsCiAgc2l6ZSA9ICdtZCcsCiAgaWNvbiwKICBpY29uUG9zaXRpb24gPSAnZW5kJywKICB0aW50LAogIHB1bGwgPSB0cnVlLAogIGFzQ2hpbGQgPSBmYWxzZSwKICB0ZW1wbywKICBjbGFzc05hbWUgPSAnJywKICB0eXBlID0gJ2J1dHRvbicsCiAgLi4ucmVzdAp9OiBHbGFzc0J1dHRvblByb3BzKSB7CiAgLy8gQSBwaWxsIHVubGVzcyB5b3UgYnJpbmcgeW91ciBvd24gY29ybmVyczogYW55IGByb3VuZGVkLSpgIGNsYXNzIHJlcGxhY2VzIGByb3VuZGVkLWZ1bGxgCiAgLy8gKHRoZSBzdHlsZXNoZWV0J3Mgb3JkZXIsIG5vdCB0aGUgY2xhc3Mgb3JkZXIsIHdvdWxkIG90aGVyd2lzZSBkZWNpZGUgd2hpY2ggb25lIHdpbnMpLgogIGNvbnN0IG93biA9IGFzQ2hpbGQgPyBgJHsoQ2hpbGRyZW4ub25seShjaGlsZHJlbikgYXMgUmVhY3RFbGVtZW50PHsgY2xhc3NOYW1lPzogc3RyaW5nIH0+KS5wcm9wcy5jbGFzc05hbWUgPz8gJyd9ICR7Y2xhc3NOYW1lfWAgOiBjbGFzc05hbWUKICBjb25zdCBjb3JuZXJzID0gLyhefFxzKSE/cm91bmRlZC0vLnRlc3Qob3duKSA/ICcnIDogJ3JvdW5kZWQtZnVsbCcKICBjb25zdCBjbGFzc2VzID0gYGlubGluZS1mbGV4IHNocmluay0wIGN1cnNvci1wb2ludGVyIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciAke2Nvcm5lcnN9IGZvbnQtc2VtaWJvbGQgd2hpdGVzcGFjZS1ub3dyYXAgc2VsZWN0LW5vbmUgb3V0bGluZS1ub25lIGZvY3VzLXZpc2libGU6cmluZy0yIGZvY3VzLXZpc2libGU6cmluZy1bIzMyOTFGRl0gZm9jdXMtdmlzaWJsZTpyaW5nLW9mZnNldC0yIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCBkaXNhYmxlZDpvcGFjaXR5LTQwIGFyaWEtZGlzYWJsZWQ6b3BhY2l0eS00MCBbJl9zdmddOnNocmluay0wICR7c2l6ZXNbc2l6ZV19ICR7ZmFsbGJhY2tbbWF0ZXJpYWxdfWAKICAvLyBUaGUgZ2xhc3MgbGF5ZXIgbXVzdCBiZSB0aGUgaG9zdCdzIGZpcnN0IGNoaWxkLgogIGNvbnN0IGNvbnRlbnQgPSAobGFiZWw6IFJlYWN0Tm9kZSkgPT4gKAogICAgPD4KICAgICAgPEdsYXNzTGF5ZXIgbWF0ZXJpYWw9e21hdGVyaWFsfSB0aW50PXt0aW50fSBwdWxsPXtwdWxsfSAvPgogICAgICB7LyogQSBsYWJlbCBvciBhbiBpY29uIHRoYXQgY2hhbmdlcyBjb21lcyBpbiBvdXQgb2YgYSBibHVyLCBhcyBpbiBldmVyeSBnbGFzcyBidXR0b24gKEdsYXNzU3dhcCkuICovfQogICAgICB7aWNvbiAmJiBpY29uUG9zaXRpb24gPT09ICdzdGFydCcgJiYgPEdsYXNzU3dhcD57aWNvbn08L0dsYXNzU3dhcD59CiAgICAgIDxHbGFzc1N3YXA+e2xhYmVsfTwvR2xhc3NTd2FwPgogICAgICB7aWNvbiAmJiBpY29uUG9zaXRpb24gPT09ICdlbmQnICYmIDxHbGFzc1N3YXA+e2ljb259PC9HbGFzc1N3YXA+fQogICAgPC8+CiAgKQogIGlmIChhc0NoaWxkKSB7CiAgICBjb25zdCBjaGlsZCA9IENoaWxkcmVuLm9ubHkoY2hpbGRyZW4pIGFzIFJlYWN0RWxlbWVudDx7IGNsYXNzTmFtZT86IHN0cmluZzsgY2hpbGRyZW4/OiBSZWFjdE5vZGUgfT4KICAgIHJldHVybiBjbG9uZUVsZW1lbnQoCiAgICAgIGNoaWxkLAogICAgICB7IC4uLnJlc3QsICdkYXRhLWdsYXNzLWhvc3QnOiAnJywgJ2RhdGEtZ2xhc3MtdGVtcG8nOiB0ZW1wbywgY2xhc3NOYW1lOiBgJHtjbGFzc2VzfSAke2NoaWxkLnByb3BzLmNsYXNzTmFtZSA/PyAnJ30gJHtjbGFzc05hbWV9YCB9IGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+LAogICAgICBjb250ZW50KGNoaWxkLnByb3BzLmNoaWxkcmVuKSwKICAgICkKICB9CiAgcmV0dXJuICgKICAgIDxCdXR0b24gZGF0YS1nbGFzcy1ob3N0PSIiIGRhdGEtZ2xhc3MtdGVtcG89e3RlbXBvfSB0eXBlPXt0eXBlfSBjbGFzc05hbWU9e2Ake2NsYXNzZXN9ICR7Y2xhc3NOYW1lfWB9IHsuLi5yZXN0fT4KICAgICAge2NvbnRlbnQoY2hpbGRyZW4pfQogICAgPC9CdXR0b24+CiAgKQp9CgpleHBvcnQgZGVmYXVsdCBHbGFzc0J1dHRvbgo=
+import { Button } from '@ui-sdk/react/button'
+import { Children, cloneElement, type ComponentProps, type ReactElement, type ReactNode } from 'react'
+
+import type { GlassTempo } from './engine'
+import { GlassLayer, GlassSwap, type GlassMaterial } from './glass-layer'
+
+export type GlassButtonSize = 'sm' | 'md' | 'lg' | 'xl'
+
+export type GlassButtonProps = {
+  children?: ReactNode
+  /** Glass look. Default `clear`. */
+  material?: GlassMaterial
+  size?: GlassButtonSize
+  /** An icon element (e.g. a Hugeicons icon). */
+  icon?: ReactNode
+  iconPosition?: 'start' | 'end'
+  /** Clear glass: how much tint covers the backdrop (0–1). */
+  tint?: number
+  /** Hold and drag: the button follows the pointer a little way, stretches along the pull and swings back when let go. Default `true`. */
+  pull?: boolean
+  /** Render the glass on the single child element (e.g. a router `<Link>`) instead of a `<button>`. */
+  asChild?: boolean
+  /** `quick`: a label or an icon that changes comes in over 250 ms instead of about 400 (Emil Kowalski's timings). Default: the page's tempo (`setGlassTempo`), else `default`. */
+  tempo?: GlassTempo
+  className?: string
+} & Omit<ComponentProps<typeof Button>, 'children' | 'className' | 'render'>
+
+const sizes: Record<GlassButtonSize, string> = {
+  sm: 'h-8 gap-1.5 px-4 text-[13px] [&_svg]:size-3.5',
+  md: 'h-10 gap-2 px-5 text-sm [&_svg]:size-4',
+  lg: 'h-12 gap-2 px-6 text-[15px] [&_svg]:size-[18px]',
+  xl: 'h-16 gap-2.5 px-8 text-lg [&_svg]:size-5',
+}
+
+// The look before the glass draws (first paint, and the permanent look without WebGL2).
+const fallback: Record<GlassMaterial, string> = {
+  // Text follows the glass's own tone once it draws, so it reads on any backdrop.
+  clear:
+    'border border-black/10 bg-white/60 text-neutral-900 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-white/10 dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900',
+  tinted: '',
+}
+
+export function GlassButton({
+  children,
+  material = 'clear',
+  size = 'md',
+  icon,
+  iconPosition = 'end',
+  tint,
+  pull = true,
+  asChild = false,
+  tempo,
+  className = '',
+  type = 'button',
+  ...rest
+}: GlassButtonProps) {
+  // A pill unless you bring your own corners: any `rounded-*` class replaces `rounded-full`
+  // (the stylesheet's order, not the class order, would otherwise decide which one wins).
+  const own = asChild ? `${(Children.only(children) as ReactElement<{ className?: string }>).props.className ?? ''} ${className}` : className
+  const corners = /(^|\s)!?rounded-/.test(own) ? '' : 'rounded-full'
+  const classes = `inline-flex shrink-0 cursor-pointer items-center justify-center ${corners} font-semibold whitespace-nowrap select-none outline-none focus-visible:ring-2 focus-visible:ring-[#3291FF] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-40 aria-disabled:opacity-40 [&_svg]:shrink-0 ${sizes[size]} ${fallback[material]}`
+  // The glass layer must be the host's first child.
+  const content = (label: ReactNode) => (
+    <>
+      <GlassLayer material={material} tint={tint} pull={pull} />
+      {/* A label or an icon that changes comes in out of a blur, as in every glass button (GlassSwap). */}
+      {icon && iconPosition === 'start' && <GlassSwap>{icon}</GlassSwap>}
+      <GlassSwap>{label}</GlassSwap>
+      {icon && iconPosition === 'end' && <GlassSwap>{icon}</GlassSwap>}
+    </>
+  )
+  if (asChild) {
+    const child = Children.only(children) as ReactElement<{ className?: string; children?: ReactNode }>
+    return cloneElement(
+      child,
+      { ...rest, 'data-glass-host': '', 'data-glass-tempo': tempo, className: `${classes} ${child.props.className ?? ''} ${className}` } as Record<string, unknown>,
+      content(child.props.children),
+    )
+  }
+  return (
+    <Button data-glass-host="" data-glass-tempo={tempo} type={type} className={`${classes} ${className}`} {...rest}>
+      {content(children)}
+    </Button>
+  )
+}
+
+export default GlassButton

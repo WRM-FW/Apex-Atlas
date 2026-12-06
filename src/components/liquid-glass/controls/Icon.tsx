@@ -1,1 +1,76 @@
-J3VzZSBjbGllbnQnCgpleHBvcnQgY29uc3QgaWNvbk5hbWVzID0gWwogICdzdW4nLAogICdtb29uJywKICAncGx1cycsCiAgJ21pbnVzJywKICAnY2hlY2snLAogICdjbG9zZScsCiAgJ3NlYXJjaCcsCiAgJ2Fycm93LXJpZ2h0JywKICAnY2hldnJvbi1kb3duJywKICAnc2V0dGluZ3MnLAogICdiZWxsJywKICAndm9sdW1lJywKICAnc3BhcmtsZScsCl0gYXMgY29uc3QKCmV4cG9ydCB0eXBlIEljb25OYW1lID0gKHR5cGVvZiBpY29uTmFtZXMpW251bWJlcl0KCi8vIDI0IMOXIDI0IHN0cm9rZSBwYXRoczsgY2lyY2xlcyBhcmUgW2N4LCBjeSwgcl0uIFNoYXJlZCB3aXRoIGNhbnZhcyBkcmF3aW5nIChnbGFzcy9kcmF3LnRzKS4KZXhwb3J0IGNvbnN0IGljb25TaGFwZXM6IFJlY29yZDxJY29uTmFtZSwgeyBwYXRoczogc3RyaW5nW107IGNpcmNsZXM/OiBbbnVtYmVyLCBudW1iZXIsIG51bWJlcl1bXSB9PiA9IHsKICBzdW46IHsKICAgIGNpcmNsZXM6IFtbMTIsIDEyLCA0XV0sCiAgICBwYXRoczogWydNMTIgMi41djJNMTIgMTkuNXYyTTQuNiA0LjZsMS40IDEuNE0xOCAxOGwxLjQgMS40TTIuNSAxMmgyTTE5LjUgMTJoMk00LjYgMTkuNCA2IDE4TTE4IDZsMS40LTEuNCddLAogIH0sCiAgbW9vbjogeyBwYXRoczogWydNMjAuNSAxNC4yQTguNSA4LjUgMCAwIDEgOS44IDMuNWE4LjUgOC41IDAgMSAwIDEwLjcgMTAuN1onXSB9LAogIHBsdXM6IHsgcGF0aHM6IFsnTTEyIDV2MTRNNSAxMmgxNCddIH0sCiAgbWludXM6IHsgcGF0aHM6IFsnTTUgMTJoMTQnXSB9LAogIGNoZWNrOiB7IHBhdGhzOiBbJ201IDEyLjUgNC41IDQuNUwxOSA3LjUnXSB9LAogIGNsb3NlOiB7IHBhdGhzOiBbJ002IDZsMTIgMTJNMTggNiA2IDE4J10gfSwKICBzZWFyY2g6IHsgY2lyY2xlczogW1sxMSwgMTEsIDYuNV1dLCBwYXRoczogWydtMTYgMTYgNC41IDQuNSddIH0sCiAgJ2Fycm93LXJpZ2h0JzogeyBwYXRoczogWydNNC41IDEyaDE1TTEzLjUgNmw2IDYtNiA2J10gfSwKICAnY2hldnJvbi1kb3duJzogeyBwYXRoczogWydtNiA5IDYgNiA2LTYnXSB9LAogIHNldHRpbmdzOiB7CiAgICBjaXJjbGVzOiBbWzEyLCAxMiwgM11dLAogICAgcGF0aHM6IFsKICAgICAgJ00xOS40IDE1YTEuNjUgMS42NSAwIDAgMCAuMzMgMS44MmwuMDYuMDZhMiAyIDAgMSAxLTIuODMgMi44M2wtLjA2LS4wNmExLjY1IDEuNjUgMCAwIDAtMS44Mi0uMzMgMS42NSAxLjY1IDAgMCAwLTEgMS41MVYyMWEyIDIgMCAxIDEtNCAwdi0uMDlBMS42NSAxLjY1IDAgMCAwIDkgMTkuNGExLjY1IDEuNjUgMCAwIDAtMS44Mi4zM2wtLjA2LjA2YTIgMiAwIDEgMS0yLjgzLTIuODNsLjA2LS4wNkExLjY1IDEuNjUgMCAwIDAgNC42IDE1YTEuNjUgMS42NSAwIDAgMC0xLjUxLTFIM2EyIDIgMCAxIDEgMC00aC4wOUExLjY1IDEuNjUgMCAwIDAgNC42IDlhMS42NSAxLjY1IDAgMCAwLS4zMy0xLjgybC0uMDYtLjA2YTIgMiAwIDEgMSAyLjgzLTIuODNsLjA2LjA2QTEuNjUgMS42NSAwIDAgMCA5IDQuNmExLjY1IDEuNjUgMCAwIDAgMS0xLjUxVjNhMiAyIDAgMSAxIDQgMHYuMDlhMS42NSAxLjY1IDAgMCAwIDEgMS41MSAxLjY1IDEuNjUgMCAwIDAgMS44Mi0uMzNsLjA2LS4wNmEyIDIgMCAxIDEgMi44MyAyLjgzbC0uMDYuMDZBMS42NSAxLjY1IDAgMCAwIDE5LjQgOWExLjY1IDEuNjUgMCAwIDAgMS41MSAxSDIxYTIgMiAwIDEgMSAwIDRoLS4wOWExLjY1IDEuNjUgMCAwIDAtMS41MSAxWicsCiAgICBdLAogIH0sCiAgYmVsbDogeyBwYXRoczogWydNMTggOC41YTYgNiAwIDEgMC0xMiAwYzAgNy0zIDguNS0zIDguNWgxOHMtMy0xLjUtMy04LjVaJywgJ00xMy43IDIwLjVhMiAyIDAgMCAxLTMuNCAwJ10gfSwKICB2b2x1bWU6IHsgcGF0aHM6IFsnTTExIDUgNiA5SDIuNXY2SDZsNSA0VjVaJywgJ00xNS41IDguNWE1IDUgMCAwIDEgMCA3TTE4LjUgNS41YTkgOSAwIDAgMSAwIDEzJ10gfSwKICBzcGFya2xlOiB7IHBhdGhzOiBbJ00xMiAzYy42IDQuNiAyLjQgNi40IDcgNy00LjYuNi02LjQgMi40LTcgNy0uNi00LjYtMi40LTYuNC03LTcgNC42LS42IDYuNC0yLjQgNy03WiddIH0sCn0KCmV4cG9ydCB0eXBlIEljb25Qcm9wcyA9IHsKICBuYW1lPzogSWNvbk5hbWUKICBzaXplPzogbnVtYmVyCiAgc3Ryb2tlV2lkdGg/OiBudW1iZXIKICBjbGFzc05hbWU/OiBzdHJpbmcKfQoKZXhwb3J0IGZ1bmN0aW9uIEljb24oeyBuYW1lID0gJ3NwYXJrbGUnLCBzaXplID0gMTUsIHN0cm9rZVdpZHRoID0gMiwgY2xhc3NOYW1lIH06IEljb25Qcm9wcykgewogIGNvbnN0IHNoYXBlID0gaWNvblNoYXBlc1tuYW1lXQogIHJldHVybiAoCiAgICA8c3ZnCiAgICAgIHdpZHRoPXtzaXplfQogICAgICBoZWlnaHQ9e3NpemV9CiAgICAgIHZpZXdCb3g9IjAgMCAyNCAyNCIKICAgICAgZmlsbD0ibm9uZSIKICAgICAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgICAgIHN0cm9rZVdpZHRoPXtzdHJva2VXaWR0aH0KICAgICAgc3Ryb2tlTGluZWNhcD0icm91bmQiCiAgICAgIHN0cm9rZUxpbmVqb2luPSJyb3VuZCIKICAgICAgYXJpYS1oaWRkZW49InRydWUiCiAgICAgIGNsYXNzTmFtZT17Y2xhc3NOYW1lfQogICAgPgogICAgICB7c2hhcGUuY2lyY2xlcz8ubWFwKChbY3gsIGN5LCByXSkgPT4gPGNpcmNsZSBrZXk9e2Ake2N4fS0ke2N5fS0ke3J9YH0gY3g9e2N4fSBjeT17Y3l9IHI9e3J9IC8+KX0KICAgICAge3NoYXBlLnBhdGhzLm1hcCgoZCkgPT4gKAogICAgICAgIDxwYXRoIGtleT17ZH0gZD17ZH0gLz4KICAgICAgKSl9CiAgICA8L3N2Zz4KICApCn0KCmV4cG9ydCBkZWZhdWx0IEljb24K
+'use client'
+
+export const iconNames = [
+  'sun',
+  'moon',
+  'plus',
+  'minus',
+  'check',
+  'close',
+  'search',
+  'arrow-right',
+  'chevron-down',
+  'settings',
+  'bell',
+  'volume',
+  'sparkle',
+] as const
+
+export type IconName = (typeof iconNames)[number]
+
+// 24 × 24 stroke paths; circles are [cx, cy, r]. Shared with canvas drawing (glass/draw.ts).
+export const iconShapes: Record<IconName, { paths: string[]; circles?: [number, number, number][] }> = {
+  sun: {
+    circles: [[12, 12, 4]],
+    paths: ['M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4'],
+  },
+  moon: { paths: ['M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z'] },
+  plus: { paths: ['M12 5v14M5 12h14'] },
+  minus: { paths: ['M5 12h14'] },
+  check: { paths: ['m5 12.5 4.5 4.5L19 7.5'] },
+  close: { paths: ['M6 6l12 12M18 6 6 18'] },
+  search: { circles: [[11, 11, 6.5]], paths: ['m16 16 4.5 4.5'] },
+  'arrow-right': { paths: ['M4.5 12h15M13.5 6l6 6-6 6'] },
+  'chevron-down': { paths: ['m6 9 6 6 6-6'] },
+  settings: {
+    circles: [[12, 12, 3]],
+    paths: [
+      'M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z',
+    ],
+  },
+  bell: { paths: ['M18 8.5a6 6 0 1 0-12 0c0 7-3 8.5-3 8.5h18s-3-1.5-3-8.5Z', 'M13.7 20.5a2 2 0 0 1-3.4 0'] },
+  volume: { paths: ['M11 5 6 9H2.5v6H6l5 4V5Z', 'M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'] },
+  sparkle: { paths: ['M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z'] },
+}
+
+export type IconProps = {
+  name?: IconName
+  size?: number
+  strokeWidth?: number
+  className?: string
+}
+
+export function Icon({ name = 'sparkle', size = 15, strokeWidth = 2, className }: IconProps) {
+  const shape = iconShapes[name]
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className={className}
+    >
+      {shape.circles?.map(([cx, cy, r]) => <circle key={`${cx}-${cy}-${r}`} cx={cx} cy={cy} r={r} />)}
+      {shape.paths.map((d) => (
+        <path key={d} d={d} />
+      ))}
+    </svg>
+  )
+}
+
+export default Icon

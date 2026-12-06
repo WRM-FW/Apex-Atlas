@@ -1,1 +1,390 @@
-aW1wb3J0IHsgRmllbGRFcnJvciB9IGZyb20gJ0B1aS1zZGsvcmVhY3QvZmllbGQnCmltcG9ydCB7IElucHV0LCBJbnB1dEdyb3VwLCBjcmVhdGVJbnB1dENvbnRyb2xsZXIgfSBmcm9tICdAdWktc2RrL3JlYWN0L2lucHV0JwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZUxheW91dEVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSwgdHlwZSBDb21wb25lbnRQcm9wcywgdHlwZSBNb3VzZUV2ZW50LCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gJ3JlYWN0JwoKaW1wb3J0IHsgR2xhc3NMYXllciwgdHlwZSBHbGFzc01hdGVyaWFsLCB0eXBlIEdsYXNzT3B0aWNzIH0gZnJvbSAnLi9nbGFzcy1sYXllcicKCmV4cG9ydCB0eXBlIEdsYXNzSW5wdXRTaXplID0gJ3NtJyB8ICdtZCcgfCAnbGcnCgpleHBvcnQgdHlwZSBHbGFzc0lucHV0UHJvcHMgPSB7CiAgLyoqIDMyLCA0MCBvciA0OCBweCB0YWxsLiBEZWZhdWx0IGBtZGAuICovCiAgc2l6ZT86IEdsYXNzSW5wdXRTaXplCiAgLyoqIEluc2lkZSB0aGUgZ2xhc3MsIGJlZm9yZSB0aGUgdGV4dDogYW4gaWNvbiwgb3IgdGV4dCBzdWNoIGFzIGBodHRwczovL2AuIE5vdCBwYXJ0IG9mIHRoZSB2YWx1ZS4gKi8KICBzdGFydD86IFJlYWN0Tm9kZQogIC8qKiBJbnNpZGUgdGhlIGdsYXNzLCBhZnRlciB0aGUgdGV4dCAoYmVmb3JlIHRoZSBkcm9wbGV0KTogYW4gaWNvbiwgb3IgdGV4dCBzdWNoIGFzIGAuY29tYC4gKi8KICBlbmQ/OiBSZWFjdE5vZGUKICAvKiogQSBjbGVhciBidXR0b24gdGhhdCBwaW5jaGVzIG9mZiB0aGUgZmllbGQncyBlbmQgYXMgYSBkcm9wbGV0IHdoaWxlIHRoZXJlIGlzIHRleHQuIERlZmF1bHQgYHRydWVgLiAqLwogIGNsZWFyYWJsZT86IGJvb2xlYW4KICAvKiogVGhlIGNsZWFyIGJ1dHRvbidzIGFjY2Vzc2libGUgbmFtZS4gV3JpdGUgaXQgaW4gdGhlIHBhZ2UncyBsYW5ndWFnZS4gRGVmYXVsdCBgJ0NsZWFyJ2AuICovCiAgY2xlYXJMYWJlbD86IHN0cmluZwogIC8qKiBTaGFrZSBmcm9tIHNpZGUgdG8gc2lkZSB3aGVuIHRoZSB2YWx1ZSBmYWlscyBpdHMgY2hlY2sgKGEgc3VibWl0LCBvciBhIEZpZWxkJ3MgYGludmFsaWRgKTsgaW5zaWRlIGEgRmllbGQgdGhlIHdob2xlIEZpZWxkIHNoYWtlcywgaXRzIGxhYmVsIGFuZCBtZXNzYWdlIHRvby4gRGVmYXVsdCBgdHJ1ZWAuICovCiAgc2hha2U/OiBib29sZWFuCiAgLyoqIEdsYXNzIGxvb2suIERlZmF1bHQgYGNsZWFyYDogZnJvc3RzIGFuZCBiZW5kcyB3aGF0IGlzIGJlaGluZC4gYHRpbnRlZGAgdGFrZXMgdGhlIGZpZWxkJ3Mgb3duIGBiZy0qYCBjbGFzcy4gKi8KICBtYXRlcmlhbD86IEdsYXNzTWF0ZXJpYWwKICAvKiogQ2xlYXIgZ2xhc3M6IGhvdyBtdWNoIHRpbnQgY292ZXJzIHRoZSBiYWNrZHJvcCAoMOKAkzEsIGRlZmF1bHQgMC42LCBhcyBCdXR0b24ncykuICovCiAgdGludD86IG51bWJlcgogIC8qKiBDbGVhciBnbGFzczogaG93IG11Y2ggdGhlIGJhY2tkcm9wIGlzIGZyb3N0ZWQsIGluIHB4IGxpa2UgQ1NTIGBibHVyKClgIChkZWZhdWx0IDA6IGNsZWFyLCBhcyBCdXR0b24ncykuICovCiAgYmx1cj86IG51bWJlcgogIC8qKiBGaW5lLXR1bmluZyBvZiB0aGUgZ2xhc3MgKHNlZSBHbGFzc09wdGljcykuICovCiAgb3B0aWNzPzogR2xhc3NPcHRpY3MKICAvKiogT24gdGhlIGdsYXNzOiBpdHMgd2lkdGggKGB3LTgwYCwgYHctZnVsbGA7IDE4cmVtIGJ5IGRlZmF1bHQpIGFuZCwgZm9yIHRpbnRlZCBnbGFzcywgaXRzIGBiZy0qYC4gKi8KICBjbGFzc05hbWU/OiBzdHJpbmcKICAvKiogT24gdGhlIG5hdGl2ZSBpbnB1dCBpbnNpZGUuICovCiAgaW5wdXRDbGFzc05hbWU/OiBzdHJpbmcKfSAmIE9taXQ8Q29tcG9uZW50UHJvcHM8dHlwZW9mIElucHV0PiwgJ2NsYXNzTmFtZScgfCAnc2l6ZScgfCAncmVuZGVyJz4KCi8vIFRleHQgaXMgMTYgcHggb24gYSBwaG9uZSBhdCBldmVyeSBzaXplLCBvciBpT1Mgem9vbXMgdGhlIHBhZ2UgaW4gb24gZm9jdXMuCmNvbnN0IHNpemVzOiBSZWNvcmQ8R2xhc3NJbnB1dFNpemUsIHsgaDogbnVtYmVyOyBwYWQ6IG51bWJlcjsgdGV4dDogc3RyaW5nOyBpY29uOiBzdHJpbmcgfT4gPSB7CiAgc206IHsgaDogMzIsIHBhZDogMTIsIHRleHQ6ICd0ZXh0LVsxNnB4XSBzbTp0ZXh0LVsxM3B4XScsIGljb246ICdbJl9zdmddOnNpemUtMy41JyB9LAogIG1kOiB7IGg6IDQwLCBwYWQ6IDE2LCB0ZXh0OiAndGV4dC1bMTZweF0gc206dGV4dC1zbScsIGljb246ICdbJl9zdmddOnNpemUtNCcgfSwKICBsZzogeyBoOiA0OCwgcGFkOiAxOCwgdGV4dDogJ3RleHQtWzE2cHhdJywgaWNvbjogJ1smX3N2Z106c2l6ZS1bMThweF0nIH0sCn0KCi8vIEFwYXJ0LCB0aGUgYm9keSBlbmRzIHRoaXMgZmFyIGZyb20gdGhlIGhvc3QncyBlbmQgKMOXIGl0cyBoZWlnaHQpOiB0aGUgZHJvcGxldCwgYXMgdGFsbCBhcyB0aGUKLy8gZmllbGQsIGFuZCB0aGUgZW5naW5lJ3MgZ2FwIChEUk9QTEVUX0dBUCBpbiBnbGFzcy1sYXllci50c3gsIDAuMjUpLiBUaGUgdGV4dCdzIHJvb20gY2xvc2VzIGJ5IGl0Lgpjb25zdCBBUEFSVCA9IDEuMjUKCgovLyBUaGUgbG9vayBiZWZvcmUgdGhlIGdsYXNzIGRyYXdzIChmaXJzdCBwYWludCwgYW5kIHRoZSBwZXJtYW5lbnQgbG9vayB3aXRob3V0IFdlYkdMMikuCmNvbnN0IGZhbGxiYWNrOiBSZWNvcmQ8R2xhc3NNYXRlcmlhbCwgc3RyaW5nPiA9IHsKICAvLyBUZXh0IGZvbGxvd3MgdGhlIGdsYXNzJ3Mgb3duIHRvbmUgb25jZSBpdCBkcmF3cywgc28gaXQgcmVhZHMgb24gYW55IGJhY2tkcm9wLgogIGNsZWFyOgogICAgJ2JvcmRlciBib3JkZXItYmxhY2svMTAgYmctd2hpdGUvNzAgdGV4dC1uZXV0cmFsLTkwMCBzaGFkb3ctc20gYmFja2Ryb3AtYmx1ci1tZCBkYXJrOmJvcmRlci13aGl0ZS8xNSBkYXJrOmJnLW5ldXRyYWwtOTAwLzcwIGRhcms6dGV4dC13aGl0ZSBkYXRhLVtnbGFzcy10b25lPWRhcmtdOnRleHQtd2hpdGUgZGF0YS1bZ2xhc3MtdG9uZT1saWdodF06dGV4dC1uZXV0cmFsLTkwMCcsCiAgdGludGVkOiAnJywKfQoKY29uc3QgZWFzZSA9ICdlYXNlLVtjdWJpYy1iZXppZXIoLjIsLjgsLjIsMSldIG1vdGlvbi1yZWR1Y2U6dHJhbnNpdGlvbi1ub25lJwoKLyoqCiAqIFRoZSBzaGFrZSBvZiBhIHZhbHVlIHRoYXQgZmFpbHMgaXRzIGNoZWNrOiB0aGVzZSBzdGVwcyBvZiBgdHJhbnNsYXRlWGAgKHB4KSBpbiB0aGlzIGxvbmcgKG1zKSwKICogZWFjaCBzdGVwIG9uIHRoaXMgY3VydmUgKG1vdGlvbidzIGVhc2VJbikuIEx1w6kgU3R1ZGlvJ3MgbnVtYmVyczogZG8gbm90IHR1bmUgdGhlbSBjYXN1YWxseS4KICovCmV4cG9ydCBjb25zdCBJTlBVVF9TSEFLRSA9IHsgeDogWzAsIC0yLCAyLCAtMiwgMiwgMF0sIG1zOiAyMDAsIGVhc2U6ICdjdWJpYy1iZXppZXIoLjQyLDAsMSwxKScgfQoKLyoqCiAqIEdsYXNzSW5wdXRFcnJvcidzIHBpbGwuIEl0IGNvbWVzIGluIGZyb20gYGZyb21gIG9uIGEgc3ByaW5nIChtb3Rpb24ncyBgYm91bmNlYCBhbmQKICogYHZpc3VhbER1cmF0aW9uYCksIHN0YXlzIGBoaWRlQWZ0ZXJgIG1zLCBhbmQgZ29lcyB0byBgbGVhdmVgIGluIGBsZWF2ZS5tc2Agb24gYGxlYXZlLmVhc2VgCiAqIChtb3Rpb24ncyBlYXNlT3V0KS4gTHXDqSBTdHVkaW8ncyBudW1iZXJzOiBkbyBub3QgdHVuZSB0aGVtIGNhc3VhbGx5LgogKi8KZXhwb3J0IGNvbnN0IElOUFVUX0VSUk9SID0gewogIGZyb206IHsgeTogMjAsIHNjYWxlOiAwLjksIGJsdXI6IDQgfSwKICBzcHJpbmc6IHsgYm91bmNlOiAwLjIsIHZpc3VhbER1cmF0aW9uOiAwLjIgfSwKICBoaWRlQWZ0ZXI6IDIwMDAsCiAgbGVhdmU6IHsgeTogLTIwLCBzY2FsZTogMS40LCBibHVyOiAxMiwgbXM6IDMwMCwgZWFzZTogJ2N1YmljLWJlemllcigwLDAsLjU4LDEpJyB9LAp9CgovKioKICogbW90aW9uJ3Mgc3ByaW5nIGZvciBgYm91bmNlYCBhbmQgYHZpc3VhbER1cmF0aW9uYCwgYXMgV2ViIEFuaW1hdGlvbnMgdGFrZSBpdDogYSBgbGluZWFyKClgIGN1cnZlCiAqIGFuZCB0aGUgdGltZSBpdCB0YWtlcyB0byBzZXR0bGUuIFN0aWZmbmVzcyAoMs+AIC8gKDEuMiDDlyB2aXN1YWxEdXJhdGlvbikpwrIsIGRhbXBpbmcKICogMiDDlyAoMSDiiJIgYm91bmNlKSDDlyDiiJpzdGlmZm5lc3MsIG1hc3MgMTogbW90aW9uJ3Mgb3duIGNvbnZlcnNpb24uIEl0IG92ZXJzaG9vdHMgKHNjYWxlIHBhc3QgMSwgdGhlCiAqIHBpbGwgYSBsaXR0bGUgYWJvdmUgaXRzIHBsYWNlKSwgYXMgbW90aW9uJ3MgZG9lcy4KICovCmZ1bmN0aW9uIHNwcmluZ0N1cnZlKHsgYm91bmNlLCB2aXN1YWxEdXJhdGlvbiB9OiB7IGJvdW5jZTogbnVtYmVyOyB2aXN1YWxEdXJhdGlvbjogbnVtYmVyIH0pIHsKICBjb25zdCBvbWVnYSA9ICgyICogTWF0aC5QSSkgLyAodmlzdWFsRHVyYXRpb24gKiAxLjIpCiAgY29uc3QgemV0YSA9IE1hdGgubWluKDEsIE1hdGgubWF4KDAuMDUsIDEgLSBib3VuY2UpKQogIGNvbnN0IGRhbXBlZCA9IG9tZWdhICogTWF0aC5zcXJ0KE1hdGgubWF4KDFlLTYsIDEgLSB6ZXRhICogemV0YSkpCiAgY29uc3QgbGVmdCA9ICh0OiBudW1iZXIpID0+IE1hdGguZXhwKC16ZXRhICogb21lZ2EgKiB0KSAqIChNYXRoLmNvcyhkYW1wZWQgKiB0KSArICgoemV0YSAqIG9tZWdhKSAvIGRhbXBlZCkgKiBNYXRoLnNpbihkYW1wZWQgKiB0KSkKICAvLyBTZXR0bGVkIG9uY2Ugd2hhdCBpcyBsZWZ0IG9mIHRoZSB3YXkgaXMgdW5kZXIgYSB0aG91c2FuZHRoLCBmb3IgZ29vZC4KICBjb25zdCBzZWNvbmRzID0gTWF0aC5sb2coMTAwMCAqIE1hdGguaHlwb3QoMSwgKHpldGEgKiBvbWVnYSkgLyBkYW1wZWQpKSAvICh6ZXRhICogb21lZ2EpCiAgY29uc3Qgc3RlcHMgPSA0OAogIGNvbnN0IHBvaW50cyA9IEFycmF5LmZyb20oeyBsZW5ndGg6IHN0ZXBzICsgMSB9LCAoXywgaSkgPT4gKGkgPT09IHN0ZXBzID8gMSA6IDEgLSBsZWZ0KChzZWNvbmRzICogaSkgLyBzdGVwcykpLnRvRml4ZWQoNCkpCiAgcmV0dXJuIHsgbXM6IE1hdGgucm91bmQoc2Vjb25kcyAqIDEwMDApLCBlYXNpbmc6IGBsaW5lYXIoJHtwb2ludHMuam9pbignLCAnKX0pYCB9Cn0KCmNvbnN0IHJlZHVjZWQgPSAoKSA9PiB0eXBlb2YgbWF0Y2hNZWRpYSA9PT0gJ2Z1bmN0aW9uJyAmJiBtYXRjaE1lZGlhKCcocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjogcmVkdWNlKScpLm1hdGNoZXMKCi8qKgogKiBTdGFydHMgYW4gYW5pbWF0aW9uIG9uIHRoZSBmcmFtZSBpdCB3YXMgYXNrZWQgZm9yLCBhcyBtb3Rpb24gZG9lcyAoaXRzIHRpbWUgY291bnRzIGZyb20gdGhhdAogKiBmcmFtZSdzIHN0YXJ0KSwgbm90IG9uIHRoZSBuZXh0IG9uZSwgd2hlcmUgV2ViIEFuaW1hdGlvbnMgd291bGQgYmVnaW4gaXQ6IGEgZnJhbWUgc29vbmVyLgogKi8KZnVuY3Rpb24gbm93KGFuaW1hdGlvbjogQW5pbWF0aW9uKSB7CiAgY29uc3QgdGltZSA9IGRvY3VtZW50LnRpbWVsaW5lLmN1cnJlbnRUaW1lCiAgaWYgKHRpbWUgIT09IG51bGwpIGFuaW1hdGlvbi5zdGFydFRpbWUgPSB0aW1lCiAgcmV0dXJuIGFuaW1hdGlvbgp9Cgpjb25zdCBDcm9zcyA9ICgpID0+ICgKICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPXsyLjI1fSBzdHJva2VMaW5lY2FwPSJyb3VuZCIgYXJpYS1oaWRkZW4+CiAgICA8cGF0aCBkPSJNNyA3bDEwIDEwTTE3IDcgNyAxNyIgLz4KICA8L3N2Zz4KKQoKZXhwb3J0IGZ1bmN0aW9uIEdsYXNzSW5wdXQoewogIHNpemUgPSAnbWQnLAogIHN0YXJ0LAogIGVuZCwKICBjbGVhcmFibGUgPSB0cnVlLAogIGNsZWFyTGFiZWwgPSAnQ2xlYXInLAogIHNoYWtlID0gdHJ1ZSwKICBtYXRlcmlhbCA9ICdjbGVhcicsCiAgdGludCA9IDAuNiwKICBibHVyID0gMCwKICBvcHRpY3MsCiAgY2xhc3NOYW1lID0gJycsCiAgaW5wdXRDbGFzc05hbWUgPSAnJywKICBjb250cm9sbGVyLAogIHZhbHVlLAogIGRlZmF1bHRWYWx1ZSwKICBvblZhbHVlQ2hhbmdlLAogIGRpc2FibGVkLAogIHJlYWRPbmx5LAogIC4uLnJlc3QKfTogR2xhc3NJbnB1dFByb3BzKSB7CiAgY29uc3QgcyA9IHNpemVzW3NpemVdCiAgY29uc3QgW293bl0gPSB1c2VTdGF0ZShjcmVhdGVJbnB1dENvbnRyb2xsZXIpCiAgY29uc3QgZmllbGQgPSBjb250cm9sbGVyID8/IG93bgogIC8vIFdoZXRoZXIgdGhlcmUgaXMgdGV4dDogdGhlIHZhbHVlIHdoZW4gaXQgaXMgeW91cnMsIGVsc2Ugd2hhdCB0aGUgZmllbGQgaG9sZHMgYWZ0ZXIgZWFjaCBjaGFuZ2UKICAvLyAocmVhZCBiYWNrIGZyb20gdGhlIGZpZWxkLCBzbyBhIGNoYW5nZSB5b3VyIGBvblZhbHVlQ2hhbmdlYCBjYW5jZWxzIGNoYW5nZXMgbm90aGluZyBoZXJlKS4KICBjb25zdCBbdHlwZWQsIHNldFR5cGVkXSA9IHVzZVN0YXRlKCgpID0+IChkZWZhdWx0VmFsdWUgPz8gJycpICE9PSAnJykKICBjb25zdCBmaWxsZWQgPSB2YWx1ZSAhPT0gdW5kZWZpbmVkID8gdmFsdWUgIT09ICcnIDogdHlwZWQKICBjb25zdCBvdXQgPSBjbGVhcmFibGUgJiYgZmlsbGVkICYmICFkaXNhYmxlZCAmJiAhcmVhZE9ubHkKCiAgY29uc3QgY2xlYXIgPSAoZXZlbnQ6IE1vdXNlRXZlbnQ8SFRNTEJ1dHRvbkVsZW1lbnQ+KSA9PiB7CiAgICAvLyBBcyBVSSBTREsncyBvd24gY2xlYXIgcGFydCBkb2VzOiB0aGUgY2hhbmdlIHNheXMgd2h5LCBhbmQgdGhlIGNhcmV0IGdvZXMgYmFjayB0byB0aGUgZmllbGQuCiAgICBmaWVsZC5jbGVhcih7IHJlYXNvbjogJ2NsZWFyLXByZXNzJywgZXZlbnQ6IGV2ZW50Lm5hdGl2ZUV2ZW50IH0pCiAgICBmaWVsZC5mb2N1cygpCiAgfQoKICAvLyBBIHZhbHVlIHRoYXQgZmFpbHMgaXRzIGNoZWNrIHNoYWtlcyB0aGUgZmllbGQgKElOUFVUX1NIQUtFKTogb24gYSBzdWJtaXQgKGBpbnZhbGlkYCwgYWxzbwogIC8vIHdoZW4gaXQgY29tZXMgYWdhaW4gZm9yIHRoZSBzYW1lIHZhbHVlKSBhbmQgd2hlbiBpdCBpcyBtYXJrZWQgaW52YWxpZC4gVGhlIHR3byBjb21lIHRvZ2V0aGVyCiAgLy8gb24gYSBmaXJzdCBzdWJtaXQ6IHRoZSBzZWNvbmQgaXMgbGV0IGdvIGlmIHRoZSBzaGFrZSBoYXMgb25seSBqdXN0IGJlZ3VuLgogIC8vIEluc2lkZSBVSSBTREsncyBGaWVsZCB0aGUgd2hvbGUgRmllbGQgc2hha2VzLCBpdHMgbGFiZWwgYW5kIGl0cyBtZXNzYWdlIHdpdGggdGhlIGZpZWxkLCBhcyB0aGUKICAvLyBjYXJkIGFyb3VuZCBMdcOpJ3MgZmllbGQgZG9lczsgYWxvbmUsIHRoZSBmaWVsZC4KICBjb25zdCBob3N0ID0gdXNlUmVmPEhUTUxEaXZFbGVtZW50PihudWxsKQogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBjb25zdCBnbGFzcyA9IGhvc3QuY3VycmVudAogICAgY29uc3QgaW5wdXQgPSBnbGFzcz8ucXVlcnlTZWxlY3RvcignaW5wdXQnKQogICAgY29uc3QgZWwgPSBnbGFzcz8uY2xvc2VzdDxIVE1MRWxlbWVudD4oJ1tkYXRhLXNsb3Q9ImZpZWxkIl0nKSA/PyBnbGFzcwogICAgaWYgKCFlbCB8fCAhaW5wdXQgfHwgIXNoYWtlKSByZXR1cm4KICAgIGxldCBydW5uaW5nOiBBbmltYXRpb24gfCB1bmRlZmluZWQKICAgIGNvbnN0IHBsYXkgPSAoKSA9PiB7CiAgICAgIGlmIChyZWR1Y2VkKCkpIHJldHVybgogICAgICBpZiAocnVubmluZz8ucGxheVN0YXRlID09PSAncnVubmluZycgJiYgTnVtYmVyKHJ1bm5pbmcuY3VycmVudFRpbWUgPz8gMCkgPCA2MCkgcmV0dXJuCiAgICAgIHJ1bm5pbmc/LmNhbmNlbCgpCiAgICAgIHJ1bm5pbmcgPSBub3coCiAgICAgICAgZWwuYW5pbWF0ZSgKICAgICAgICAgIElOUFVUX1NIQUtFLngubWFwKCh4KSA9PiAoeyB0cmFuc2Zvcm06IGB0cmFuc2xhdGVYKCR7eH1weClgLCBlYXNpbmc6IElOUFVUX1NIQUtFLmVhc2UgfSkpLAogICAgICAgICAgeyBkdXJhdGlvbjogSU5QVVRfU0hBS0UubXMgfSwKICAgICAgICApLAogICAgICApCiAgICB9CiAgICBsZXQgd2FzID0gaW5wdXQuZ2V0QXR0cmlidXRlKCdhcmlhLWludmFsaWQnKSA9PT0gJ3RydWUnCiAgICBjb25zdCB3YXRjaCA9IG5ldyBNdXRhdGlvbk9ic2VydmVyKCgpID0+IHsKICAgICAgY29uc3Qgbm93ID0gaW5wdXQuZ2V0QXR0cmlidXRlKCdhcmlhLWludmFsaWQnKSA9PT0gJ3RydWUnCiAgICAgIGlmIChub3cgJiYgIXdhcykgcGxheSgpCiAgICAgIHdhcyA9IG5vdwogICAgfSkKICAgIHdhdGNoLm9ic2VydmUoaW5wdXQsIHsgYXR0cmlidXRlczogdHJ1ZSwgYXR0cmlidXRlRmlsdGVyOiBbJ2FyaWEtaW52YWxpZCddIH0pCiAgICBpbnB1dC5hZGRFdmVudExpc3RlbmVyKCdpbnZhbGlkJywgcGxheSkKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIHdhdGNoLmRpc2Nvbm5lY3QoKQogICAgICBpbnB1dC5yZW1vdmVFdmVudExpc3RlbmVyKCdpbnZhbGlkJywgcGxheSkKICAgICAgcnVubmluZz8uY2FuY2VsKCkKICAgIH0KICB9LCBbc2hha2VdKQoKICAvLyBZb3VyIHdpZHRoLCBvciAxOHJlbS4KICBjb25zdCB3aWR0aCA9IC8oXnxccykhPyh3LXxtYXgtdy1mdWxsKS8udGVzdChjbGFzc05hbWUpID8gJycgOiAndy03MiBtYXgtdy1mdWxsJwogIHJldHVybiAoCiAgICA8SW5wdXRHcm91cAogICAgICByZWY9e2hvc3R9CiAgICAgIGRhdGEtZ2xhc3MtaG9zdD0iIgogICAgICBzdHlsZT17eyBoZWlnaHQ6IHMuaCwgcGFkZGluZ0xlZnQ6IHMucGFkLCBwYWRkaW5nUmlnaHQ6IHMucGFkIH19CiAgICAgIGNsYXNzTmFtZT17YGdyb3VwL2dsYXNzIHJlbGF0aXZlIGlubGluZS1mbGV4IHNocmluay0wIGN1cnNvci10ZXh0IGl0ZW1zLWNlbnRlciBnYXAtMiByb3VuZGVkLWZ1bGwgaGFzLVtpbnB1dDpkaXNhYmxlZF06Y3Vyc29yLW5vdC1hbGxvd2VkIGhhcy1baW5wdXQ6ZGlzYWJsZWRdOm9wYWNpdHktNDAgJHtzLnRleHR9ICR7cy5pY29ufSAke3dpZHRofSAke2ZhbGxiYWNrW21hdGVyaWFsXX0gJHtjbGFzc05hbWV9YH0KICAgID4KICAgICAgey8qIFRoZSBnbGFzcyBsYXllciBtdXN0IGJlIHRoZSBob3N0J3MgZmlyc3QgY2hpbGQuIFN0aWxsIHVuZGVyIHRoZSBwb2ludGVyLCBhcyBhIGZpZWxkIGlzLiAqL30KICAgICAgPEdsYXNzTGF5ZXIgbWF0ZXJpYWw9e21hdGVyaWFsfSB0aW50PXt0aW50fSBibHVyPXtibHVyfSBzd2VsbD17ZmFsc2V9IGRyb3BsZXQ9e2NsZWFyYWJsZSA/IChvdXQgPyAnYXBhcnQnIDogJ21lcmdlZCcpIDogJ25vbmUnfSBvcHRpY3M9e29wdGljc30gLz4KICAgICAge3N0YXJ0ICYmIDxzcGFuIGNsYXNzTmFtZT0iZmxleCBzaHJpbmstMCBpdGVtcy1jZW50ZXIgd2hpdGVzcGFjZS1ub3dyYXAgb3BhY2l0eS02MCBzZWxlY3Qtbm9uZSI+e3N0YXJ0fTwvc3Bhbj59CiAgICAgIDxJbnB1dAogICAgICAgIGNvbnRyb2xsZXI9e2ZpZWxkfQogICAgICAgIHZhbHVlPXt2YWx1ZX0KICAgICAgICBkZWZhdWx0VmFsdWU9e2RlZmF1bHRWYWx1ZX0KICAgICAgICBkaXNhYmxlZD17ZGlzYWJsZWR9CiAgICAgICAgcmVhZE9ubHk9e3JlYWRPbmx5fQogICAgICAgIG9uVmFsdWVDaGFuZ2U9eyhuZXh0LCBkZXRhaWxzKSA9PiB7CiAgICAgICAgICBvblZhbHVlQ2hhbmdlPy4obmV4dCwgZGV0YWlscykKICAgICAgICAgIHF1ZXVlTWljcm90YXNrKCgpID0+IHNldFR5cGVkKGZpZWxkLmdldFZhbHVlKCkgIT09ICcnKSkKICAgICAgICB9fQogICAgICAgIGNsYXNzTmFtZT17YGgtZnVsbCBtaW4tdy0wIGZsZXgtMSBiZy10cmFuc3BhcmVudCBmb250LW1lZGl1bSBvdXRsaW5lLW5vbmUgcGxhY2Vob2xkZXI6Zm9udC1ub3JtYWwgcGxhY2Vob2xkZXI6dGV4dC1jdXJyZW50LzUwIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCAke2lucHV0Q2xhc3NOYW1lfWB9CiAgICAgICAgey4uLnJlc3R9CiAgICAgIC8+CiAgICAgIHtlbmQgJiYgPHNwYW4gY2xhc3NOYW1lPSJmbGV4IHNocmluay0wIGl0ZW1zLWNlbnRlciB3aGl0ZXNwYWNlLW5vd3JhcCBvcGFjaXR5LTYwIHNlbGVjdC1ub25lIj57ZW5kfTwvc3Bhbj59CiAgICAgIHtjbGVhcmFibGUgJiYgKAogICAgICAgIDw+CiAgICAgICAgICB7LyogVGhlIHRleHQncyByb29tIGNsb3NlcyBhcyB0aGUgYm9keSBwdWxscyBiYWNrIGZyb20gdGhlIGRyb3BsZXQgKGEgY2hpbGQsIHNvIHRoZSBnbGFzcwogICAgICAgICAgICAgIHJlLXJlYWRpbmcgdGhlIGhvc3QncyBjb2xvdXJzIG5ldmVyIGN1dHMgaXRzIHRyYW5zaXRpb24pLiAqL30KICAgICAgICAgIDxzcGFuIGFyaWEtaGlkZGVuIGNsYXNzTmFtZT17YC1tbC0yIHNocmluay0wIHRyYW5zaXRpb24tW3dpZHRoXSBkdXJhdGlvbi0zMDAgJHtlYXNlfWB9IHN0eWxlPXt7IHdpZHRoOiBvdXQgPyBzLmggKiBBUEFSVCAtIHMucGFkIC8gMiA6IDAgfX0gLz4KICAgICAgICAgIHsvKiBUaGUgZHJvcGxldDogdGhlIGdsYXNzIGRyYXdzIGl0IGF0IHRoZSBob3N0J3MgZW5kIHdoaWxlIHRoZXJlIGlzIHRleHQuIFRoZSBidXR0b24KICAgICAgICAgICAgICByaWRlcyBpbiBpdCwgYW5kIGl0cyBjcm9zcyBjb21lcyBpbiBvdXQgb2YgYSBibHVyIG9uY2UgdGhlIGRyb3BsZXQgaGFzIHBpbmNoZWQgb2ZmLiAqL30KICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICBkYXRhLWdsYXNzLWRyb3A9IiIKICAgICAgICAgICAgYXJpYS1sYWJlbD17Y2xlYXJMYWJlbH0KICAgICAgICAgICAgYXJpYS1oaWRkZW49eyFvdXQgfHwgdW5kZWZpbmVkfQogICAgICAgICAgICB0YWJJbmRleD17b3V0ID8gMCA6IC0xfQogICAgICAgICAgICBvbkNsaWNrPXtjbGVhcn0KICAgICAgICAgICAgc3R5bGU9e3sgd2lkdGg6IHMuaCwgaGVpZ2h0OiBzLmggfX0KICAgICAgICAgICAgLy8gVGhlIGdsYXNzIGRyYXdzIHRoZSBkcm9wbGV0IGF0IHRoZSBob3N0J3Mgb3V0ZXIgZW5kOyB0aGUgYnV0dG9uIHNpdHMgaW5zaWRlIGl0cyBib3JkZXIsCiAgICAgICAgICAgIC8vIHNvIGl0IGlzIG1vdmVkIG91dCBieSB0aGUgY2xlYXIgbG9vaydzIDFweCBib3JkZXIgdG8ga2VlcCB0aGUgY3Jvc3MgYXQgdGhlIGRyb3BsZXQncyBjZW50cmUuCiAgICAgICAgICAgIGNsYXNzTmFtZT17YGFic29sdXRlIHRvcC0xLzIgLXRyYW5zbGF0ZS15LTEvMiAke21hdGVyaWFsID09PSAnY2xlYXInID8gJy1yaWdodC1weCcgOiAncmlnaHQtMCd9IGdyaWQgY3Vyc29yLXBvaW50ZXIgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtZnVsbCBvdXRsaW5lLW5vbmUgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLTIgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLW9mZnNldC0yIGZvY3VzLXZpc2libGU6b3V0bGluZS1bIzMyOTFGRl0gJHtvdXQgPyAnJyA6ICdwb2ludGVyLWV2ZW50cy1ub25lJ31gfQogICAgICAgICAgPgogICAgICAgICAgICA8c3BhbgogICAgICAgICAgICAgIGFyaWEtaGlkZGVuCiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgZ3JpZCBwbGFjZS1pdGVtcy1jZW50ZXIgdHJhbnNpdGlvbi1bb3BhY2l0eSxzY2FsZSxmaWx0ZXJdICR7ZWFzZX0gJHtvdXQgPyAnc2NhbGUtMTAwIG9wYWNpdHktNzAgYmx1ci1ub25lIGRlbGF5LTE1MCBkdXJhdGlvbi0zMDAnIDogJ3NjYWxlLVsuNF0gb3BhY2l0eS0wIGJsdXItWzZweF0gZHVyYXRpb24tMTUwIG1vdGlvbi1yZWR1Y2U6c2NhbGUtMTAwIG1vdGlvbi1yZWR1Y2U6Ymx1ci1ub25lJ31gfQogICAgICAgICAgICA+CiAgICAgICAgICAgICAgPENyb3NzIC8+CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvPgogICAgICApfQogICAgPC9JbnB1dEdyb3VwPgogICkKfQoKZXhwb3J0IHR5cGUgR2xhc3NJbnB1dEVycm9yUHJvcHMgPSB7CiAgLyoqIFRoZSBtZXNzYWdlLiBXcml0ZSBpdCBpbiB0aGUgcGFnZSdzIGxhbmd1YWdlLiAqLwogIGNoaWxkcmVuOiBSZWFjdE5vZGUKICAvKiogV2hlbiBpdCBzaG93cywgYXMgVUkgU0RLJ3MgRmllbGRFcnJvciB0YWtlcyBpdDogYSB2YWxpZGl0eSBmbGFnIChgJ3ZhbHVlTWlzc2luZydgLCBgJ3R5cGVNaXNtYXRjaCdg4oCmKSwgYHRydWVgIGZvciBhbiBlcnJvciBvZiB5b3VyIG93biAod2l0aCB0aGUgRmllbGQncyBgaW52YWxpZGApLCBvciBsZWZ0IG91dCBmb3IgYW55IHByb2JsZW0uICovCiAgbWF0Y2g/OiBDb21wb25lbnRQcm9wczx0eXBlb2YgRmllbGRFcnJvcj5bJ21hdGNoJ10KICAvKiogSG93IGxvbmcgdGhlIHBpbGwgc3RheXMgYmVmb3JlIGl0IGdvZXMgdXAgYW5kIG91dCwgaW4gbXM7IGAwYCBrZWVwcyBpdCB3aGlsZSB0aGUgdmFsdWUgaXMgd3JvbmcuIFRoZSBtZXNzYWdlIHN0YXlzIGZvciBzY3JlZW4gcmVhZGVycyBlaXRoZXIgd2F5LiBEZWZhdWx0IDIwMDAuICovCiAgaGlkZUFmdGVyPzogbnVtYmVyCiAgLyoqIENhbGxlZCB3aXRoIGB0cnVlYCBhcyBhIHBpbGwgY29tZXMgaW4gYW5kIGBmYWxzZWAgYXMgdGhlIGxhc3Qgb25lIHN0YXJ0cyB0byBnbywgb24gdGhlIHNhbWUgZnJhbWU6IHRoZSBwaWxsIHRha2VzIG5vIHJvb20sIHNvIHRoaXMgaXMgaG93IHdoYXQgaXMgYmVsb3cgaXQgbWFrZXMgcm9vbSAoYSBidXR0b24gdW5kZXIgdGhlIGZpZWxkIG1vdmVzIGRvd24pLiAqLwogIG9uU2hvd25DaGFuZ2U/OiAoc2hvd246IGJvb2xlYW4pID0+IHZvaWQKICAvKiogT24gdGhlIHBpbGw6IGl0cyBjb2xvdXJzLCBzYXkuICovCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0KCnR5cGUgUGlsbCA9IHsga2V5OiBudW1iZXI7IGNvbnRlbnQ6IFJlYWN0Tm9kZTsgbGVhdmluZzogYm9vbGVhbiB9CgovKioKICogVGhlIG1lc3NhZ2Ugb2YgYSBHbGFzc0lucHV0IHRoYXQgZmFpbGVkIGl0cyBjaGVjaywgYXMgYSBwaWxsIHVuZGVyIHRoZSBmaWVsZC4gUHV0IGl0IHJpZ2h0CiAqIGFmdGVyIHRoZSBHbGFzc0lucHV0IGluc2lkZSBVSSBTREsncyBGaWVsZDogaXQgdGFrZXMgbm8gcm9vbSBvZiBpdHMgb3duICh0aGUgcGlsbCBmbG9hdHMgb3ZlcgogKiB3aGF0IGlzIGJlbG93LCBhcyBhIHRvb2x0aXAgZG9lcyksIGFuZCB0aGUgRmllbGQgZGVjaWRlcyB3aGVuIGl0IHNob3dzLgogKi8KZXhwb3J0IGZ1bmN0aW9uIEdsYXNzSW5wdXRFcnJvcih7IGNoaWxkcmVuLCBtYXRjaCwgaGlkZUFmdGVyID0gSU5QVVRfRVJST1IuaGlkZUFmdGVyLCBvblNob3duQ2hhbmdlLCBjbGFzc05hbWUgPSAnJyB9OiBHbGFzc0lucHV0RXJyb3JQcm9wcykgewogIC8vIFRoZSBGaWVsZCdzIG93biBlcnJvciwgb3V0IG9mIHNpZ2h0OiBpdCBpcyB3aGF0IGRlc2NyaWJlcyB0aGUgaW5wdXQgdG8gYSBzY3JlZW4gcmVhZGVyLiBUaGUKICAvLyBwaWxsIGlzIGEgcGljdHVyZSBvZiBpdCB0aGF0IGNvbWVzIGFuZCBnb2VzIG9uIGl0cyBvd24gdGltZSAoaXQgY2FuIGdvIGJlZm9yZSB0aGUgZXJyb3IgZG9lcykuCiAgY29uc3QgW2NhcnJpZXIsIHNldENhcnJpZXJdID0gdXNlU3RhdGU8SFRNTEVsZW1lbnQgfCBudWxsPihudWxsKQogIGNvbnN0IGFuY2hvciA9IHVzZVJlZjxIVE1MRGl2RWxlbWVudD4obnVsbCkKICBjb25zdCBbcGlsbHMsIHNldFBpbGxzXSA9IHVzZVN0YXRlPFBpbGxbXT4oW10pCiAgY29uc3QgY291bnQgPSB1c2VSZWYoMCkKCiAgLy8gRXZlcnkgcGlsbCBzaG93aW5nIGdvZXMsIGFuZCwgd2l0aCBgY29udGVudGAsIGEgbmV3IG9uZSBjb21lcyBpbiBpdHMgcGxhY2UuCiAgY29uc3QgYm9ybiA9IHVzZVJlZigtSW5maW5pdHkpCiAgY29uc3QgY29udGVudCA9IHVzZVJlZihjaGlsZHJlbikKICBjb250ZW50LmN1cnJlbnQgPSBjaGlsZHJlbgogIGNvbnN0IHJlcGxhY2UgPSAobmV4dD86IFJlYWN0Tm9kZSkgPT4gewogICAgaWYgKG5leHQgIT09IHVuZGVmaW5lZCkgYm9ybi5jdXJyZW50ID0gcGVyZm9ybWFuY2Uubm93KCkKICAgIHNldFBpbGxzKChiZWZvcmUpID0+IFsuLi5iZWZvcmUubWFwKChwKSA9PiAocC5sZWF2aW5nID8gcCA6IHsgLi4ucCwgbGVhdmluZzogdHJ1ZSB9KSksIC4uLihuZXh0ICE9PSB1bmRlZmluZWQgPyBbeyBrZXk6ICsrY291bnQuY3VycmVudCwgY29udGVudDogbmV4dCwgbGVhdmluZzogZmFsc2UgfV0gOiBbXSldKQogIH0KICBjb25zdCByZXBsYWNlUmVmID0gdXNlUmVmKHJlcGxhY2UpCiAgcmVwbGFjZVJlZi5jdXJyZW50ID0gcmVwbGFjZQoKICAvLyBBIGZhaWxlZCBzdWJtaXQgKHRoZSBmaWVsZCdzIGBpbnZhbGlkYCkgYnJpbmdzIHRoZSBwaWxsIGluIGF0IG9uY2UsIG9uIHRoZSBzYW1lIGZyYW1lIGFzIHRoZQogIC8vIGZpZWxkJ3Mgc2hha2UsIHdoZW4gdGhpcyBtZXNzYWdlIGlzIHRoZSBvbmUgZm9yIHdoYXQgaXMgd3JvbmcgKGBtYXRjaGAsIHJlYWQgb2ZmIHRoZSBpbnB1dCdzCiAgLy8gb3duIHZhbGlkaXR5KTsgYWxzbyB3aGVuIHRoZSBwaWxsIHNob3dlZCBhbHJlYWR5LCBvciBoYWQgZ29uZS4KICBjb25zdCBtYXRjaFJlZiA9IHVzZVJlZihtYXRjaCkKICBtYXRjaFJlZi5jdXJyZW50ID0gbWF0Y2gKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgY29udHJvbCA9IGFuY2hvci5jdXJyZW50Py5jbG9zZXN0KCdbZGF0YS1zbG90PSJmaWVsZCJdJyk/LnF1ZXJ5U2VsZWN0b3I8SFRNTElucHV0RWxlbWVudD4oJ2lucHV0LCB0ZXh0YXJlYSwgc2VsZWN0JykKICAgIGlmICghY29udHJvbCkgcmV0dXJuCiAgICBjb25zdCBmYWlsZWQgPSAoKSA9PiB7CiAgICAgIGNvbnN0IG0gPSBtYXRjaFJlZi5jdXJyZW50CiAgICAgIGNvbnN0IG1pbmUgPSBtID09PSB1bmRlZmluZWQgPyAhY29udHJvbC52YWxpZGl0eS52YWxpZCA6IHR5cGVvZiBtID09PSAnc3RyaW5nJyA/IGNvbnRyb2wudmFsaWRpdHlbbV0gOiBmYWxzZQogICAgICAvLyAoT25lIHN1Ym1pdCBjYW4gc2VuZCBgaW52YWxpZGAgdHdpY2U6IHRoZSBicm93c2VyJ3MgY2hlY2sgYW5kIHRoZSBGaWVsZCdzIG93bi4pCiAgICAgIGlmIChtaW5lICYmIHBlcmZvcm1hbmNlLm5vdygpIC0gYm9ybi5jdXJyZW50ID4gMTAwKSByZXBsYWNlUmVmLmN1cnJlbnQoY29udGVudC5jdXJyZW50KQogICAgfQogICAgY29udHJvbC5hZGRFdmVudExpc3RlbmVyKCdpbnZhbGlkJywgZmFpbGVkKQogICAgcmV0dXJuICgpID0+IGNvbnRyb2wucmVtb3ZlRXZlbnRMaXN0ZW5lcignaW52YWxpZCcsIGZhaWxlZCkKICB9LCBbXSkKCiAgLy8gVGhlIEZpZWxkIHNob3dpbmcgdGhlIGVycm9yIGJyaW5ncyB0aGUgcGlsbCBpbiB0b28gKGFuIGVycm9yIG9mIHlvdXIgb3duLCBgaW52YWxpZGAgb24gdGhlCiAgLy8gRmllbGQpLCB1bmxlc3MgYSBzdWJtaXQganVzdCBkaWQ7IHRoZSBGaWVsZCBsZXR0aW5nIGl0IGdvICh0aGUgdmFsdWUgaXMgcmlnaHQpIHRha2VzIGl0IGF3YXkuCiAgdXNlTGF5b3V0RWZmZWN0KCgpID0+IHsKICAgIGlmICghY2FycmllcikgcmV0dXJuIHJlcGxhY2VSZWYuY3VycmVudCgpCiAgICBpZiAocGVyZm9ybWFuY2Uubm93KCkgLSBib3JuLmN1cnJlbnQgPiAxNTApIHJlcGxhY2VSZWYuY3VycmVudChjb250ZW50LmN1cnJlbnQpCiAgfSwgW2NhcnJpZXJdKQoKICAvLyBUaGUgbmV3ZXN0IHBpbGwgZ29lcyBgaGlkZUFmdGVyYCBtcyBhZnRlciBpdCBjYW1lLgogIGNvbnN0IG5ld2VzdCA9IFsuLi5waWxsc10ucmV2ZXJzZSgpLmZpbmQoKHApID0+ICFwLmxlYXZpbmcpCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghbmV3ZXN0IHx8ICFoaWRlQWZ0ZXIpIHJldHVybgogICAgY29uc3QgaWQgPSBzZXRUaW1lb3V0KCgpID0+IHNldFBpbGxzKChiZWZvcmUpID0+IGJlZm9yZS5tYXAoKHApID0+IChwLmtleSA9PT0gbmV3ZXN0LmtleSA/IHsgLi4ucCwgbGVhdmluZzogdHJ1ZSB9IDogcCkpKSwgaGlkZUFmdGVyKQogICAgcmV0dXJuICgpID0+IGNsZWFyVGltZW91dChpZCkKICB9LCBbbmV3ZXN0LCBoaWRlQWZ0ZXJdKQoKICAvLyBXaGV0aGVyIGEgcGlsbCBpcyBzaG93aW5nIChvbmUgdGhhdCBpcyBub3Qgb24gaXRzIHdheSBvdXQpLCB0b2xkIGFzIGl0IGNoYW5nZXMsIGJlZm9yZSBwYWludC4KICBjb25zdCBzaG93biA9IHBpbGxzLnNvbWUoKHApID0+ICFwLmxlYXZpbmcpCiAgY29uc3QgdGVsbCA9IHVzZVJlZihvblNob3duQ2hhbmdlKQogIHRlbGwuY3VycmVudCA9IG9uU2hvd25DaGFuZ2UKICBjb25zdCB0b2xkID0gdXNlUmVmKGZhbHNlKQogIHVzZUxheW91dEVmZmVjdCgoKSA9PiB7CiAgICBpZiAoc2hvd24gPT09IHRvbGQuY3VycmVudCkgcmV0dXJuCiAgICB0b2xkLmN1cnJlbnQgPSBzaG93bgogICAgdGVsbC5jdXJyZW50Py4oc2hvd24pCiAgfSwgW3Nob3duXSkKCiAgcmV0dXJuICgKICAgIDxkaXYgcmVmPXthbmNob3J9IGNsYXNzTmFtZT0icmVsYXRpdmUgaC0wIj4KICAgICAgPEZpZWxkRXJyb3IgbWF0Y2g9e21hdGNofSByZW5kZXI9ezxkaXYgcmVmPXtzZXRDYXJyaWVyfSBjbGFzc05hbWU9InNyLW9ubHkiIC8+fT4KICAgICAgICB7Y2hpbGRyZW59CiAgICAgIDwvRmllbGRFcnJvcj4KICAgICAgey8qIE9uZSBjZWxsOiBhIHBpbGwgdGhhdCBsZWF2ZXMgYW5kIHRoZSBvbmUgdGhhdCB0YWtlcyBpdHMgcGxhY2UgbGllIG9uZSBvdmVyIHRoZSBvdGhlci4gKi99CiAgICAgIDxkaXYgYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJwb2ludGVyLWV2ZW50cy1ub25lIGFic29sdXRlIGluc2V0LXgtMCB0b3AtMSB6LTEwIGdyaWQganVzdGlmeS1pdGVtcy1jZW50ZXIiPgogICAgICAgIHtwaWxscy5tYXAoKHApID0+ICgKICAgICAgICAgIDxFcnJvclBpbGwga2V5PXtwLmtleX0gY29udGVudD17cC5jb250ZW50fSBsZWF2aW5nPXtwLmxlYXZpbmd9IGNsYXNzTmFtZT17Y2xhc3NOYW1lfSBvbkdvbmU9eygpID0+IHNldFBpbGxzKChiZWZvcmUpID0+IGJlZm9yZS5maWx0ZXIoKHEpID0+IHEua2V5ICE9PSBwLmtleSkpfSAvPgogICAgICAgICkpfQogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogICkKfQoKZnVuY3Rpb24gRXJyb3JQaWxsKHsgY29udGVudCwgbGVhdmluZywgY2xhc3NOYW1lLCBvbkdvbmUgfTogeyBjb250ZW50OiBSZWFjdE5vZGU7IGxlYXZpbmc6IGJvb2xlYW47IGNsYXNzTmFtZTogc3RyaW5nOyBvbkdvbmU6ICgpID0+IHZvaWQgfSkgewogIGNvbnN0IGVsID0gdXNlUmVmPEhUTUxTcGFuRWxlbWVudD4obnVsbCkKICBjb25zdCBhcnJpdmFsID0gdXNlUmVmPEFuaW1hdGlvbiB8IG51bGw+KG51bGwpCiAgY29uc3QgZ29uZSA9IHVzZVJlZihvbkdvbmUpCiAgZ29uZS5jdXJyZW50ID0gb25Hb25lCgogIC8vIEluOiBmcm9tIGJlbG93LCBhIGxpdHRsZSBzbWFsbCBhbmQgYmx1cnJlZCwgb24gdGhlIHNwcmluZyAoSU5QVVRfRVJST1IpLgogIHVzZUxheW91dEVmZmVjdCgoKSA9PiB7CiAgICBjb25zdCBub2RlID0gZWwuY3VycmVudAogICAgaWYgKCFub2RlKSByZXR1cm4KICAgIGNvbnN0IHsgZnJvbSwgc3ByaW5nIH0gPSBJTlBVVF9FUlJPUgogICAgY29uc3QgY3VydmUgPSBzcHJpbmdDdXJ2ZShzcHJpbmcpCiAgICBhcnJpdmFsLmN1cnJlbnQgPSByZWR1Y2VkKCkKICAgICAgPyBub2RlLmFuaW1hdGUoW3sgb3BhY2l0eTogMCB9LCB7IG9wYWNpdHk6IDEgfV0sIHsgZHVyYXRpb246IDE1MCwgZWFzaW5nOiAnZWFzZS1vdXQnIH0pCiAgICAgIDogbm93KG5vZGUuYW5pbWF0ZSgKICAgICAgICAgIFsKICAgICAgICAgICAgeyBvcGFjaXR5OiAwLCB0cmFuc2Zvcm06IGB0cmFuc2xhdGVZKCR7ZnJvbS55fXB4KSBzY2FsZSgke2Zyb20uc2NhbGV9KWAsIGZpbHRlcjogYGJsdXIoJHtmcm9tLmJsdXJ9cHgpYCB9LAogICAgICAgICAgICB7IG9wYWNpdHk6IDEsIHRyYW5zZm9ybTogJ3RyYW5zbGF0ZVkoMHB4KSBzY2FsZSgxKScsIGZpbHRlcjogJ2JsdXIoMHB4KScgfSwKICAgICAgICAgIF0sCiAgICAgICAgICB7IGR1cmF0aW9uOiBjdXJ2ZS5tcywgZWFzaW5nOiBjdXJ2ZS5lYXNpbmcgfSwKICAgICAgICApKQogIH0sIFtdKQoKICAvLyBPdXQ6IHVwLCBsYXJnZXIgYW5kIGludG8gYSBibHVyLCBmcm9tIHdoZXJldmVyIGl0IGlzIChhbHNvIGhhbGZ3YXkgaW4pLgogIHVzZUxheW91dEVmZmVjdCgoKSA9PiB7CiAgICBjb25zdCBub2RlID0gZWwuY3VycmVudAogICAgaWYgKCFsZWF2aW5nIHx8ICFub2RlKSByZXR1cm4KICAgIGNvbnN0IHsgbGVhdmUgfSA9IElOUFVUX0VSUk9SCiAgICBjb25zdCBjb21pbmcgPSBhcnJpdmFsLmN1cnJlbnQKICAgIGlmIChjb21pbmcgJiYgY29taW5nLnBsYXlTdGF0ZSAhPT0gJ2ZpbmlzaGVkJykgY29taW5nLmNvbW1pdFN0eWxlcygpCiAgICBjb21pbmc/LmNhbmNlbCgpCiAgICBjb25zdCBvdXQgPSByZWR1Y2VkKCkKICAgICAgPyBub2RlLmFuaW1hdGUoW3sgb3BhY2l0eTogMCB9XSwgeyBkdXJhdGlvbjogMTUwLCBlYXNpbmc6ICdlYXNlLW91dCcsIGZpbGw6ICdmb3J3YXJkcycgfSkKICAgICAgOiBub3cobm9kZS5hbmltYXRlKFt7IG9wYWNpdHk6IDAsIHRyYW5zZm9ybTogYHRyYW5zbGF0ZVkoJHtsZWF2ZS55fXB4KSBzY2FsZSgke2xlYXZlLnNjYWxlfSlgLCBmaWx0ZXI6IGBibHVyKCR7bGVhdmUuYmx1cn1weClgIH1dLCB7IGR1cmF0aW9uOiBsZWF2ZS5tcywgZWFzaW5nOiBsZWF2ZS5lYXNlLCBmaWxsOiAnZm9yd2FyZHMnIH0pKQogICAgb3V0Lm9uZmluaXNoID0gKCkgPT4gZ29uZS5jdXJyZW50KCkKICAgIHJldHVybiAoKSA9PiBvdXQuY2FuY2VsKCkKICB9LCBbbGVhdmluZ10pCgogIHJldHVybiAoCiAgICA8c3BhbgogICAgICByZWY9e2VsfQogICAgICBjbGFzc05hbWU9e2BbZ3JpZC1hcmVhOjEvMV0gcm91bmRlZC1mdWxsIGJnLVsjQ0UyQzNDMUZdIHB4LTMuNSBweS0xLjUgdGV4dC1zbSBsZWFkaW5nLTUgdHJhY2tpbmctWzAuMDJlbV0gd2hpdGVzcGFjZS1ub3dyYXAgdGV4dC1bI0ExMkQzOV0gYmFja2Ryb3AtYmx1ci1bM3B4XSBkYXJrOmJnLVsjRkY1QzZDMjldIGRhcms6dGV4dC1bI0ZGQTNBQ10gJHtjbGFzc05hbWV9YH0KICAgID4KICAgICAge2NvbnRlbnR9CiAgICA8L3NwYW4+CiAgKQp9CgpleHBvcnQgZGVmYXVsdCBHbGFzc0lucHV0Cg==
+import { FieldError } from '@ui-sdk/react/field'
+import { Input, InputGroup, createInputController } from '@ui-sdk/react/input'
+import { useEffect, useLayoutEffect, useRef, useState, type ComponentProps, type MouseEvent, type ReactNode } from 'react'
+
+import { GlassLayer, type GlassMaterial, type GlassOptics } from './glass-layer'
+
+export type GlassInputSize = 'sm' | 'md' | 'lg'
+
+export type GlassInputProps = {
+  /** 32, 40 or 48 px tall. Default `md`. */
+  size?: GlassInputSize
+  /** Inside the glass, before the text: an icon, or text such as `https://`. Not part of the value. */
+  start?: ReactNode
+  /** Inside the glass, after the text (before the droplet): an icon, or text such as `.com`. */
+  end?: ReactNode
+  /** A clear button that pinches off the field's end as a droplet while there is text. Default `true`. */
+  clearable?: boolean
+  /** The clear button's accessible name. Write it in the page's language. Default `'Clear'`. */
+  clearLabel?: string
+  /** Shake from side to side when the value fails its check (a submit, or a Field's `invalid`); inside a Field the whole Field shakes, its label and message too. Default `true`. */
+  shake?: boolean
+  /** Glass look. Default `clear`: frosts and bends what is behind. `tinted` takes the field's own `bg-*` class. */
+  material?: GlassMaterial
+  /** Clear glass: how much tint covers the backdrop (0–1, default 0.6, as Button's). */
+  tint?: number
+  /** Clear glass: how much the backdrop is frosted, in px like CSS `blur()` (default 0: clear, as Button's). */
+  blur?: number
+  /** Fine-tuning of the glass (see GlassOptics). */
+  optics?: GlassOptics
+  /** On the glass: its width (`w-80`, `w-full`; 18rem by default) and, for tinted glass, its `bg-*`. */
+  className?: string
+  /** On the native input inside. */
+  inputClassName?: string
+} & Omit<ComponentProps<typeof Input>, 'className' | 'size' | 'render'>
+
+// Text is 16 px on a phone at every size, or iOS zooms the page in on focus.
+const sizes: Record<GlassInputSize, { h: number; pad: number; text: string; icon: string }> = {
+  sm: { h: 32, pad: 12, text: 'text-[16px] sm:text-[13px]', icon: '[&_svg]:size-3.5' },
+  md: { h: 40, pad: 16, text: 'text-[16px] sm:text-sm', icon: '[&_svg]:size-4' },
+  lg: { h: 48, pad: 18, text: 'text-[16px]', icon: '[&_svg]:size-[18px]' },
+}
+
+// Apart, the body ends this far from the host's end (× its height): the droplet, as tall as the
+// field, and the engine's gap (DROPLET_GAP in glass-layer.tsx, 0.25). The text's room closes by it.
+const APART = 1.25
+
+
+// The look before the glass draws (first paint, and the permanent look without WebGL2).
+const fallback: Record<GlassMaterial, string> = {
+  // Text follows the glass's own tone once it draws, so it reads on any backdrop.
+  clear:
+    'border border-black/10 bg-white/70 text-neutral-900 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-neutral-900/70 dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900',
+  tinted: '',
+}
+
+const ease = 'ease-[cubic-bezier(.2,.8,.2,1)] motion-reduce:transition-none'
+
+/**
+ * The shake of a value that fails its check: these steps of `translateX` (px) in this long (ms),
+ * each step on this curve (motion's easeIn). Lué Studio's numbers: do not tune them casually.
+ */
+export const INPUT_SHAKE = { x: [0, -2, 2, -2, 2, 0], ms: 200, ease: 'cubic-bezier(.42,0,1,1)' }
+
+/**
+ * GlassInputError's pill. It comes in from `from` on a spring (motion's `bounce` and
+ * `visualDuration`), stays `hideAfter` ms, and goes to `leave` in `leave.ms` on `leave.ease`
+ * (motion's easeOut). Lué Studio's numbers: do not tune them casually.
+ */
+export const INPUT_ERROR = {
+  from: { y: 20, scale: 0.9, blur: 4 },
+  spring: { bounce: 0.2, visualDuration: 0.2 },
+  hideAfter: 2000,
+  leave: { y: -20, scale: 1.4, blur: 12, ms: 300, ease: 'cubic-bezier(0,0,.58,1)' },
+}
+
+/**
+ * motion's spring for `bounce` and `visualDuration`, as Web Animations take it: a `linear()` curve
+ * and the time it takes to settle. Stiffness (2π / (1.2 × visualDuration))², damping
+ * 2 × (1 − bounce) × √stiffness, mass 1: motion's own conversion. It overshoots (scale past 1, the
+ * pill a little above its place), as motion's does.
+ */
+function springCurve({ bounce, visualDuration }: { bounce: number; visualDuration: number }) {
+  const omega = (2 * Math.PI) / (visualDuration * 1.2)
+  const zeta = Math.min(1, Math.max(0.05, 1 - bounce))
+  const damped = omega * Math.sqrt(Math.max(1e-6, 1 - zeta * zeta))
+  const left = (t: number) => Math.exp(-zeta * omega * t) * (Math.cos(damped * t) + ((zeta * omega) / damped) * Math.sin(damped * t))
+  // Settled once what is left of the way is under a thousandth, for good.
+  const seconds = Math.log(1000 * Math.hypot(1, (zeta * omega) / damped)) / (zeta * omega)
+  const steps = 48
+  const points = Array.from({ length: steps + 1 }, (_, i) => (i === steps ? 1 : 1 - left((seconds * i) / steps)).toFixed(4))
+  return { ms: Math.round(seconds * 1000), easing: `linear(${points.join(', ')})` }
+}
+
+const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/**
+ * Starts an animation on the frame it was asked for, as motion does (its time counts from that
+ * frame's start), not on the next one, where Web Animations would begin it: a frame sooner.
+ */
+function now(animation: Animation) {
+  const time = document.timeline.currentTime
+  if (time !== null) animation.startTime = time
+  return animation
+}
+
+const Cross = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.25} strokeLinecap="round" aria-hidden>
+    <path d="M7 7l10 10M17 7 7 17" />
+  </svg>
+)
+
+export function GlassInput({
+  size = 'md',
+  start,
+  end,
+  clearable = true,
+  clearLabel = 'Clear',
+  shake = true,
+  material = 'clear',
+  tint = 0.6,
+  blur = 0,
+  optics,
+  className = '',
+  inputClassName = '',
+  controller,
+  value,
+  defaultValue,
+  onValueChange,
+  disabled,
+  readOnly,
+  ...rest
+}: GlassInputProps) {
+  const s = sizes[size]
+  const [own] = useState(createInputController)
+  const field = controller ?? own
+  // Whether there is text: the value when it is yours, else what the field holds after each change
+  // (read back from the field, so a change your `onValueChange` cancels changes nothing here).
+  const [typed, setTyped] = useState(() => (defaultValue ?? '') !== '')
+  const filled = value !== undefined ? value !== '' : typed
+  const out = clearable && filled && !disabled && !readOnly
+
+  const clear = (event: MouseEvent<HTMLButtonElement>) => {
+    // As UI SDK's own clear part does: the change says why, and the caret goes back to the field.
+    field.clear({ reason: 'clear-press', event: event.nativeEvent })
+    field.focus()
+  }
+
+  // A value that fails its check shakes the field (INPUT_SHAKE): on a submit (`invalid`, also
+  // when it comes again for the same value) and when it is marked invalid. The two come together
+  // on a first submit: the second is let go if the shake has only just begun.
+  // Inside UI SDK's Field the whole Field shakes, its label and its message with the field, as the
+  // card around Lué's field does; alone, the field.
+  const host = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const glass = host.current
+    const input = glass?.querySelector('input')
+    const el = glass?.closest<HTMLElement>('[data-slot="field"]') ?? glass
+    if (!el || !input || !shake) return
+    let running: Animation | undefined
+    const play = () => {
+      if (reduced()) return
+      if (running?.playState === 'running' && Number(running.currentTime ?? 0) < 60) return
+      running?.cancel()
+      running = now(
+        el.animate(
+          INPUT_SHAKE.x.map((x) => ({ transform: `translateX(${x}px)`, easing: INPUT_SHAKE.ease })),
+          { duration: INPUT_SHAKE.ms },
+        ),
+      )
+    }
+    let was = input.getAttribute('aria-invalid') === 'true'
+    const watch = new MutationObserver(() => {
+      const now = input.getAttribute('aria-invalid') === 'true'
+      if (now && !was) play()
+      was = now
+    })
+    watch.observe(input, { attributes: true, attributeFilter: ['aria-invalid'] })
+    input.addEventListener('invalid', play)
+    return () => {
+      watch.disconnect()
+      input.removeEventListener('invalid', play)
+      running?.cancel()
+    }
+  }, [shake])
+
+  // Your width, or 18rem.
+  const width = /(^|\s)!?(w-|max-w-full)/.test(className) ? '' : 'w-72 max-w-full'
+  return (
+    <InputGroup
+      ref={host}
+      data-glass-host=""
+      style={{ height: s.h, paddingLeft: s.pad, paddingRight: s.pad }}
+      className={`group/glass relative inline-flex shrink-0 cursor-text items-center gap-2 rounded-full has-[input:disabled]:cursor-not-allowed has-[input:disabled]:opacity-40 ${s.text} ${s.icon} ${width} ${fallback[material]} ${className}`}
+    >
+      {/* The glass layer must be the host's first child. Still under the pointer, as a field is. */}
+      <GlassLayer material={material} tint={tint} blur={blur} swell={false} droplet={clearable ? (out ? 'apart' : 'merged') : 'none'} optics={optics} />
+      {start && <span className="flex shrink-0 items-center whitespace-nowrap opacity-60 select-none">{start}</span>}
+      <Input
+        controller={field}
+        value={value}
+        defaultValue={defaultValue}
+        disabled={disabled}
+        readOnly={readOnly}
+        onValueChange={(next, details) => {
+          onValueChange?.(next, details)
+          queueMicrotask(() => setTyped(field.getValue() !== ''))
+        }}
+        className={`h-full min-w-0 flex-1 bg-transparent font-medium outline-none placeholder:font-normal placeholder:text-current/50 disabled:cursor-not-allowed ${inputClassName}`}
+        {...rest}
+      />
+      {end && <span className="flex shrink-0 items-center whitespace-nowrap opacity-60 select-none">{end}</span>}
+      {clearable && (
+        <>
+          {/* The text's room closes as the body pulls back from the droplet (a child, so the glass
+              re-reading the host's colours never cuts its transition). */}
+          <span aria-hidden className={`-ml-2 shrink-0 transition-[width] duration-300 ${ease}`} style={{ width: out ? s.h * APART - s.pad / 2 : 0 }} />
+          {/* The droplet: the glass draws it at the host's end while there is text. The button
+              rides in it, and its cross comes in out of a blur once the droplet has pinched off. */}
+          <button
+            type="button"
+            data-glass-drop=""
+            aria-label={clearLabel}
+            aria-hidden={!out || undefined}
+            tabIndex={out ? 0 : -1}
+            onClick={clear}
+            style={{ width: s.h, height: s.h }}
+            // The glass draws the droplet at the host's outer end; the button sits inside its border,
+            // so it is moved out by the clear look's 1px border to keep the cross at the droplet's centre.
+            className={`absolute top-1/2 -translate-y-1/2 ${material === 'clear' ? '-right-px' : 'right-0'} grid cursor-pointer place-items-center rounded-full outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3291FF] ${out ? '' : 'pointer-events-none'}`}
+          >
+            <span
+              aria-hidden
+              className={`grid place-items-center transition-[opacity,scale,filter] ${ease} ${out ? 'scale-100 opacity-70 blur-none delay-150 duration-300' : 'scale-[.4] opacity-0 blur-[6px] duration-150 motion-reduce:scale-100 motion-reduce:blur-none'}`}
+            >
+              <Cross />
+            </span>
+          </button>
+        </>
+      )}
+    </InputGroup>
+  )
+}
+
+export type GlassInputErrorProps = {
+  /** The message. Write it in the page's language. */
+  children: ReactNode
+  /** When it shows, as UI SDK's FieldError takes it: a validity flag (`'valueMissing'`, `'typeMismatch'`…), `true` for an error of your own (with the Field's `invalid`), or left out for any problem. */
+  match?: ComponentProps<typeof FieldError>['match']
+  /** How long the pill stays before it goes up and out, in ms; `0` keeps it while the value is wrong. The message stays for screen readers either way. Default 2000. */
+  hideAfter?: number
+  /** Called with `true` as a pill comes in and `false` as the last one starts to go, on the same frame: the pill takes no room, so this is how what is below it makes room (a button under the field moves down). */
+  onShownChange?: (shown: boolean) => void
+  /** On the pill: its colours, say. */
+  className?: string
+}
+
+type Pill = { key: number; content: ReactNode; leaving: boolean }
+
+/**
+ * The message of a GlassInput that failed its check, as a pill under the field. Put it right
+ * after the GlassInput inside UI SDK's Field: it takes no room of its own (the pill floats over
+ * what is below, as a tooltip does), and the Field decides when it shows.
+ */
+export function GlassInputError({ children, match, hideAfter = INPUT_ERROR.hideAfter, onShownChange, className = '' }: GlassInputErrorProps) {
+  // The Field's own error, out of sight: it is what describes the input to a screen reader. The
+  // pill is a picture of it that comes and goes on its own time (it can go before the error does).
+  const [carrier, setCarrier] = useState<HTMLElement | null>(null)
+  const anchor = useRef<HTMLDivElement>(null)
+  const [pills, setPills] = useState<Pill[]>([])
+  const count = useRef(0)
+
+  // Every pill showing goes, and, with `content`, a new one comes in its place.
+  const born = useRef(-Infinity)
+  const content = useRef(children)
+  content.current = children
+  const replace = (next?: ReactNode) => {
+    if (next !== undefined) born.current = performance.now()
+    setPills((before) => [...before.map((p) => (p.leaving ? p : { ...p, leaving: true })), ...(next !== undefined ? [{ key: ++count.current, content: next, leaving: false }] : [])])
+  }
+  const replaceRef = useRef(replace)
+  replaceRef.current = replace
+
+  // A failed submit (the field's `invalid`) brings the pill in at once, on the same frame as the
+  // field's shake, when this message is the one for what is wrong (`match`, read off the input's
+  // own validity); also when the pill showed already, or had gone.
+  const matchRef = useRef(match)
+  matchRef.current = match
+  useEffect(() => {
+    const control = anchor.current?.closest('[data-slot="field"]')?.querySelector<HTMLInputElement>('input, textarea, select')
+    if (!control) return
+    const failed = () => {
+      const m = matchRef.current
+      const mine = m === undefined ? !control.validity.valid : typeof m === 'string' ? control.validity[m] : false
+      // (One submit can send `invalid` twice: the browser's check and the Field's own.)
+      if (mine && performance.now() - born.current > 100) replaceRef.current(content.current)
+    }
+    control.addEventListener('invalid', failed)
+    return () => control.removeEventListener('invalid', failed)
+  }, [])
+
+  // The Field showing the error brings the pill in too (an error of your own, `invalid` on the
+  // Field), unless a submit just did; the Field letting it go (the value is right) takes it away.
+  useLayoutEffect(() => {
+    if (!carrier) return replaceRef.current()
+    if (performance.now() - born.current > 150) replaceRef.current(content.current)
+  }, [carrier])
+
+  // The newest pill goes `hideAfter` ms after it came.
+  const newest = [...pills].reverse().find((p) => !p.leaving)
+  useEffect(() => {
+    if (!newest || !hideAfter) return
+    const id = setTimeout(() => setPills((before) => before.map((p) => (p.key === newest.key ? { ...p, leaving: true } : p))), hideAfter)
+    return () => clearTimeout(id)
+  }, [newest, hideAfter])
+
+  // Whether a pill is showing (one that is not on its way out), told as it changes, before paint.
+  const shown = pills.some((p) => !p.leaving)
+  const tell = useRef(onShownChange)
+  tell.current = onShownChange
+  const told = useRef(false)
+  useLayoutEffect(() => {
+    if (shown === told.current) return
+    told.current = shown
+    tell.current?.(shown)
+  }, [shown])
+
+  return (
+    <div ref={anchor} className="relative h-0">
+      <FieldError match={match} render={<div ref={setCarrier} className="sr-only" />}>
+        {children}
+      </FieldError>
+      {/* One cell: a pill that leaves and the one that takes its place lie one over the other. */}
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-1 z-10 grid justify-items-center">
+        {pills.map((p) => (
+          <ErrorPill key={p.key} content={p.content} leaving={p.leaving} className={className} onGone={() => setPills((before) => before.filter((q) => q.key !== p.key))} />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function ErrorPill({ content, leaving, className, onGone }: { content: ReactNode; leaving: boolean; className: string; onGone: () => void }) {
+  const el = useRef<HTMLSpanElement>(null)
+  const arrival = useRef<Animation | null>(null)
+  const gone = useRef(onGone)
+  gone.current = onGone
+
+  // In: from below, a little small and blurred, on the spring (INPUT_ERROR).
+  useLayoutEffect(() => {
+    const node = el.current
+    if (!node) return
+    const { from, spring } = INPUT_ERROR
+    const curve = springCurve(spring)
+    arrival.current = reduced()
+      ? node.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150, easing: 'ease-out' })
+      : now(node.animate(
+          [
+            { opacity: 0, transform: `translateY(${from.y}px) scale(${from.scale})`, filter: `blur(${from.blur}px)` },
+            { opacity: 1, transform: 'translateY(0px) scale(1)', filter: 'blur(0px)' },
+          ],
+          { duration: curve.ms, easing: curve.easing },
+        ))
+  }, [])
+
+  // Out: up, larger and into a blur, from wherever it is (also halfway in).
+  useLayoutEffect(() => {
+    const node = el.current
+    if (!leaving || !node) return
+    const { leave } = INPUT_ERROR
+    const coming = arrival.current
+    if (coming && coming.playState !== 'finished') coming.commitStyles()
+    coming?.cancel()
+    const out = reduced()
+      ? node.animate([{ opacity: 0 }], { duration: 150, easing: 'ease-out', fill: 'forwards' })
+      : now(node.animate([{ opacity: 0, transform: `translateY(${leave.y}px) scale(${leave.scale})`, filter: `blur(${leave.blur}px)` }], { duration: leave.ms, easing: leave.ease, fill: 'forwards' }))
+    out.onfinish = () => gone.current()
+    return () => out.cancel()
+  }, [leaving])
+
+  return (
+    <span
+      ref={el}
+      className={`[grid-area:1/1] rounded-full bg-[#CE2C3C1F] px-3.5 py-1.5 text-sm leading-5 tracking-[0.02em] whitespace-nowrap text-[#A12D39] backdrop-blur-[3px] dark:bg-[#FF5C6C29] dark:text-[#FFA3AC] ${className}`}
+    >
+      {content}
+    </span>
+  )
+}
+
+export default GlassInput

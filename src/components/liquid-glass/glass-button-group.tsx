@@ -1,1 +1,291 @@
-J3VzZSBjbGllbnQnCgovLyBHbGFzc0J1dHRvbkdyb3VwIOKAlCByZWxhdGVkIGFjdGlvbnMgaW4gb25lIGJvZHkgb2YgbGlxdWlkIGdsYXNzLiBUaGUgYnV0dG9ucyBzaGFyZSBhIHNpbmdsZQovLyBsZW5zOiBwb2ludCBhdCBhbnkgb2YgdGhlbSBhbmQgdGhlIHdob2xlIGJvZHkgc3dlbGxzLCBwcmVzcyBvbmUgYW5kIGl0IGdyb3dzLgovLwovLyAgIDxHbGFzc0J1dHRvbkdyb3VwIGFyaWEtbGFiZWw9Ik1lc3NhZ2UiPgovLyAgICAgPEdsYXNzQnV0dG9uR3JvdXBJdGVtPkFyY2hpdmU8L0dsYXNzQnV0dG9uR3JvdXBJdGVtPgovLyAgICAgPEdsYXNzQnV0dG9uR3JvdXBJdGVtPlJlcG9ydDwvR2xhc3NCdXR0b25Hcm91cEl0ZW0+Ci8vICAgICA8R2xhc3NCdXR0b25Hcm91cFNlcGFyYXRvciAvPgovLyAgICAgPEdsYXNzQnV0dG9uR3JvdXBJdGVtIGFyaWEtbGFiZWw9Ik1vcmUiPjxFbGxpcHNpcyAvPjwvR2xhc3NCdXR0b25Hcm91cEl0ZW0+Ci8vICAgPC9HbGFzc0J1dHRvbkdyb3VwPgovLwovLyBOZXN0IGdyb3VwcyB0byBrZWVwIHNvbWUgYWN0aW9ucyB0b2dldGhlciBhbmQgc29tZSBhcGFydDogdGhlIG91dGVyIGdyb3VwIG9ubHkgc3BhY2VzIHRoZW0uCi8vCi8vICAgPEdsYXNzQnV0dG9uR3JvdXAgYXJpYS1sYWJlbD0iTWVzc2FnZSI+Ci8vICAgICA8R2xhc3NCdXR0b25Hcm91cD48R2xhc3NCdXR0b25Hcm91cEl0ZW0gYXJpYS1sYWJlbD0iQmFjayI+PEFycm93TGVmdCAvPjwvR2xhc3NCdXR0b25Hcm91cEl0ZW0+PC9HbGFzc0J1dHRvbkdyb3VwPgovLyAgICAgPEdsYXNzQnV0dG9uR3JvdXA+4oCmQXJjaGl2ZSwgUmVwb3J04oCmPC9HbGFzc0J1dHRvbkdyb3VwPgovLyAgIDwvR2xhc3NCdXR0b25Hcm91cD4KLy8KLy8gQW4gaXRlbSB0aGF0IGlzIGFuIGljb24gY2FuIHNob3cgaXRzIHdvcmQgdW5kZXIgdGhlIHBvaW50ZXIgb3IgdGhlIGtleWJvYXJkJ3MgZm9jdXM6IGdpdmUgaXQKLy8gdGhlIHdvcmQgKGByZXZlYWxgKS4gVGhlIGljb24gc3RheXMsIHRoZSB3b3JkIGNvbWVzIGluIGJlc2lkZSBpdCBhbmQgdGhlIGJvZHkgZ3Jvd3Mgd2l0aCBpdC4KLy8KLy8gICA8R2xhc3NCdXR0b25Hcm91cEl0ZW0gcmV2ZWFsPSJCYWNrIj48QXJyb3dMZWZ0IC8+PC9HbGFzc0J1dHRvbkdyb3VwSXRlbT4KLy8KLy8gVGhlIGdsYXNzIGlzIEJ1dHRvbidzLiBJdCBpcyB0aW50ZWQgd2hpdGUgdW5sZXNzIHlvdSBjb2xvdXIgaXQgd2l0aCBhIGBiZy0qYCBjbGFzcyBvZiB5b3VyCi8vIG93biAoYGNsYXNzTmFtZT0iYmctYmx1ZS02MDAgdGV4dC13aGl0ZSJgKTsgYG1hdGVyaWFsPSJjbGVhciJgIGJlbmRzIHRoZSBwYWdlIGJlaGluZCBpdAovLyBpbnN0ZWFkLiBUaGUgaXRlbXMgYXJlIHBsYWluCi8vIGJ1dHRvbnMgd2l0aCBubyBnbGFzcyBvZiB0aGVpciBvd246IGRvIG5vdCBwdXQgYSBHbGFzc0J1dHRvbiBpbnNpZGUuCi8vIFRoZSBncm91cCBpcyBhIHRvb2xiYXI6IG9uZSB0YWIgc3RvcCBmb3IgYWxsIG9mIGl0LCB0aGUgYXJyb3cga2V5cyAoSG9tZSBhbmQgRW5kIHRvbykgbW92ZQovLyBiZXR3ZWVuIGl0cyBpdGVtcywgYW5kIGEgZ3JvdXAgbmVzdGVkIGluIGl0IGlzIGEgYGdyb3VwYCBvZiB0aGUgc2FtZSB0b29sYmFyLiBVSSBTREsgb3ducwovLyB0aGF0ICh0aGUgcm92aW5nIGZvY3VzLCBkaXNhYmxlZCBpdGVtcyB0aGF0IHN0YXkgcmVhY2hhYmxlLCBBUklBKTsgdGhlIGtpdCdzIGVuZ2luZSBvd25zIHRoZQovLyBnbGFzcy4gTmVlZHMgQHVpLXNkay9jb3JlIGFuZCBAdWktc2RrL3JlYWN0LiBDT1BZIFZFUkJBVElNLiBNSVQuCgppbXBvcnQgeyBUb29sYmFyLCBUb29sYmFyQnV0dG9uLCBUb29sYmFyR3JvdXAsIFRvb2xiYXJTZXBhcmF0b3IgfSBmcm9tICdAdWktc2RrL3JlYWN0L3Rvb2xiYXInCmltcG9ydCB7CiAgQ2hpbGRyZW4sCiAgY2xvbmVFbGVtZW50LAogIGNyZWF0ZUNvbnRleHQsCiAgaXNWYWxpZEVsZW1lbnQsCiAgdXNlQ29udGV4dCwKICB1c2VFZmZlY3QsCiAgdXNlUmVmLAogIHVzZVN0YXRlLAogIHR5cGUgQnV0dG9uSFRNTEF0dHJpYnV0ZXMsCiAgdHlwZSBGb2N1c0V2ZW50LAogIHR5cGUgUG9pbnRlckV2ZW50LAogIHR5cGUgSFRNTEF0dHJpYnV0ZXMsCiAgdHlwZSBSZWFjdEVsZW1lbnQsCiAgdHlwZSBSZWFjdE5vZGUsCn0gZnJvbSAncmVhY3QnCgppbXBvcnQgdHlwZSB7IEdsYXNzVGVtcG8gfSBmcm9tICcuL2VuZ2luZScKaW1wb3J0IHsgR0xBU1NfUkVWRUFMLCBHbGFzc0xheWVyLCBHbGFzc1JldmVhbCwgR2xhc3NTd2FwLCBmb2xsb3dHbGFzcywgdHlwZSBHbGFzc01hdGVyaWFsIH0gZnJvbSAnLi9nbGFzcy1sYXllcicKaW1wb3J0IHsgR2xhc3NQb3B1cEFuY2hvciwgR2xhc3NQb3B1cENvbnRleHQgfSBmcm9tICcuL2dsYXNzLXBvcHVwJwoKZXhwb3J0IHR5cGUgR2xhc3NCdXR0b25Hcm91cFNpemUgPSAnc20nIHwgJ21kJyB8ICdsZycKZXhwb3J0IHR5cGUgR2xhc3NCdXR0b25Hcm91cE9yaWVudGF0aW9uID0gJ2hvcml6b250YWwnIHwgJ3ZlcnRpY2FsJwoKZXhwb3J0IHR5cGUgR2xhc3NCdXR0b25Hcm91cFByb3BzID0gewogIGNoaWxkcmVuPzogUmVhY3ROb2RlCiAgLyoqIFNpZGUgYnkgc2lkZSAoZGVmYXVsdCkgb3Igc3RhY2tlZC4gKi8KICBvcmllbnRhdGlvbj86IEdsYXNzQnV0dG9uR3JvdXBPcmllbnRhdGlvbgogIC8qKiBIZWlnaHQgb2YgYSBob3Jpem9udGFsIGdyb3VwOiAzMiwgNDAgb3IgNDggcHguIEl0cyBpdGVtcyBmb2xsb3cuICovCiAgc2l6ZT86IEdsYXNzQnV0dG9uR3JvdXBTaXplCiAgLyoqIEdsYXNzIGxvb2suIERlZmF1bHQgYHRpbnRlZGA6IHdoaXRlLCBvciB0aGUgY29sb3VyIG9mIHlvdXIgb3duIGBiZy0qYCBjbGFzcy4gYGNsZWFyYCBiZW5kcyB0aGUgcGFnZSBiZWhpbmQgaXQuICovCiAgbWF0ZXJpYWw/OiBHbGFzc01hdGVyaWFsCiAgLyoqIENsZWFyIGdsYXNzOiBob3cgbXVjaCB0aW50IGNvdmVycyB0aGUgYmFja2Ryb3AgKDDigJMxKS4gKi8KICB0aW50PzogbnVtYmVyCiAgLyoqIFN0b3BzIGV2ZXJ5IGl0ZW0gZnJvbSBiZWluZyB1c2VkLiBUaGV5IHN0YXkgcmVhY2hhYmxlIHdpdGggdGhlIGFycm93IGtleXMsIHNvIHRoZSBncm91cCBrZWVwcyBpdHMgdGFiIHN0b3AuICovCiAgZGlzYWJsZWQ/OiBib29sZWFuCiAgLyoqIFdoZXRoZXIgdGhlIGFycm93IGtleXMgd3JhcCBmcm9tIHRoZSBsYXN0IGl0ZW0gdG8gdGhlIGZpcnN0IChkZWZhdWx0IHRydWUpLiBTZXQgb24gdGhlIG91dGVybW9zdCBncm91cC4gKi8KICBsb29wPzogYm9vbGVhbgogIC8qKiBgcXVpY2tgOiBhIGxhYmVsIG9yIGFuIGljb24gdGhhdCBjaGFuZ2VzIGNvbWVzIGluIG92ZXIgMjUwIG1zIGluc3RlYWQgb2YgYWJvdXQgNDAwIChFbWlsIEtvd2Fsc2tpJ3MgdGltaW5ncykuIERlZmF1bHQ6IHRoZSBwYWdlJ3MgdGVtcG8gKGBzZXRHbGFzc1RlbXBvYCksIGVsc2UgYGRlZmF1bHRgLiBTZXQgb24gdGhlIG91dGVybW9zdCBncm91cC4gKi8KICB0ZW1wbz86IEdsYXNzVGVtcG8KICBjbGFzc05hbWU/OiBzdHJpbmcKfSAmIE9taXQ8SFRNTEF0dHJpYnV0ZXM8SFRNTERpdkVsZW1lbnQ+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZSc+CgpleHBvcnQgdHlwZSBHbGFzc0J1dHRvbkdyb3VwSXRlbVByb3BzID0gewogIGNoaWxkcmVuPzogUmVhY3ROb2RlCiAgLyoqIFJlbmRlciB0aGUgaXRlbSBvbiB0aGUgc2luZ2xlIGNoaWxkIGVsZW1lbnQgKGEgcm91dGVyIGA8TGluaz5gLCBhIG1lbnUgdHJpZ2dlcikgaW5zdGVhZCBvZiBhIGA8YnV0dG9uPmAuICovCiAgYXNDaGlsZD86IGJvb2xlYW4KICAvKioKICAgKiBUaGUgaXRlbSdzIHdvcmQsIGZvciBhbiBpdGVtIHRoYXQgaXMgYW4gaWNvbjogdW5kZXIgdGhlIHBvaW50ZXIgb3Igd2l0aCB0aGUga2V5Ym9hcmQncyBmb2N1cwogICAqIG9uIGl0IHRoZSB3b3JkIGNvbWVzIGluIGJlc2lkZSB0aGUgaWNvbiwgYW5kIGdvZXMgYWdhaW4gYWZ0ZXI7IHVuZGVyIGEgZmluZ2VyIGl0IHN0YXlzIGEKICAgKiBtb21lbnQuIEl0IGlzIHRoZSBpdGVtJ3MgYGFyaWEtbGFiZWxgIHRvbywgdW5sZXNzIHlvdSBnaXZlIG9uZS4gYC0tZ2xhc3Mtb3BlbjogMWAgb24gdGhlCiAgICogaXRlbSBrZWVwcyB0aGUgd29yZCBzaG93bjogYGNsYXNzTmFtZT0ic206Wy0tZ2xhc3Mtb3BlbjoxXSJgIGlzIGEgbGFiZWwgd2hlcmUgdGhlcmUgaXMgcm9vbQogICAqIGFuZCBhbiBpY29uIHRoYXQgc2hvd3MgaXRzIHdvcmQgd2hlcmUgdGhlcmUgaXMgbm90LiBOb3Qgd2l0aCBgYXNDaGlsZGAuCiAgICovCiAgcmV2ZWFsPzogc3RyaW5nCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0gJiBPbWl0PEJ1dHRvbkhUTUxBdHRyaWJ1dGVzPEhUTUxCdXR0b25FbGVtZW50PiwgJ2NoaWxkcmVuJyB8ICdjbGFzc05hbWUnPgoKdHlwZSBHcm91cCA9IHsgc2l6ZTogR2xhc3NCdXR0b25Hcm91cFNpemU7IHZlcnRpY2FsOiBib29sZWFuIH0KCmNvbnN0IEdyb3VwQ29udGV4dCA9IGNyZWF0ZUNvbnRleHQ8R3JvdXA+KHsgc2l6ZTogJ21kJywgdmVydGljYWw6IGZhbHNlIH0pCi8qKiBXaGV0aGVyIGEgdG9vbGJhciBpcyBhcm91bmQ6IHRoZSBvdXRlcm1vc3QgZ3JvdXAgaXMgdGhlIHRvb2xiYXIsIHRoZSBncm91cHMgaW4gaXQgYXJlIGl0cyBncm91cHMuICovCmNvbnN0IEJhciA9IGNyZWF0ZUNvbnRleHQoZmFsc2UpCgp0eXBlIEZyYW1lUHJvcHMgPSBQaWNrPEdsYXNzQnV0dG9uR3JvdXBQcm9wcywgJ2NoaWxkcmVuJyB8ICdvcmllbnRhdGlvbicgfCAnZGlzYWJsZWQnIHwgJ2xvb3AnIHwgJ2NsYXNzTmFtZSc+ICYgT21pdDxIVE1MQXR0cmlidXRlczxIVE1MRGl2RWxlbWVudD4sICdjaGlsZHJlbicgfCAnY2xhc3NOYW1lJz4KCi8qKiBUaGUgZ3JvdXAncyBlbGVtZW50OiB0aGUgdG9vbGJhciBpdHNlbGYsIG9yIGEgZ3JvdXAgb2YgdGhlIHRvb2xiYXIgaXQgaXMgbmVzdGVkIGluLiAqLwpmdW5jdGlvbiBGcmFtZSh7IGNoaWxkcmVuLCBvcmllbnRhdGlvbiwgZGlzYWJsZWQsIGxvb3AsIC4uLnJlc3QgfTogRnJhbWVQcm9wcykgewogIGNvbnN0IG5lc3RlZCA9IHVzZUNvbnRleHQoQmFyKQogIGlmIChuZXN0ZWQpIHsKICAgIHJldHVybiAoCiAgICAgIDxUb29sYmFyR3JvdXAgZGlzYWJsZWQ9e2Rpc2FibGVkfSB7Li4ucmVzdH0+CiAgICAgICAge2NoaWxkcmVufQogICAgICA8L1Rvb2xiYXJHcm91cD4KICAgICkKICB9CiAgcmV0dXJuICgKICAgIDxUb29sYmFyIG9yaWVudGF0aW9uPXtvcmllbnRhdGlvbn0gZGlzYWJsZWQ9e2Rpc2FibGVkfSBsb29wPXtsb29wfSB7Li4ucmVzdH0+CiAgICAgIDxCYXIuUHJvdmlkZXIgdmFsdWU+e2NoaWxkcmVufTwvQmFyLlByb3ZpZGVyPgogICAgPC9Ub29sYmFyPgogICkKfQoKLy8gVGhlIGJvZHk6IGl0cyBwYWRkaW5nLCBhbmQgaXRzIGNvcm5lcnMgd2hlbiBzdGFja2VkIChhbiBpdGVtJ3MgaGFsZiBoZWlnaHQgcGx1cyB0aGUgcGFkZGluZywKLy8gc28gdGhlIGl0ZW1zIHNpdCBjb25jZW50cmljIGluIHRoZSBjb3JuZXJzKS4gU2lkZSBieSBzaWRlIGl0IGlzIGEgcGlsbC4KY29uc3QgYm9kaWVzOiBSZWNvcmQ8R2xhc3NCdXR0b25Hcm91cFNpemUsIHsgcGFkOiBzdHJpbmc7IHN0YWNrZWQ6IHN0cmluZyB9PiA9IHsKICBzbTogeyBwYWQ6ICdwLTAuNScsIHN0YWNrZWQ6ICdyb3VuZGVkLVsxNnB4XScgfSwKICBtZDogeyBwYWQ6ICdwLTEnLCBzdGFja2VkOiAncm91bmRlZC1bMjBweF0nIH0sCiAgbGc6IHsgcGFkOiAncC0xJywgc3RhY2tlZDogJ3JvdW5kZWQtWzI0cHhdJyB9LAp9CgovLyBBIHNlcGFyYXRvciBpbiBhIHJvdyBpcyBoYWxmIGFuIGl0ZW0gdGFsbC4gKEEgc2hhcmUgb2YgdGhlIHJvdydzIGhlaWdodCB3b3VsZCBiZSBub25lIGF0IGFsbDoKLy8gdGhlIHJvdyBoYXMgbm8gaGVpZ2h0IG9mIGl0cyBvd24gdG8gdGFrZSBhIHNoYXJlIG9mLikKY29uc3QgcnVsZXM6IFJlY29yZDxHbGFzc0J1dHRvbkdyb3VwU2l6ZSwgc3RyaW5nPiA9IHsgc206ICdoLTMuNScsIG1kOiAnaC00JywgbGc6ICdoLTUnIH0KCmNvbnN0IGl0ZW1zOiBSZWNvcmQ8R2xhc3NCdXR0b25Hcm91cFNpemUsIHN0cmluZz4gPSB7CiAgc206ICdoLTcgbWluLXctNyBnYXAtMS41IHB4LTMgdGV4dC1bMTNweF0gWyZfc3ZnXTpzaXplLTMuNScsCiAgbWQ6ICdoLTggbWluLXctOCBnYXAtMiBweC0zLjUgdGV4dC1zbSBbJl9zdmddOnNpemUtNCcsCiAgbGc6ICdoLTEwIG1pbi13LTEwIGdhcC0yIHB4LTQuNSB0ZXh0LVsxNXB4XSBbJl9zdmddOnNpemUtWzE4cHhdJywKfQoKLy8gQW4gaXRlbSdzIHBhZGRpbmcgYXQgZWFjaCBlbmQgKHB4KSwgYXMgYGl0ZW1zYCBoYXMgaXQ6IGFuIGl0ZW0gd2l0aCBgcmV2ZWFsYCBnb2VzIGJldHdlZW4gbm9uZSBhbmQgdGhpcy4KY29uc3QgcGFkczogUmVjb3JkPEdsYXNzQnV0dG9uR3JvdXBTaXplLCBudW1iZXI+ID0geyBzbTogMTIsIG1kOiAxNCwgbGc6IDE4IH0KLyoqIFRoZSBzcGFjZSBiZXR3ZWVuIGFuIGl0ZW0ncyBpY29uIGFuZCBpdHMgd29yZCAocHgpLCBhcyBgaXRlbXNgIGhhcyBpdC4gKi8KY29uc3QgZ2FwczogUmVjb3JkPEdsYXNzQnV0dG9uR3JvdXBTaXplLCBudW1iZXI+ID0geyBzbTogNiwgbWQ6IDgsIGxnOiA4IH0KLyoqIEhvdyBsb25nIGEgd29yZCBhIGZpbmdlciBicm91Z2h0IHN0YXlzIGFmdGVyIHRoZSBmaW5nZXIgaGFzIGxpZnRlZCAobXMpLiAqLwpjb25zdCBUT1VDSF9IT0xEID0gMTIwMAoKLy8gVGhlIGdsYXNzIHNpemVzIGl0cyBzaGFkb3cgYnkgaXRzIGhlaWdodC4gQSBzdGFjayBpcyBzZXZlcmFsIGl0ZW1zIHRhbGw6IGJyaW5nIHRoZSBzaGFkb3cKLy8gYmFjayB0byBhYm91dCBvbmUgaXRlbSdzLgpjb25zdCBTVEFDS0VEID0geyBzaGFkb3dPZmZzZXQ6IDAuMzUsIHNoYWRvd1NvZnRuZXNzOiAwLjM1IH0KCi8vIFRpbnRlZCBnbGFzcyB3aXRoIG5vIGBiZy0qYCBjbGFzcyBvZiB5b3VyIG93biBpcyB3aGl0ZSwgaW4gbGlnaHQgYW5kIGRhcmsuCmNvbnN0IFdISVRFID0gJ2JnLXdoaXRlIHRleHQtbmV1dHJhbC05MDAnCgovLyBUaGUgbG9vayBiZWZvcmUgdGhlIGdsYXNzIGRyYXdzIChmaXJzdCBwYWludCwgYW5kIHRoZSBwZXJtYW5lbnQgbG9vayB3aXRob3V0IFdlYkdMMikuCmNvbnN0IGZhbGxiYWNrOiBSZWNvcmQ8R2xhc3NNYXRlcmlhbCwgc3RyaW5nPiA9IHsKICAvLyBUZXh0IGZvbGxvd3MgdGhlIGdsYXNzJ3Mgb3duIHRvbmUgb25jZSBpdCBkcmF3cywgc28gaXQgcmVhZHMgb24gYW55IGJhY2tkcm9wLgogIGNsZWFyOgogICAgJ2JvcmRlciBib3JkZXItYmxhY2svMTAgYmctd2hpdGUvNjAgdGV4dC1uZXV0cmFsLTkwMCBzaGFkb3ctc20gYmFja2Ryb3AtYmx1ci1tZCBkYXJrOmJvcmRlci13aGl0ZS8xNSBkYXJrOmJnLXdoaXRlLzEwIGRhcms6dGV4dC13aGl0ZSBkYXRhLVtnbGFzcy10b25lPWRhcmtdOnRleHQtd2hpdGUgZGF0YS1bZ2xhc3MtdG9uZT1saWdodF06dGV4dC1uZXV0cmFsLTkwMCcsCiAgdGludGVkOiAnJywKfQoKZXhwb3J0IGZ1bmN0aW9uIEdsYXNzQnV0dG9uR3JvdXAoewogIGNoaWxkcmVuLAogIG9yaWVudGF0aW9uID0gJ2hvcml6b250YWwnLAogIHNpemUgPSAnbWQnLAogIG1hdGVyaWFsID0gJ3RpbnRlZCcsCiAgdGludCwKICBkaXNhYmxlZCwKICBsb29wLAogIHRlbXBvLAogIGNsYXNzTmFtZSA9ICcnLAogIC4uLnJlc3QKfTogR2xhc3NCdXR0b25Hcm91cFByb3BzKSB7CiAgY29uc3QgdmVydGljYWwgPSBvcmllbnRhdGlvbiA9PT0gJ3ZlcnRpY2FsJwogIC8vIFVuZGVyIGEgR2xhc3NEcm9wZG93bk1lbnUgdGhlIGdyb3VwIGlzIHRoZSBtZW51J3MgYW5jaG9yOiB0aGUgbGlzdCBzd2VsbHMgb3V0IG9mIGl0cyBib2R5LgogIGNvbnN0IHBvcHVwID0gdXNlQ29udGV4dChHbGFzc1BvcHVwQ29udGV4dCkKICAvLyBBIGdyb3VwIG9mIGdyb3VwcyBpcyBvbmx5IGEgcm93IChvciBhIHN0YWNrKSB3aXRoIHNwYWNlIGJldHdlZW4gdGhlbTogZWFjaCBpbm5lciBncm91cAogIC8vIGlzIGl0cyBvd24gYm9keSBvZiBnbGFzcywgc28gc29tZSBhY3Rpb25zIHNpdCB0b2dldGhlciBhbmQgc29tZSBhcGFydC4KICBpZiAoQ2hpbGRyZW4udG9BcnJheShjaGlsZHJlbikuc29tZSgoY2hpbGQpID0+IGlzVmFsaWRFbGVtZW50KGNoaWxkKSAmJiBjaGlsZC50eXBlID09PSBHbGFzc0J1dHRvbkdyb3VwKSkgewogICAgcmV0dXJuICgKICAgICAgPEZyYW1lIG9yaWVudGF0aW9uPXtvcmllbnRhdGlvbn0gZGlzYWJsZWQ9e2Rpc2FibGVkfSBsb29wPXtsb29wfSBkYXRhLWdsYXNzLXRlbXBvPXt0ZW1wb30gY2xhc3NOYW1lPXtgaW5saW5lLWZsZXggc2hyaW5rLTAgZ2FwLTIgJHt2ZXJ0aWNhbCA/ICdmbGV4LWNvbCBpdGVtcy1zdHJldGNoJyA6ICdpdGVtcy1jZW50ZXInfSAke2NsYXNzTmFtZX1gfSB7Li4ucmVzdH0+CiAgICAgICAge2NoaWxkcmVufQogICAgICA8L0ZyYW1lPgogICAgKQogIH0KICBjb25zdCB3aGl0ZSA9IG1hdGVyaWFsID09PSAndGludGVkJyAmJiAhLyhefFxzKSE/YmctLy50ZXN0KGNsYXNzTmFtZSkgPyBXSElURSA6ICcnCiAgLy8gQW55IGByb3VuZGVkLSpgIGNsYXNzIG9mIHlvdXIgb3duIHJlcGxhY2VzIHRoZSBncm91cCdzIGNvcm5lcnMuCiAgY29uc3QgY29ybmVycyA9IC8oXnxccykhP3JvdW5kZWQtLy50ZXN0KGNsYXNzTmFtZSkgPyAnJyA6IHZlcnRpY2FsID8gYm9kaWVzW3NpemVdLnN0YWNrZWQgOiAncm91bmRlZC1mdWxsJwogIHJldHVybiAoCiAgICA8RnJhbWUKICAgICAgb3JpZW50YXRpb249e29yaWVudGF0aW9ufQogICAgICBkaXNhYmxlZD17ZGlzYWJsZWR9CiAgICAgIGxvb3A9e2xvb3B9CiAgICAgIGRhdGEtZ2xhc3MtaG9zdD0iIgogICAgICBkYXRhLWdsYXNzLXRlbXBvPXt0ZW1wb30KICAgICAgZGF0YS1nbGFzcy1maWxsPXtwb3B1cCAmJiBtYXRlcmlhbCA9PT0gJ3RpbnRlZCcgPyAnJyA6IHVuZGVmaW5lZH0KICAgICAgY2xhc3NOYW1lPXtgaW5saW5lLWZsZXggc2hyaW5rLTAgJHt2ZXJ0aWNhbCA/ICdmbGV4LWNvbCBpdGVtcy1zdHJldGNoJyA6ICdpdGVtcy1jZW50ZXInfSAke2Nvcm5lcnN9ICR7Ym9kaWVzW3NpemVdLnBhZH0gZm9udC1zZW1pYm9sZCB3aGl0ZXNwYWNlLW5vd3JhcCBzZWxlY3Qtbm9uZSAke2ZhbGxiYWNrW21hdGVyaWFsXX0gJHt3aGl0ZX0gJHtjbGFzc05hbWV9YH0KICAgICAgey4uLnJlc3R9CiAgICA+CiAgICAgIHsvKiBUaGUgZ2xhc3MgbGF5ZXIgbXVzdCBiZSB0aGUgaG9zdCdzIGZpcnN0IGNoaWxkLiAqL30KICAgICAge3BvcHVwID8gPEdsYXNzUG9wdXBBbmNob3IgcG9wdXA9e3BvcHVwfSAvPiA6IDxHbGFzc0xheWVyIG1hdGVyaWFsPXttYXRlcmlhbH0gdGludD17dGludH0gb3B0aWNzPXt2ZXJ0aWNhbCA/IFNUQUNLRUQgOiB1bmRlZmluZWR9IC8+fQogICAgICA8R3JvdXBDb250ZXh0LlByb3ZpZGVyIHZhbHVlPXt7IHNpemUsIHZlcnRpY2FsIH19PntjaGlsZHJlbn08L0dyb3VwQ29udGV4dC5Qcm92aWRlcj4KICAgIDwvRnJhbWU+CiAgKQp9CgovKiogT25lIGFjdGlvbiBvZiB0aGUgZ3JvdXA6IGEgcGxhaW4gYnV0dG9uIHRoYXQgbGllcyBpbiB0aGUgZ3JvdXAncyBnbGFzcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIEdsYXNzQnV0dG9uR3JvdXBJdGVtKHsgY2hpbGRyZW4sIGFzQ2hpbGQgPSBmYWxzZSwgcmV2ZWFsLCBjbGFzc05hbWUgPSAnJywgdHlwZSA9ICdidXR0b24nLCAuLi5yZXN0IH06IEdsYXNzQnV0dG9uR3JvdXBJdGVtUHJvcHMpIHsKICBjb25zdCB7IHNpemUgfSA9IHVzZUNvbnRleHQoR3JvdXBDb250ZXh0KQogIGNvbnN0IGJhciA9IHVzZUNvbnRleHQoQmFyKQogIC8vIE5vIGZpbGwgb2YgaXRzIG93biwgdW5kZXIgdGhlIHBvaW50ZXIgZWl0aGVyOiB0aGUgZ2xhc3MgYW5zd2VycyBmb3IgdGhlIHdob2xlIGdyb3VwLgogIGNvbnN0IGNsYXNzZXMgPSBgaW5saW5lLWZsZXggc2hyaW5rLTAgY3Vyc29yLXBvaW50ZXIgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCAke2l0ZW1zW3NpemVdfSBvdXRsaW5lLW5vbmUgZm9jdXMtdmlzaWJsZTpyaW5nLTIgZm9jdXMtdmlzaWJsZTpyaW5nLVsjMzI5MUZGXSBkaXNhYmxlZDpwb2ludGVyLWV2ZW50cy1ub25lIGRpc2FibGVkOm9wYWNpdHktNDAgYXJpYS1kaXNhYmxlZDpwb2ludGVyLWV2ZW50cy1ub25lIGFyaWEtZGlzYWJsZWQ6b3BhY2l0eS00MCBbJl9zdmddOnNocmluay0wYAogIC8vIEFuIGljb24gd2hvc2Ugd29yZCBjb21lcyBpbiBiZXNpZGUgaXQgKGByZXZlYWxgKTogc3F1YXJlIGF0IHJlc3QsIHdpdGggaXRzIHBhZGRpbmcgb25jZSBvcGVuCiAgLy8gKG9yIHdoZXJldmVyIHRoZSBwYWdlIGtlZXBzIHRoZSB3b3JkIHNob3duLCBgLS1nbGFzcy1vcGVuYCkuCiAgLy8gVGhlIGJvZHkgZ3Jvd3Mgd2l0aCBpdCBhbmQgdGhlIGJvZGllcyBiZXNpZGUgaXQgYXJlIHB1c2hlZCBhbG9uZywgc28gdGhlaXIgZ2xhc3MgZm9sbG93cy4KICBjb25zdCBbb3Blbiwgc2V0T3Blbl0gPSB1c2VTdGF0ZShmYWxzZSkKICBjb25zdCBjbG9zaW5nID0gdXNlUmVmKDApCiAgdXNlRWZmZWN0KCgpID0+ICgpID0+IGNsZWFyVGltZW91dChjbG9zaW5nLmN1cnJlbnQpLCBbXSkKICBjb25zdCBvcGVuaW5nID0gcmV2ZWFsICE9PSB1bmRlZmluZWQgJiYgIWFzQ2hpbGQKICBjb25zdCB0dXJuID0gKGVsOiBFbGVtZW50LCBuZXh0OiBib29sZWFuLCBhZnRlciA9IDApID0+IHsKICAgIGNsZWFyVGltZW91dChjbG9zaW5nLmN1cnJlbnQpCiAgICBjb25zdCBnbyA9ICgpID0+IHsKICAgICAgc2V0T3BlbihuZXh0KQogICAgICBmb2xsb3dHbGFzcyhlbC5jbG9zZXN0KCdbcm9sZT0idG9vbGJhciJdJykgPz8gZWwuY2xvc2VzdCgnW2RhdGEtZ2xhc3MtaG9zdF0nKSA/PyBlbCkKICAgIH0KICAgIGlmIChhZnRlcikgY2xvc2luZy5jdXJyZW50ID0gd2luZG93LnNldFRpbWVvdXQoZ28sIGFmdGVyKQogICAgZWxzZSBnbygpCiAgfQogIGNvbnN0IHsgb25Qb2ludGVyRW50ZXIsIG9uUG9pbnRlckxlYXZlLCBvbkZvY3VzLCBvbkJsdXIsIHN0eWxlLCAuLi5wbGFpbiB9ID0gcmVzdAogIGNvbnN0IHJlYWNoID0gb3BlbmluZwogICAgPyB7CiAgICAgICAgJ2FyaWEtbGFiZWwnOiByZXZlYWwsCiAgICAgICAgLi4ucGxhaW4sCiAgICAgICAgc3R5bGU6IHsgJy0tZ2xhc3MtZ2FwJzogYCR7Z2Fwc1tzaXplXX1weGAsIC4uLnN0eWxlLCBwYWRkaW5nSW5saW5lOiBgY2FsYygke3BhZHNbc2l6ZV19cHggKiBtYXgodmFyKC0tZ2xhc3Mtb3BlbiwgMCksICR7b3BlbiA/IDEgOiAwfSkpYCB9LAogICAgICAgIG9uUG9pbnRlckVudGVyOiAoZXZlbnQ6IFBvaW50ZXJFdmVudDxIVE1MQnV0dG9uRWxlbWVudD4pID0+IChvblBvaW50ZXJFbnRlcj8uKGV2ZW50KSwgdHVybihldmVudC5jdXJyZW50VGFyZ2V0LCB0cnVlKSksCiAgICAgICAgLy8gKEEgZmluZ2VyIGxlYXZlcyBhcyBpdCBsaWZ0czogdGhlIHdvcmQgc3RheXMgYSBtb21lbnQsIGxvbmcgZW5vdWdoIHRvIGJlIHJlYWQuKQogICAgICAgIG9uUG9pbnRlckxlYXZlOiAoZXZlbnQ6IFBvaW50ZXJFdmVudDxIVE1MQnV0dG9uRWxlbWVudD4pID0+IChvblBvaW50ZXJMZWF2ZT8uKGV2ZW50KSwgdHVybihldmVudC5jdXJyZW50VGFyZ2V0LCBmYWxzZSwgZXZlbnQucG9pbnRlclR5cGUgPT09ICd0b3VjaCcgPyBUT1VDSF9IT0xEIDogMCkpLAogICAgICAgIG9uRm9jdXM6IChldmVudDogRm9jdXNFdmVudDxIVE1MQnV0dG9uRWxlbWVudD4pID0+IChvbkZvY3VzPy4oZXZlbnQpLCBldmVudC5jdXJyZW50VGFyZ2V0Lm1hdGNoZXMoJzpmb2N1cy12aXNpYmxlJykgJiYgdHVybihldmVudC5jdXJyZW50VGFyZ2V0LCB0cnVlKSksCiAgICAgICAgb25CbHVyOiAoZXZlbnQ6IEZvY3VzRXZlbnQ8SFRNTEJ1dHRvbkVsZW1lbnQ+KSA9PiAob25CbHVyPy4oZXZlbnQpLCB0dXJuKGV2ZW50LmN1cnJlbnRUYXJnZXQsIGZhbHNlKSksCiAgICAgIH0KICAgIDogcmVzdAogIGNvbnN0IHNoYXBlID0gb3BlbmluZyA/IGB0cmFuc2l0aW9uLVtwYWRkaW5nXSAke0dMQVNTX1JFVkVBTH1gIDogJycKICBjb25zdCBmYWNlID0gb3BlbmluZyA/ICgKICAgIDxHbGFzc1JldmVhbCB3b3JkPXtyZXZlYWx9IHNob3duPXtvcGVufSBrZWVwPgogICAgICB7Y2hpbGRyZW59CiAgICA8L0dsYXNzUmV2ZWFsPgogICkgOiAoCiAgICA8R2xhc3NTd2FwPntjaGlsZHJlbn08L0dsYXNzU3dhcD4KICApCiAgLy8gSW4gYSBncm91cCBpdCBpcyBhbiBpdGVtIG9mIHRoZSB0b29sYmFyOiB0aGUgYXJyb3cga2V5cyByZWFjaCBpdCwgYW5kIGl0IGhvbGRzIHRoZSB0YWIgc3RvcAogIC8vIHdoZW4gaXQgd2FzIGZvY3VzZWQgbGFzdC4gQSBsaW5rIHN0YXlzIGEgbGluay4gKFRoZSBjaGlsZCdzIG93biBjbGFzc2VzIGFyZSBtZXJnZWQgaW4uKQogIGlmIChiYXIpIHsKICAgIHJldHVybiAoCiAgICAgIDxUb29sYmFyQnV0dG9uIHJlbmRlcj17YXNDaGlsZCA/IChDaGlsZHJlbi5vbmx5KGNoaWxkcmVuKSBhcyBSZWFjdEVsZW1lbnQpIDogdW5kZWZpbmVkfSB0eXBlPXt0eXBlfSBjbGFzc05hbWU9e2Ake2NsYXNzZXN9ICR7c2hhcGV9ICR7Y2xhc3NOYW1lfWB9IHsuLi5yZWFjaH0+CiAgICAgICAge2FzQ2hpbGQgPyB1bmRlZmluZWQgOiBmYWNlfQogICAgICA8L1Rvb2xiYXJCdXR0b24+CiAgICApCiAgfQogIC8vIE9uIGl0cyBvd24sIG91dHNpZGUgYW55IGdyb3VwOiBhIHBsYWluIGJ1dHRvbi4KICBpZiAoYXNDaGlsZCkgewogICAgY29uc3QgY2hpbGQgPSBDaGlsZHJlbi5vbmx5KGNoaWxkcmVuKSBhcyBSZWFjdEVsZW1lbnQ8eyBjbGFzc05hbWU/OiBzdHJpbmcgfT4KICAgIHJldHVybiBjbG9uZUVsZW1lbnQoY2hpbGQsIHsgLi4ucmVzdCwgY2xhc3NOYW1lOiBgJHtjbGFzc2VzfSAke2NoaWxkLnByb3BzLmNsYXNzTmFtZSA/PyAnJ30gJHtjbGFzc05hbWV9YCB9IGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+KQogIH0KICByZXR1cm4gKAogICAgPGJ1dHRvbiB0eXBlPXt0eXBlfSBjbGFzc05hbWU9e2Ake2NsYXNzZXN9ICR7c2hhcGV9ICR7Y2xhc3NOYW1lfWB9IHsuLi5yZWFjaH0+CiAgICAgIHtmYWNlfQogICAgPC9idXR0b24+CiAgKQp9CgovKiogQSBoYWlybGluZSBiZXR3ZWVuIHR3byBpdGVtcy4gSXQgdHVybnMgd2l0aCB0aGUgZ3JvdXAuICovCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0J1dHRvbkdyb3VwU2VwYXJhdG9yKHsgY2xhc3NOYW1lID0gJycgfTogeyBjbGFzc05hbWU/OiBzdHJpbmcgfSkgewogIGNvbnN0IHsgc2l6ZSwgdmVydGljYWwgfSA9IHVzZUNvbnRleHQoR3JvdXBDb250ZXh0KQogIGNvbnN0IGJhciA9IHVzZUNvbnRleHQoQmFyKQogIGNvbnN0IGxpbmUgPSAoCiAgICA8c3BhbgogICAgICByb2xlPSJzZXBhcmF0b3IiCiAgICAgIGFyaWEtb3JpZW50YXRpb249e3ZlcnRpY2FsID8gJ2hvcml6b250YWwnIDogJ3ZlcnRpY2FsJ30KICAgICAgY2xhc3NOYW1lPXtgc2hyaW5rLTAgYmctY3VycmVudCBvcGFjaXR5LTIwICR7dmVydGljYWwgPyAnbXgtMi41IG15LTAuNSBoLXB4JyA6IGBteC0wLjUgJHtydWxlc1tzaXplXX0gdy1weGB9ICR7Y2xhc3NOYW1lfWB9CiAgICAvPgogICkKICByZXR1cm4gYmFyID8gPFRvb2xiYXJTZXBhcmF0b3IgcmVuZGVyPXtsaW5lfSAvPiA6IGxpbmUKfQoKLyoqIFRleHQgdGhhdCBpcyBub3QgYSBidXR0b246IGEgdW5pdCwgYSBjb3VudCwgYSBsYWJlbCBmb3IgdGhlIGl0ZW1zIG5leHQgdG8gaXQuICovCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0J1dHRvbkdyb3VwVGV4dCh7IGNoaWxkcmVuLCBjbGFzc05hbWUgPSAnJywgLi4ucmVzdCB9OiB7IGNoaWxkcmVuPzogUmVhY3ROb2RlOyBjbGFzc05hbWU/OiBzdHJpbmcgfSAmIE9taXQ8SFRNTEF0dHJpYnV0ZXM8SFRNTFNwYW5FbGVtZW50PiwgJ2NoaWxkcmVuJyB8ICdjbGFzc05hbWUnPikgewogIGNvbnN0IHsgc2l6ZSB9ID0gdXNlQ29udGV4dChHcm91cENvbnRleHQpCiAgcmV0dXJuICgKICAgIDxzcGFuIGNsYXNzTmFtZT17YGlubGluZS1mbGV4IHNocmluay0wIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciAke2l0ZW1zW3NpemVdfSBmb250LW1lZGl1bSBvcGFjaXR5LTcwICR7Y2xhc3NOYW1lfWB9IHsuLi5yZXN0fT4KICAgICAge2NoaWxkcmVufQogICAgPC9zcGFuPgogICkKfQoKZXhwb3J0IGRlZmF1bHQgR2xhc3NCdXR0b25Hcm91cAo=
+'use client'
+
+// GlassButtonGroup — related actions in one body of liquid glass. The buttons share a single
+// lens: point at any of them and the whole body swells, press one and it grows.
+//
+//   <GlassButtonGroup aria-label="Message">
+//     <GlassButtonGroupItem>Archive</GlassButtonGroupItem>
+//     <GlassButtonGroupItem>Report</GlassButtonGroupItem>
+//     <GlassButtonGroupSeparator />
+//     <GlassButtonGroupItem aria-label="More"><Ellipsis /></GlassButtonGroupItem>
+//   </GlassButtonGroup>
+//
+// Nest groups to keep some actions together and some apart: the outer group only spaces them.
+//
+//   <GlassButtonGroup aria-label="Message">
+//     <GlassButtonGroup><GlassButtonGroupItem aria-label="Back"><ArrowLeft /></GlassButtonGroupItem></GlassButtonGroup>
+//     <GlassButtonGroup>…Archive, Report…</GlassButtonGroup>
+//   </GlassButtonGroup>
+//
+// An item that is an icon can show its word under the pointer or the keyboard's focus: give it
+// the word (`reveal`). The icon stays, the word comes in beside it and the body grows with it.
+//
+//   <GlassButtonGroupItem reveal="Back"><ArrowLeft /></GlassButtonGroupItem>
+//
+// The glass is Button's. It is tinted white unless you colour it with a `bg-*` class of your
+// own (`className="bg-blue-600 text-white"`); `material="clear"` bends the page behind it
+// instead. The items are plain
+// buttons with no glass of their own: do not put a GlassButton inside.
+// The group is a toolbar: one tab stop for all of it, the arrow keys (Home and End too) move
+// between its items, and a group nested in it is a `group` of the same toolbar. UI SDK owns
+// that (the roving focus, disabled items that stay reachable, ARIA); the kit's engine owns the
+// glass. Needs @ui-sdk/core and @ui-sdk/react. COPY VERBATIM. MIT.
+
+import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarSeparator } from '@ui-sdk/react/toolbar'
+import {
+  Children,
+  cloneElement,
+  createContext,
+  isValidElement,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ButtonHTMLAttributes,
+  type FocusEvent,
+  type PointerEvent,
+  type HTMLAttributes,
+  type ReactElement,
+  type ReactNode,
+} from 'react'
+
+import type { GlassTempo } from './engine'
+import { GLASS_REVEAL, GlassLayer, GlassReveal, GlassSwap, followGlass, type GlassMaterial } from './glass-layer'
+import { GlassPopupAnchor, GlassPopupContext } from './glass-popup'
+
+export type GlassButtonGroupSize = 'sm' | 'md' | 'lg'
+export type GlassButtonGroupOrientation = 'horizontal' | 'vertical'
+
+export type GlassButtonGroupProps = {
+  children?: ReactNode
+  /** Side by side (default) or stacked. */
+  orientation?: GlassButtonGroupOrientation
+  /** Height of a horizontal group: 32, 40 or 48 px. Its items follow. */
+  size?: GlassButtonGroupSize
+  /** Glass look. Default `tinted`: white, or the colour of your own `bg-*` class. `clear` bends the page behind it. */
+  material?: GlassMaterial
+  /** Clear glass: how much tint covers the backdrop (0–1). */
+  tint?: number
+  /** Stops every item from being used. They stay reachable with the arrow keys, so the group keeps its tab stop. */
+  disabled?: boolean
+  /** Whether the arrow keys wrap from the last item to the first (default true). Set on the outermost group. */
+  loop?: boolean
+  /** `quick`: a label or an icon that changes comes in over 250 ms instead of about 400 (Emil Kowalski's timings). Default: the page's tempo (`setGlassTempo`), else `default`. Set on the outermost group. */
+  tempo?: GlassTempo
+  className?: string
+} & Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'className'>
+
+export type GlassButtonGroupItemProps = {
+  children?: ReactNode
+  /** Render the item on the single child element (a router `<Link>`, a menu trigger) instead of a `<button>`. */
+  asChild?: boolean
+  /**
+   * The item's word, for an item that is an icon: under the pointer or with the keyboard's focus
+   * on it the word comes in beside the icon, and goes again after; under a finger it stays a
+   * moment. It is the item's `aria-label` too, unless you give one. `--glass-open: 1` on the
+   * item keeps the word shown: `className="sm:[--glass-open:1]"` is a label where there is room
+   * and an icon that shows its word where there is not. Not with `asChild`.
+   */
+  reveal?: string
+  className?: string
+} & Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children' | 'className'>
+
+type Group = { size: GlassButtonGroupSize; vertical: boolean }
+
+const GroupContext = createContext<Group>({ size: 'md', vertical: false })
+/** Whether a toolbar is around: the outermost group is the toolbar, the groups in it are its groups. */
+const Bar = createContext(false)
+
+type FrameProps = Pick<GlassButtonGroupProps, 'children' | 'orientation' | 'disabled' | 'loop' | 'className'> & Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'className'>
+
+/** The group's element: the toolbar itself, or a group of the toolbar it is nested in. */
+function Frame({ children, orientation, disabled, loop, ...rest }: FrameProps) {
+  const nested = useContext(Bar)
+  if (nested) {
+    return (
+      <ToolbarGroup disabled={disabled} {...rest}>
+        {children}
+      </ToolbarGroup>
+    )
+  }
+  return (
+    <Toolbar orientation={orientation} disabled={disabled} loop={loop} {...rest}>
+      <Bar.Provider value>{children}</Bar.Provider>
+    </Toolbar>
+  )
+}
+
+// The body: its padding, and its corners when stacked (an item's half height plus the padding,
+// so the items sit concentric in the corners). Side by side it is a pill.
+const bodies: Record<GlassButtonGroupSize, { pad: string; stacked: string }> = {
+  sm: { pad: 'p-0.5', stacked: 'rounded-[16px]' },
+  md: { pad: 'p-1', stacked: 'rounded-[20px]' },
+  lg: { pad: 'p-1', stacked: 'rounded-[24px]' },
+}
+
+// A separator in a row is half an item tall. (A share of the row's height would be none at all:
+// the row has no height of its own to take a share of.)
+const rules: Record<GlassButtonGroupSize, string> = { sm: 'h-3.5', md: 'h-4', lg: 'h-5' }
+
+const items: Record<GlassButtonGroupSize, string> = {
+  sm: 'h-7 min-w-7 gap-1.5 px-3 text-[13px] [&_svg]:size-3.5',
+  md: 'h-8 min-w-8 gap-2 px-3.5 text-sm [&_svg]:size-4',
+  lg: 'h-10 min-w-10 gap-2 px-4.5 text-[15px] [&_svg]:size-[18px]',
+}
+
+// An item's padding at each end (px), as `items` has it: an item with `reveal` goes between none and this.
+const pads: Record<GlassButtonGroupSize, number> = { sm: 12, md: 14, lg: 18 }
+/** The space between an item's icon and its word (px), as `items` has it. */
+const gaps: Record<GlassButtonGroupSize, number> = { sm: 6, md: 8, lg: 8 }
+/** How long a word a finger brought stays after the finger has lifted (ms). */
+const TOUCH_HOLD = 1200
+
+// The glass sizes its shadow by its height. A stack is several items tall: bring the shadow
+// back to about one item's.
+const STACKED = { shadowOffset: 0.35, shadowSoftness: 0.35 }
+
+// Tinted glass with no `bg-*` class of your own is white, in light and dark.
+const WHITE = 'bg-white text-neutral-900'
+
+// The look before the glass draws (first paint, and the permanent look without WebGL2).
+const fallback: Record<GlassMaterial, string> = {
+  // Text follows the glass's own tone once it draws, so it reads on any backdrop.
+  clear:
+    'border border-black/10 bg-white/60 text-neutral-900 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-white/10 dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900',
+  tinted: '',
+}
+
+export function GlassButtonGroup({
+  children,
+  orientation = 'horizontal',
+  size = 'md',
+  material = 'tinted',
+  tint,
+  disabled,
+  loop,
+  tempo,
+  className = '',
+  ...rest
+}: GlassButtonGroupProps) {
+  const vertical = orientation === 'vertical'
+  // Under a GlassDropdownMenu the group is the menu's anchor: the list swells out of its body.
+  const popup = useContext(GlassPopupContext)
+  // A group of groups is only a row (or a stack) with space between them: each inner group
+  // is its own body of glass, so some actions sit together and some apart.
+  if (Children.toArray(children).some((child) => isValidElement(child) && child.type === GlassButtonGroup)) {
+    return (
+      <Frame orientation={orientation} disabled={disabled} loop={loop} data-glass-tempo={tempo} className={`inline-flex shrink-0 gap-2 ${vertical ? 'flex-col items-stretch' : 'items-center'} ${className}`} {...rest}>
+        {children}
+      </Frame>
+    )
+  }
+  const white = material === 'tinted' && !/(^|\s)!?bg-/.test(className) ? WHITE : ''
+  // Any `rounded-*` class of your own replaces the group's corners.
+  const corners = /(^|\s)!?rounded-/.test(className) ? '' : vertical ? bodies[size].stacked : 'rounded-full'
+  return (
+    <Frame
+      orientation={orientation}
+      disabled={disabled}
+      loop={loop}
+      data-glass-host=""
+      data-glass-tempo={tempo}
+      data-glass-fill={popup && material === 'tinted' ? '' : undefined}
+      className={`inline-flex shrink-0 ${vertical ? 'flex-col items-stretch' : 'items-center'} ${corners} ${bodies[size].pad} font-semibold whitespace-nowrap select-none ${fallback[material]} ${white} ${className}`}
+      {...rest}
+    >
+      {/* The glass layer must be the host's first child. */}
+      {popup ? <GlassPopupAnchor popup={popup} /> : <GlassLayer material={material} tint={tint} optics={vertical ? STACKED : undefined} />}
+      <GroupContext.Provider value={{ size, vertical }}>{children}</GroupContext.Provider>
+    </Frame>
+  )
+}
+
+/** One action of the group: a plain button that lies in the group's glass. */
+export function GlassButtonGroupItem({ children, asChild = false, reveal, className = '', type = 'button', ...rest }: GlassButtonGroupItemProps) {
+  const { size } = useContext(GroupContext)
+  const bar = useContext(Bar)
+  // No fill of its own, under the pointer either: the glass answers for the whole group.
+  const classes = `inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full ${items[size]} outline-none focus-visible:ring-2 focus-visible:ring-[#3291FF] disabled:pointer-events-none disabled:opacity-40 aria-disabled:pointer-events-none aria-disabled:opacity-40 [&_svg]:shrink-0`
+  // An icon whose word comes in beside it (`reveal`): square at rest, with its padding once open
+  // (or wherever the page keeps the word shown, `--glass-open`).
+  // The body grows with it and the bodies beside it are pushed along, so their glass follows.
+  const [open, setOpen] = useState(false)
+  const closing = useRef(0)
+  useEffect(() => () => clearTimeout(closing.current), [])
+  const opening = reveal !== undefined && !asChild
+  const turn = (el: Element, next: boolean, after = 0) => {
+    clearTimeout(closing.current)
+    const go = () => {
+      setOpen(next)
+      followGlass(el.closest('[role="toolbar"]') ?? el.closest('[data-glass-host]') ?? el)
+    }
+    if (after) closing.current = window.setTimeout(go, after)
+    else go()
+  }
+  const { onPointerEnter, onPointerLeave, onFocus, onBlur, style, ...plain } = rest
+  const reach = opening
+    ? {
+        'aria-label': reveal,
+        ...plain,
+        style: { '--glass-gap': `${gaps[size]}px`, ...style, paddingInline: `calc(${pads[size]}px * max(var(--glass-open, 0), ${open ? 1 : 0}))` },
+        onPointerEnter: (event: PointerEvent<HTMLButtonElement>) => (onPointerEnter?.(event), turn(event.currentTarget, true)),
+        // (A finger leaves as it lifts: the word stays a moment, long enough to be read.)
+        onPointerLeave: (event: PointerEvent<HTMLButtonElement>) => (onPointerLeave?.(event), turn(event.currentTarget, false, event.pointerType === 'touch' ? TOUCH_HOLD : 0)),
+        onFocus: (event: FocusEvent<HTMLButtonElement>) => (onFocus?.(event), event.currentTarget.matches(':focus-visible') && turn(event.currentTarget, true)),
+        onBlur: (event: FocusEvent<HTMLButtonElement>) => (onBlur?.(event), turn(event.currentTarget, false)),
+      }
+    : rest
+  const shape = opening ? `transition-[padding] ${GLASS_REVEAL}` : ''
+  const face = opening ? (
+    <GlassReveal word={reveal} shown={open} keep>
+      {children}
+    </GlassReveal>
+  ) : (
+    <GlassSwap>{children}</GlassSwap>
+  )
+  // In a group it is an item of the toolbar: the arrow keys reach it, and it holds the tab stop
+  // when it was focused last. A link stays a link. (The child's own classes are merged in.)
+  if (bar) {
+    return (
+      <ToolbarButton render={asChild ? (Children.only(children) as ReactElement) : undefined} type={type} className={`${classes} ${shape} ${className}`} {...reach}>
+        {asChild ? undefined : face}
+      </ToolbarButton>
+    )
+  }
+  // On its own, outside any group: a plain button.
+  if (asChild) {
+    const child = Children.only(children) as ReactElement<{ className?: string }>
+    return cloneElement(child, { ...rest, className: `${classes} ${child.props.className ?? ''} ${className}` } as Record<string, unknown>)
+  }
+  return (
+    <button type={type} className={`${classes} ${shape} ${className}`} {...reach}>
+      {face}
+    </button>
+  )
+}
+
+/** A hairline between two items. It turns with the group. */
+export function GlassButtonGroupSeparator({ className = '' }: { className?: string }) {
+  const { size, vertical } = useContext(GroupContext)
+  const bar = useContext(Bar)
+  const line = (
+    <span
+      role="separator"
+      aria-orientation={vertical ? 'horizontal' : 'vertical'}
+      className={`shrink-0 bg-current opacity-20 ${vertical ? 'mx-2.5 my-0.5 h-px' : `mx-0.5 ${rules[size]} w-px`} ${className}`}
+    />
+  )
+  return bar ? <ToolbarSeparator render={line} /> : line
+}
+
+/** Text that is not a button: a unit, a count, a label for the items next to it. */
+export function GlassButtonGroupText({ children, className = '', ...rest }: { children?: ReactNode; className?: string } & Omit<HTMLAttributes<HTMLSpanElement>, 'children' | 'className'>) {
+  const { size } = useContext(GroupContext)
+  return (
+    <span className={`inline-flex shrink-0 items-center justify-center ${items[size]} font-medium opacity-70 ${className}`} {...rest}>
+      {children}
+    </span>
+  )
+}
+
+export default GlassButtonGroup

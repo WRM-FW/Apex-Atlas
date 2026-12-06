@@ -1,1 +1,242 @@
-aW1wb3J0IHsgQWxlcnREaWFsb2csIEFsZXJ0RGlhbG9nQmFja2Ryb3AsIEFsZXJ0RGlhbG9nQ2xvc2UsIEFsZXJ0RGlhbG9nQ29udGVudCwgQWxlcnREaWFsb2dEZXNjcmlwdGlvbiwgQWxlcnREaWFsb2dUaXRsZSwgQWxlcnREaWFsb2dUcmlnZ2VyLCB0eXBlIEFsZXJ0RGlhbG9nUHJvcHMgfSBmcm9tICdAdWktc2RrL3JlYWN0L2FsZXJ0LWRpYWxvZycKaW1wb3J0IHsgRGlhbG9nLCBEaWFsb2dCYWNrZHJvcCwgRGlhbG9nQ2xvc2UsIERpYWxvZ0NvbnRlbnQsIERpYWxvZ0Rlc2NyaXB0aW9uLCBEaWFsb2dUaXRsZSwgRGlhbG9nVHJpZ2dlciwgdHlwZSBEaWFsb2dQcm9wcyB9IGZyb20gJ0B1aS1zZGsvcmVhY3QvZGlhbG9nJwppbXBvcnQgeyBDaGlsZHJlbiwgY3JlYXRlQ29udGV4dCwgdXNlQ29udGV4dCwgdXNlTWVtbywgdHlwZSBCdXR0b25IVE1MQXR0cmlidXRlcywgdHlwZSBDb21wb25lbnRQcm9wcywgdHlwZSBDU1NQcm9wZXJ0aWVzLCB0eXBlIEhUTUxBdHRyaWJ1dGVzLCB0eXBlIFJlYWN0RWxlbWVudCwgdHlwZSBSZWFjdE5vZGUgfSBmcm9tICdyZWFjdCcKCmltcG9ydCB7IEdsYXNzQnV0dG9uLCB0eXBlIEdsYXNzQnV0dG9uUHJvcHMgfSBmcm9tICcuL2dsYXNzLWJ1dHRvbicKaW1wb3J0IHsgR2xhc3NDYXJkLCB0eXBlIEdsYXNzQ2FyZFByb3BzIH0gZnJvbSAnLi9nbGFzcy1jYXJkJwppbXBvcnQgdHlwZSB7IEdsYXNzT3B0aWNzIH0gZnJvbSAnLi9nbGFzcy1sYXllcicKCmV4cG9ydCB7IGNyZWF0ZUFsZXJ0RGlhbG9nQ29udHJvbGxlciwgY3JlYXRlQ29uZmlybSB9IGZyb20gJ0B1aS1zZGsvcmVhY3QvYWxlcnQtZGlhbG9nJwpleHBvcnQgeyBjcmVhdGVEaWFsb2dDb250cm9sbGVyIH0gZnJvbSAnQHVpLXNkay9yZWFjdC9kaWFsb2cnCgovKioKICogVGhlIGRpYWxvZyBpcyBhbHdheXMgYSBwYW5lIGluIHRoZSBtaWRkbGU6IGEgc2hlZXQgaXMgYW5vdGhlciBjb21wb25lbnQncyBtb3Rpb24uCiAqIGBhbGVydGAgbWFrZXMgaXQgYW4gYWxlcnQgZGlhbG9nOiBhbHdheXMgbW9kYWwsIGEgcHJlc3Mgb3V0c2lkZSBkb2VzIG5vdCBjbG9zZSBpdCwgYW5kIGl0cwogKiBjb250cm9sbGVyIGlzIGBjcmVhdGVBbGVydERpYWxvZ0NvbnRyb2xsZXIoKWAgb3IgdGhlIGBjb250cm9sbGVyYCBvZiBhIGBjcmVhdGVDb25maXJtKClgLgogKi8KZXhwb3J0IHR5cGUgR2xhc3NEaWFsb2dQcm9wcyA9IChPbWl0PERpYWxvZ1Byb3BzLCAncHJlc2VudGF0aW9uJz4gJiB7IGFsZXJ0PzogZmFsc2UgfSkgfCAoQWxlcnREaWFsb2dQcm9wcyAmIHsgYWxlcnQ6IHRydWUgfSkKCmV4cG9ydCB0eXBlIEdsYXNzRGlhbG9nVHJpZ2dlclByb3BzID0gewogIGNoaWxkcmVuPzogUmVhY3ROb2RlCiAgLyoqIFJlbmRlciB0aGUgdHJpZ2dlciBvbiB0aGUgc2luZ2xlIGNoaWxkIGVsZW1lbnQgKHlvdXIgb3duIGJ1dHRvbiwgYSBHbGFzc0J1dHRvbkdyb3VwSXRlbSkgaW5zdGVhZCBvZiBhIEdsYXNzQnV0dG9uLiAqLwogIGFzQ2hpbGQ/OiBib29sZWFuCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0gJiBQaWNrPEdsYXNzQnV0dG9uUHJvcHMsICdtYXRlcmlhbCcgfCAnc2l6ZScgfCAnaWNvbicgfCAnaWNvblBvc2l0aW9uJyB8ICd0aW50JyB8ICdwdWxsJz4gJgogIE9taXQ8Q29tcG9uZW50UHJvcHM8dHlwZW9mIERpYWxvZ1RyaWdnZXI+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4KCmV4cG9ydCB0eXBlIEdsYXNzRGlhbG9nQ29udGVudFByb3BzID0gewogIGNoaWxkcmVuPzogUmVhY3ROb2RlCiAgY2xhc3NOYW1lPzogc3RyaW5nCiAgLyoqIEhvdyBkYXJrIHRoZSBwYWdlIGdvZXMgYmVoaW5kIHRoZSBkaWFsb2csIDDigJMxIChkZWZhdWx0IDAuMykuIGAwYCBsZWF2ZXMgaXQgYXMgaXQgaXMsIGFuZCBzbyBkb2VzIGBtb2RhbD17ZmFsc2V9YC4gKi8KICBkaW0/OiBudW1iZXIKICAvKiogVGhlIHBhbmUncyBnbGFzczogaG93IG11Y2ggdGludCBjb3ZlcnMgdGhlIHBhZ2UgKDDigJMxLCBkZWZhdWx0IDAuNjogd2hpdGUgb24gYSBsaWdodCBwYWdlLCBibGFjayBvbiBhIGRhcmsgb25lKS4gKi8KICB0aW50PzogbnVtYmVyCiAgLyoqIFRoZSBwYW5lJ3MgZ2xhc3M6IGhvdyBtdWNoIHRoZSBwYWdlIGlzIGZyb3N0ZWQsIGluIHB4IGxpa2UgQ1NTIGBibHVyKClgIChkZWZhdWx0IDEwLjI1KS4gKi8KICBibHVyPzogbnVtYmVyCn0gJiBQaWNrPEdsYXNzQ2FyZFByb3BzLCAnb3B0aWNzJz4gJgogIE9taXQ8Q29tcG9uZW50UHJvcHM8dHlwZW9mIERpYWxvZ0NvbnRlbnQ+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4KCmV4cG9ydCB0eXBlIEdsYXNzRGlhbG9nQ2xvc2VQcm9wcyA9IHsKICAvKioKICAgKiBgcXVpZXRgOiBhIHNvZnQgYnV0dG9uIGluIHRoZSBwYW5lJ3Mgb3duIHRvbmUgKENhbmNlbCwgYW5kIGV2ZXJ5IG90aGVyIGFuc3dlcikuIGBzb2xpZGA6IHRoZQogICAqIG1haW4gYWN0aW9uLCBpbiBBcHBsZSdzIGJsdWUuIGBkZXN0cnVjdGl2ZWA6IEFwcGxlJ3MgcmVkLCBpbiB3b3JkcyBvbiB0aGUgc29mdCBidXR0b24sIGZvciBhbgogICAqIGFuc3dlciB0aGF0IGRlc3Ryb3lzIHNvbWV0aGluZyB0aGUgdmlzaXRvciBkaWQgbm90IHNldCBvdXQgdG8gZGVzdHJveSAoIkRvbid0IFNhdmUiKS4gV2hlbgogICAqIHRoZXkgZGlkIGNob29zZSBpdCAoRW1wdHkgVHJhc2gpLCB0aGUgYW5zd2VyIHRoYXQgY29uZmlybXMgaXQgaXMgYHNvbGlkYC4KICAgKi8KICB2YXJpYW50PzogJ3F1aWV0JyB8ICdzb2xpZCcgfCAnZGVzdHJ1Y3RpdmUnCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0gJiBPbWl0PENvbXBvbmVudFByb3BzPHR5cGVvZiBEaWFsb2dDbG9zZT4sICdjbGFzc05hbWUnIHwgJ3JlbmRlcic+Cgpjb25zdCBESU0gPSAwLjMKLyoqCiAqIFRoZSBwYW5lJ3Mgb3duIGdsYXNzLCB0dW5lZCBvdmVyIGEgcGFnZSBvZiB0ZXh0LCBhbmQgdGhlIGdsYXNzIG9mIGV2ZXJ5IHN1cmZhY2UgdGhhdCBvcGVucwogKiBvdmVyIHRoZSBwYWdlIChHbGFzc1BvcHVwJ3Mgc3VyZmFjZXMgaGF2ZSB0aGUgc2FtZSB2YWx1ZXMpOiBDYXJkJ3Mgc2F0dXJhdGlvbiB3aXRoIGEgNjAlIHRpbnQKICogKHdoaXRlLCBvciBibGFjayBvbiBhIGRhcmsgcGFnZSksIGEgMTAuMjUgcHggZnJvc3QgdGhhdCBsZXRzIDExJSBvZiB0aGUgc2hhcnAgcGFnZSB0aHJvdWdoCiAqIGFuZCBpcyBhIGxpdHRsZSBoZWF2aWVyIGF0IHRoZSByaW0sIGEgYmVuZCB0aGF0IHN0YXlzIGNsb3NlIHRvIHRoZSBlZGdlLCBhbmQgYSAwLjMgcHggbGluZToKICogYmxhY2sgYXQgOCUgb24gbGlnaHQgZ2xhc3MsIHdoaXRlIGF0IDc5JSBvbiBkYXJrLgogKi8KY29uc3QgVElOVCA9IDAuNgpjb25zdCBCTFVSID0gMTAuMjUKY29uc3QgUEFORTogR2xhc3NPcHRpY3MgPSB7IGJvcmRlckNvbG9yOiAnIzAwMDAwMCcsIGJvcmRlckFscGhhOiAwLjA4LCBib3JkZXJXaWR0aDogMC4zLCBmcm9zdE1peDogMC44OSwgZnJvc3RFZGdlOiAxLjE1LCBiZW5kRGVwdGg6IDAuNywgYmVuZEN1cnZlOiAxMiB9CmNvbnN0IFBBTkVfREFSSyA9IHsgdGludENvbG9yOiAnIzAwMDAwMCcsIGJvcmRlckNvbG9yOiAnI2ZmZmZmZicsIGJvcmRlckFscGhhOiAwLjc5IH0KLyoqCiAqIFRoZSBwYW5lJ3Mgd2F5IGluIGFuZCBvdXQuIEl0IG9ubHkgZmFkZXMgYW5kIGdyb3dzIGFib3V0IGl0cyBvd24gbWlkZGxlLCBzbyB0aGUgcGFnZSB0aGUgZ2xhc3MKICogcGljdHVyZWQgYmVoaW5kIGl0IGlzIHRoZSBwYWdlIGJlaGluZCBpdCBhdCBldmVyeSBzaXplLiBJbjogdXAgZnJvbSA5MiUgb24gYSBzcHJpbmcKICogKG9tZWdhIDE2LCB6ZXRhIDAuNiwgc2FtcGxlZCBvdmVyIDAuNiBzKSwgc28gaXQgbGFuZHMgYSBsaXR0bGUgcGFzdCBpdHMgc2l6ZSBhbmQgc2V0dGxlcywKICogd2hpbGUgaXQgZmFkZXMgdXAuIE91dDogaXQgc2lua3MgdG8gOTclIGFuZCBnb2VzLCBpbiBhIHF1YXJ0ZXIgb2YgdGhlIHRpbWUuCiAqLwovLyAoT25lIGxpdGVyYWw6IFRhaWx3aW5kIHJlYWRzIGNsYXNzIG5hbWVzIGZyb20gdGhlIHNvdXJjZSBhcyB0aGV5IGFyZSB3cml0dGVuLikKY29uc3QgTU9USU9OID0KICAnW3RyYW5zaXRpb246b3BhY2l0eV8uMnNfZWFzZS1vdXQsc2NhbGVfLjZzX2xpbmVhcigwLDAuMDk0LDAuMzAzLDAuNTQsMC43NTIsMC45MTQsMS4wMiwxLjA3NiwxLjA5NCwxLjA4OSwxLjA3LDEuMDQ4LDEuMDI3LDEuMDExLDEsMC45OTMsMC45OTEsMC45OTEsMC45OTMsMC45OTUsMSldIGRhdGEtW3N0YXJ0aW5nLXN0eWxlXTpzY2FsZS1bMC45Ml0gZGF0YS1bc3RhcnRpbmctc3R5bGVdOm9wYWNpdHktMCBkYXRhLVtlbmRpbmctc3R5bGVdOnNjYWxlLVswLjk3XSBkYXRhLVtlbmRpbmctc3R5bGVdOm9wYWNpdHktMCBkYXRhLVtlbmRpbmctc3R5bGVdOlt0cmFuc2l0aW9uOm9wYWNpdHlfLjE1c19jdWJpYy1iZXppZXIoMC4yMywxLDAuMzIsMSksc2NhbGVfLjE1c19jdWJpYy1iZXppZXIoMC4yMywxLDAuMzIsMSldIG1vdGlvbi1yZWR1Y2U6c2NhbGUtMTAwIScKLyoqCiAqIFRoZSBwYW5lJ3MgbGF5b3V0LCBtZWFzdXJlZCBvbiBBcHBsZSdzIGFsZXJ0OiB0aGUgdGl0bGUgYW5kIG1lc3NhZ2UgMjIgcHggaW4gZnJvbSB0aGUgZWRnZSwKICogdGhlIGJ1dHRvbnMgMTQgcHgsIDQ4IHB4IHRhbGwgY2Fwc3VsZXMgMTAgcHggYXBhcnQsIGFuZCBjb3JuZXJzIG9mIDE0ICsgMjQgPSAzOCBweC4gQW4gYWxlcnQKICogaXMgbmFycm93ZXIgdGhhbiBhIGRpYWxvZyAoMjByZW0sIGEgcGhvbmUncyBhbGVydCksIGEgZGlhbG9nIGxlYXZlcyByb29tIGZvciBhIGZvcm0gKDI4cmVtKS4KICovCmNvbnN0IFBBTkVfTEFZT1VUID0gJ2ZsZXgtY29sIGdhcC00IHJvdW5kZWQtWzM4cHhdIHB4LVsyMnB4XSBwdC1bMjNweF0gcGItMy41Jwpjb25zdCBXSURUSCA9IHsgZGlhbG9nOiAndy1bbWluKDI4cmVtLGNhbGMoMTAwJS0ycmVtKSldJywgYWxlcnQ6ICd3LVttaW4oMjByZW0sY2FsYygxMDAlLTJyZW0pKV0nIH0KLyoqIFRoZSBidXR0b25zIGluc2lkZSB0aGUgcGFuZTogY2Fwc3VsZXMgYXMgdGFsbCBhcyBhIGZpbmdlciBuZWVkcy4gKi8KY29uc3QgQUNUSU9OID0KICAnaW5saW5lLWZsZXggaC0xMiBjdXJzb3ItcG9pbnRlciBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgcm91bmRlZC1mdWxsIHB4LTUgdGV4dC1bMTVweF0gZm9udC1zZW1pYm9sZCB3aGl0ZXNwYWNlLW5vd3JhcCBvdXRsaW5lLW5vbmUgdHJhbnNpdGlvbi1bYmFja2dyb3VuZC1jb2xvcixzY2FsZV0gZHVyYXRpb24tMTUwIHNlbGVjdC1ub25lIGZvY3VzLXZpc2libGU6b3V0bGluZS0yIGZvY3VzLXZpc2libGU6b3V0bGluZS1vZmZzZXQtMiBmb2N1cy12aXNpYmxlOm91dGxpbmUtWyMzMjkxRkZdIGFjdGl2ZTpzY2FsZS1bMC45N10gbW90aW9uLXJlZHVjZTphY3RpdmU6c2NhbGUtMTAwIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCBkaXNhYmxlZDpvcGFjaXR5LTQwIGRhdGEtW3BlbmRpbmddOm9wYWNpdHktNjAgWyZfc3ZnXTpzaXplLTQgWyZfc3ZnXTpzaHJpbmstMCcKLyoqCiAqIEFwcGxlJ3Mgc3lzdGVtIGNvbG91cnMgKGlPUyAyNik6IHRoZSBtYWluIGFjdGlvbiBpbiBzeXN0ZW1CbHVlLCB3aGl0ZSB3b3JkcyBvbiBpdCwgYW5kIGEKICogZGVzdHJ1Y3RpdmUgYW5zd2VyIGluIHN5c3RlbVJlZCB3b3JkcyBvbiB0aGUgc29mdCBidXR0b24uIEVhY2ggaGFzIGl0cyBkYXJrLW1vZGUgdmFsdWUuCiAqLwpjb25zdCBMT09LID0gewogIHF1aWV0OiAnYmctY3VycmVudC8xMCBob3ZlcjpiZy1jdXJyZW50LzE1JywKICBzb2xpZDogJ2JnLVsjMDA4OGZmXSB0ZXh0LXdoaXRlIGhvdmVyOmJyaWdodG5lc3MtOTUgZ3JvdXAtZGF0YS1bZ2xhc3MtdG9uZT1kYXJrXS9nbGFzczpiZy1bIzAwOTFmZl0gZ3JvdXAtZGF0YS1bZ2xhc3MtdG9uZT1kYXJrXS9nbGFzczpob3ZlcjpicmlnaHRuZXNzLTExMCcsCiAgLy8gVGhlIHNvZnQgYnV0dG9uJ3MgZ3JleSB1bmRlciByZWQgd29yZHMgKGBjdXJyZW50YCB3b3VsZCBiZSByZWQgaGVyZSk6IHRoZSBwYW5lJ3MgaW5rIGF0IDEwJS4KICBkZXN0cnVjdGl2ZToKICAgICdiZy1uZXV0cmFsLTkwMC8xMCB0ZXh0LVsjZmYzODNjXSBob3ZlcjpiZy1uZXV0cmFsLTkwMC8xNSBncm91cC1kYXRhLVtnbGFzcy10b25lPWRhcmtdL2dsYXNzOmJnLXdoaXRlLzEwIGdyb3VwLWRhdGEtW2dsYXNzLXRvbmU9ZGFya10vZ2xhc3M6dGV4dC1bI2ZmNDI0NV0gZ3JvdXAtZGF0YS1bZ2xhc3MtdG9uZT1kYXJrXS9nbGFzczpob3ZlcjpiZy13aGl0ZS8xNScsCn0KCi8qKiBUaGUgcGFydHMgdGhlIGRpYWxvZyBpcyBtYWRlIG9mOiBhIGRpYWxvZydzLCBvciBhbiBhbGVydCBkaWFsb2cncy4gVGhlIGdsYXNzIGlzIHRoZSBzYW1lLiAqLwpjb25zdCBESUFMT0cgPSB7IFRyaWdnZXI6IERpYWxvZ1RyaWdnZXIsIEJhY2tkcm9wOiBEaWFsb2dCYWNrZHJvcCwgQ29udGVudDogRGlhbG9nQ29udGVudCwgVGl0bGU6IERpYWxvZ1RpdGxlLCBEZXNjcmlwdGlvbjogRGlhbG9nRGVzY3JpcHRpb24sIENsb3NlOiBEaWFsb2dDbG9zZSB9Ci8vIChPbmx5IHRoZSB0eXBlIG9mIHRoZSBjb250cm9sbGVyIGEgdHJpZ2dlciBvdXRzaWRlIHRha2VzIGRpZmZlcnMuKQpjb25zdCBBTEVSVDogdHlwZW9mIERJQUxPRyA9IHsgVHJpZ2dlcjogQWxlcnREaWFsb2dUcmlnZ2VyIGFzIHR5cGVvZiBEaWFsb2dUcmlnZ2VyLCBCYWNrZHJvcDogQWxlcnREaWFsb2dCYWNrZHJvcCwgQ29udGVudDogQWxlcnREaWFsb2dDb250ZW50LCBUaXRsZTogQWxlcnREaWFsb2dUaXRsZSwgRGVzY3JpcHRpb246IEFsZXJ0RGlhbG9nRGVzY3JpcHRpb24sIENsb3NlOiBBbGVydERpYWxvZ0Nsb3NlIH0KY29uc3QgUGFydHMgPSBjcmVhdGVDb250ZXh0KERJQUxPRykKCi8qKiBIb3cgdGhlIGRpYWxvZyBzaGFyZXMgdGhlIHBhZ2U6IGJlc2lkZSBpdCAoYG1vZGFsPXtmYWxzZX1gKSwgbm90aGluZyBpcyBkaW1tZWQuICovCmNvbnN0IE1vZGFsID0gY3JlYXRlQ29udGV4dDxEaWFsb2dQcm9wc1snbW9kYWwnXT4odHJ1ZSkKCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0RpYWxvZyhwcm9wczogR2xhc3NEaWFsb2dQcm9wcykgewogIGlmIChwcm9wcy5hbGVydCkgewogICAgY29uc3QgeyBhbGVydDogXywgY2hpbGRyZW4sIC4uLm9wdGlvbnMgfSA9IHByb3BzCiAgICByZXR1cm4gKAogICAgICA8QWxlcnREaWFsb2cgey4uLm9wdGlvbnN9PgogICAgICAgIDxQYXJ0cy5Qcm92aWRlciB2YWx1ZT17QUxFUlR9PntjaGlsZHJlbn08L1BhcnRzLlByb3ZpZGVyPgogICAgICA8L0FsZXJ0RGlhbG9nPgogICAgKQogIH0KICBjb25zdCB7IGFsZXJ0OiBfLCBjaGlsZHJlbiwgbW9kYWwgPSB0cnVlLCAuLi5vcHRpb25zIH0gPSBwcm9wcwogIHJldHVybiAoCiAgICA8RGlhbG9nIG1vZGFsPXttb2RhbH0gey4uLm9wdGlvbnN9PgogICAgICA8TW9kYWwuUHJvdmlkZXIgdmFsdWU9e21vZGFsfT57Y2hpbGRyZW59PC9Nb2RhbC5Qcm92aWRlcj4KICAgIDwvRGlhbG9nPgogICkKfQoKLyoqIFRoZSBidXR0b24gdGhhdCBvcGVucyB0aGUgZGlhbG9nOiBhIEdsYXNzQnV0dG9uLCB3aXRoIGl0cyBwcm9wcy4gT3V0c2lkZSB0aGUgZGlhbG9nLCBjb25uZWN0IGl0IHdpdGggYGNvbnRyb2xsZXJgLiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NEaWFsb2dUcmlnZ2VyKHsgY2hpbGRyZW4sIGFzQ2hpbGQgPSBmYWxzZSwgY2xhc3NOYW1lLCBtYXRlcmlhbCwgc2l6ZSwgaWNvbiwgaWNvblBvc2l0aW9uLCB0aW50LCBwdWxsLCAuLi5yZXN0IH06IEdsYXNzRGlhbG9nVHJpZ2dlclByb3BzKSB7CiAgY29uc3QgeyBUcmlnZ2VyOiBEaWFsb2dUcmlnZ2VyIH0gPSB1c2VDb250ZXh0KFBhcnRzKQogIGlmIChhc0NoaWxkKSByZXR1cm4gPERpYWxvZ1RyaWdnZXIgcmVuZGVyPXtDaGlsZHJlbi5vbmx5KGNoaWxkcmVuKSBhcyBSZWFjdEVsZW1lbnR9IHsuLi5yZXN0fSAvPgogIHJldHVybiAoCiAgICA8RGlhbG9nVHJpZ2dlciByZW5kZXI9ezxHbGFzc0J1dHRvbiBtYXRlcmlhbD17bWF0ZXJpYWx9IHNpemU9e3NpemV9IGljb249e2ljb259IGljb25Qb3NpdGlvbj17aWNvblBvc2l0aW9ufSB0aW50PXt0aW50fSBwdWxsPXtwdWxsfSBjbGFzc05hbWU9e2NsYXNzTmFtZX0gLz59IHsuLi5yZXN0fT4KICAgICAge2NoaWxkcmVufQogICAgPC9EaWFsb2dUcmlnZ2VyPgogICkKfQoKLyoqCiAqIFRoZSBwYW5lLCBpbiB0aGUgbWlkZGxlIG9mIHRoZSBwYWdlIChvZiBpdHMgZnJhbWUgd2l0aCBgaW5saW5lYCksIGFuZCB0aGUgZGltIGJlaGluZCBpdC4KICogMjhyZW0gd2lkZSBhdCBtb3N0ICgyMHJlbSBmb3IgYW4gYWxlcnQpOyBpdCBpcyBuZXZlciBhIHNjcm9sbCBib3ggaXRzZWxmICh0aGUgZ2xhc3MgaXMgZHJhd24gYSBsaXR0bGUgcGFzdCBpdHMKICogZWRnZSksIHNvIGxvbmcgY29udGVudCBzY3JvbGxzIGluIGFuIGVsZW1lbnQgb2YgaXRzIG93biBpbnNpZGUgKGBtaW4taC0wIG92ZXJmbG93LXktYXV0b2ApLgogKi8KZXhwb3J0IGZ1bmN0aW9uIEdsYXNzRGlhbG9nQ29udGVudCh7IGNoaWxkcmVuLCBjbGFzc05hbWUgPSAnJywgZGltID0gRElNLCB0aW50ID0gVElOVCwgYmx1ciA9IEJMVVIsIG9wdGljcywgaW5saW5lID0gZmFsc2UsIG9uS2V5RG93biwgLi4ucmVzdCB9OiBHbGFzc0RpYWxvZ0NvbnRlbnRQcm9wcykgewogIGNvbnN0IG1vZGFsID0gdXNlQ29udGV4dChNb2RhbCkKICBjb25zdCBwYXJ0cyA9IHVzZUNvbnRleHQoUGFydHMpCiAgY29uc3QgeyBCYWNrZHJvcDogRGlhbG9nQmFja2Ryb3AsIENvbnRlbnQ6IERpYWxvZ0NvbnRlbnQgfSA9IHBhcnRzCiAgLy8gWW91cnMgb3ZlciB0aGUgcGFuZSdzIG93bjsgYSBsaW5lIGNvbG91ciBvciBvcGFjaXR5IG9mIHlvdXJzIGFwcGxpZXMgdG8gZGFyayBnbGFzcyB0b28uCiAgY29uc3QgZ2xhc3MgPSB1c2VNZW1vPEdsYXNzT3B0aWNzPigKICAgICgpID0+ICh7IC4uLlBBTkUsIC4uLm9wdGljcywgZGFyazogeyAuLi5QQU5FX0RBUkssIC4uLihvcHRpY3M/LmJvcmRlckNvbG9yID8geyBib3JkZXJDb2xvcjogb3B0aWNzLmJvcmRlckNvbG9yIH0gOiBudWxsKSwgLi4uKG9wdGljcz8uYm9yZGVyQWxwaGEgIT09IHVuZGVmaW5lZCA/IHsgYm9yZGVyQWxwaGE6IG9wdGljcy5ib3JkZXJBbHBoYSB9IDogbnVsbCksIC4uLm9wdGljcz8uZGFyayB9IH0pLAogICAgW29wdGljc10sCiAgKQogIGNvbnN0IHBsYWNlID0gaW5saW5lID8gJ2Fic29sdXRlIHotNTAnIDogJ2ZpeGVkJwogIGNvbnN0IHdpdGhpbiA9IGlubGluZSA/ICdtYXgtaC1bY2FsYygxMDAlLTJyZW0pXScgOiAnbWF4LWgtW2NhbGMoMTAwZHZoLTJyZW0pXScKICByZXR1cm4gKAogICAgPD4KICAgICAge21vZGFsICE9PSBmYWxzZSAmJiBkaW0gPiAwICYmICgKICAgICAgICA8RGlhbG9nQmFja2Ryb3AKICAgICAgICAgIC8vIFRoZSBnbGFzcyBwaWN0dXJlcyB0aGUgcGFnZSBhcyBpdCBpcywgbm90IGl0cyBkaW0uCiAgICAgICAgICBkYXRhLWdsYXNzLXNraXA9IiIKICAgICAgICAgIGNsYXNzTmFtZT17YCR7cGxhY2V9IGluc2V0LTAgbS0wIHNpemUtYXV0byBib3JkZXItMCBiZy1ibGFjay8oLS1nbGFzcy1kaWFsb2ctZGltKSBwLTAgdHJhbnNpdGlvbi1vcGFjaXR5IGR1cmF0aW9uLTIwMCBlYXNlLW91dCBkYXRhLVtlbmRpbmctc3R5bGVdOm9wYWNpdHktMCBkYXRhLVtlbmRpbmctc3R5bGVdOmR1cmF0aW9uLTE1MCBkYXRhLVtzdGFydGluZy1zdHlsZV06b3BhY2l0eS0wYH0KICAgICAgICAgIHN0eWxlPXt7ICctLWdsYXNzLWRpYWxvZy1kaW0nOiBgJHtNYXRoLm1pbigxLCBkaW0pICogMTAwfSVgIH0gYXMgQ1NTUHJvcGVydGllc30KICAgICAgICAvPgogICAgICApfQogICAgICA8RGlhbG9nQ29udGVudAogICAgICAgIGRhdGEtZ2xhc3Mtc2tpcD0iIgogICAgICAgIGlubGluZT17aW5saW5lfQogICAgICAgIG9uS2V5RG93bj17KGV2ZW50KSA9PiB7CiAgICAgICAgICAvLyBDb21tYW5kLVBlcmlvZCBjYW5jZWxzLCBhcyBpdCBkb2VzIGFuIGFsZXJ0IG9uIEFwcGxlIHBsYXRmb3JtczogaXQgaXMgRXNjYXBlLgogICAgICAgICAgaWYgKGV2ZW50Lm1ldGFLZXkgJiYgZXZlbnQua2V5ID09PSAnLicpIHsKICAgICAgICAgICAgZXZlbnQucHJldmVudERlZmF1bHQoKQogICAgICAgICAgICBldmVudC5jdXJyZW50VGFyZ2V0LmRpc3BhdGNoRXZlbnQobmV3IEtleWJvYXJkRXZlbnQoJ2tleWRvd24nLCB7IGtleTogJ0VzY2FwZScsIGNvZGU6ICdFc2NhcGUnLCBidWJibGVzOiB0cnVlLCBjYW5jZWxhYmxlOiB0cnVlIH0pKQogICAgICAgICAgfQogICAgICAgICAgb25LZXlEb3duPy4oZXZlbnQpCiAgICAgICAgfX0KICAgICAgICByZW5kZXI9ewogICAgICAgICAgPEdsYXNzQ2FyZAogICAgICAgICAgICB0aW50PXt0aW50fQogICAgICAgICAgICBibHVyPXtibHVyfQogICAgICAgICAgICBvcHRpY3M9e2dsYXNzfQogICAgICAgICAgICBjbGFzc05hbWU9e2Bncm91cC9nbGFzcyAke3BsYWNlfSBpbnNldC0wIG0tYXV0byBmbGV4IGgtZml0ICR7d2l0aGlufSAke1dJRFRIW3BhcnRzID09PSBBTEVSVCA/ICdhbGVydCcgOiAnZGlhbG9nJ119ICR7UEFORV9MQVlPVVR9IG92ZXJmbG93LXZpc2libGUhIHRleHQtWzE1cHhdIG91dGxpbmUtbm9uZSAke01PVElPTn0gJHtjbGFzc05hbWV9YH0KICAgICAgICAgIC8+CiAgICAgICAgfQogICAgICAgIHsuLi5yZXN0fQogICAgICA+CiAgICAgICAgey8qIEEgZGVlcGVyIHNoYWRvdyB0aGFuIGEgY2FyZCdzLCB1bmRlciBpdDogdGhlIHBhbmUgc3RhbmRzIG9mZiB0aGUgcGFnZS4gKi99CiAgICAgICAgPHNwYW4gYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJwb2ludGVyLWV2ZW50cy1ub25lIGFic29sdXRlIGluc2V0LTAgLXotWzNdIHJvdW5kZWQtW2luaGVyaXRdIHNoYWRvdy1bMF8yOHB4XzcwcHhfcmdiKDBfMF8wLzAuMTYpXSIgLz4KICAgICAgICB7Y2hpbGRyZW59CiAgICAgIDwvRGlhbG9nQ29udGVudD4KICAgIDwvPgogICkKfQoKLyoqCiAqIEFuIGljb24gb3ZlciB0aGUgdGl0bGUsIGF0IGl0cyBsZWFkaW5nIGVkZ2UsIGFzIGEgTWFjIHNob3dzIHRoZSBhcHAncyBpY29uIGluIGFuIGFsZXJ0OiB5b3VyCiAqIGFwcCdzIG1hcmssIG9yIGEgc3ltYm9sIG9mIHdoYXQgdGhlIGFsZXJ0IGlzIGFib3V0LiBBIGNhdXRpb24gc2lnbiBpcyBmb3IgdGhlIHJhcmUgYWxlcnQgdGhhdAogKiBtYXkgbG9zZSBzb21ldGhpbmcgdW5leHBlY3RlZGx5OyB1c2VkIGV2ZXJ5d2hlcmUgaXQgc3RvcHMgbWVhbmluZyBhbnl0aGluZy4KICovCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0RpYWxvZ0ljb24oeyBjbGFzc05hbWUgPSAnJywgLi4ucmVzdCB9OiB7IGNsYXNzTmFtZT86IHN0cmluZyB9ICYgT21pdDxIVE1MQXR0cmlidXRlczxIVE1MRGl2RWxlbWVudD4sICdjbGFzc05hbWUnPikgewogIHJldHVybiA8ZGl2IGFyaWEtaGlkZGVuIGNsYXNzTmFtZT17YC1tYi0xIGZsZXggc2l6ZS0xMiBzaHJpbmstMCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgcm91bmRlZC1mdWxsIGJnLWN1cnJlbnQvOCBbJl9zdmddOnNpemUtNiBbJl9zdmddOnNocmluay0wICR7Y2xhc3NOYW1lfWB9IHsuLi5yZXN0fSAvPgp9CgovKioKICogTmFtZXMgdGhlIGRpYWxvZyAoYW4gYGgyYCk6IHdoYXQgaGFwcGVuZWQsIGluIHR3byBsaW5lcyBhdCBtb3N0LiBBIHdob2xlIHNlbnRlbmNlIGVuZHMgaW4gaXRzCiAqIG1hcmsgKCJFbXB0eSB0aGUgdHJhc2g/Iik7IGEgZnJhZ21lbnQgZG9lcyBub3QgKCJSZW5hbWUgQm9hcmQiKS4KICovCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0RpYWxvZ1RpdGxlKHsgY2xhc3NOYW1lID0gJycsIC4uLnJlc3QgfTogeyBjbGFzc05hbWU/OiBzdHJpbmcgfSAmIE9taXQ8Q29tcG9uZW50UHJvcHM8dHlwZW9mIERpYWxvZ1RpdGxlPiwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4pIHsKICBjb25zdCB7IFRpdGxlOiBEaWFsb2dUaXRsZSB9ID0gdXNlQ29udGV4dChQYXJ0cykKICByZXR1cm4gPERpYWxvZ1RpdGxlIGNsYXNzTmFtZT17YHRleHQtWzE3cHhdIGxlYWRpbmctWzIycHhdIGZvbnQtc2VtaWJvbGQgdGV4dC1wcmV0dHkgJHtjbGFzc05hbWV9YH0gey4uLnJlc3R9IC8+Cn0KCi8qKiBTYXlzIHdoYXQgdGhlIHRpdGxlIGNhbm5vdCAoYSBgcGApOiBzaG9ydCwgaW4gd2hvbGUgc2VudGVuY2VzLCBhbmQgb25seSB3aGVuIGl0IGFkZHMgc29tZXRoaW5nLiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NEaWFsb2dEZXNjcmlwdGlvbih7IGNsYXNzTmFtZSA9ICcnLCAuLi5yZXN0IH06IHsgY2xhc3NOYW1lPzogc3RyaW5nIH0gJiBPbWl0PENvbXBvbmVudFByb3BzPHR5cGVvZiBEaWFsb2dEZXNjcmlwdGlvbj4sICdjbGFzc05hbWUnIHwgJ3JlbmRlcic+KSB7CiAgY29uc3QgeyBEZXNjcmlwdGlvbjogRGlhbG9nRGVzY3JpcHRpb24gfSA9IHVzZUNvbnRleHQoUGFydHMpCiAgcmV0dXJuIDxEaWFsb2dEZXNjcmlwdGlvbiBjbGFzc05hbWU9e2AtbXQtMi41IHRleHQtWzE1cHhdIGxlYWRpbmctNSB0ZXh0LXByZXR0eSBvcGFjaXR5LTcwICR7Y2xhc3NOYW1lfWB9IHsuLi5yZXN0fSAvPgp9CgovKioKICogVGhlIGFuc3dlcnMsIGF0IHRoZSBlbmQgb2YgdGhlIHBhbmUsIG5vIG1vcmUgdGhhbiB0aHJlZS4gV3JpdGUgdGhlbSBpbiB0aGUgb3JkZXIgb2YgYSByb3c6CiAqIENhbmNlbCBmaXJzdCwgdGhlIG1haW4gYWN0aW9uIGxhc3QuIE9uZSBvciB0d28gc2l0IHNpZGUgYnkgc2lkZSwgb25lIHdpZHRoIGVhY2gsIHRoZSBtYWluIG9uZQogKiB0cmFpbGluZzsgdHdvIHRoYXQgZG8gbm90IGZpdCwgb3IgdGhyZWUsIHN0YWNrLCB0aGUgbWFpbiBvbmUgb24gdG9wIGFuZCBDYW5jZWwgYXQgdGhlIGJvdHRvbS4KICogYHN0YWNrYCBzdGFja3MgdGhlbSBhbHdheXMsIGBzdGFjaz17ZmFsc2V9YCBrZWVwcyB0aHJlZSBpbiBhIHJvdy4KICovCmV4cG9ydCBmdW5jdGlvbiBHbGFzc0RpYWxvZ0Zvb3Rlcih7IGNsYXNzTmFtZSA9ICcnLCBzdGFjaywgY2hpbGRyZW4sIC4uLnJlc3QgfTogeyBjbGFzc05hbWU/OiBzdHJpbmc7IHN0YWNrPzogYm9vbGVhbiB9ICYgT21pdDxIVE1MQXR0cmlidXRlczxIVE1MRGl2RWxlbWVudD4sICdjbGFzc05hbWUnPikgewogIGNvbnN0IHN0YWNrZWQgPSBzdGFjayA/PyBDaGlsZHJlbi50b0FycmF5KGNoaWxkcmVuKS5sZW5ndGggPiAyCiAgLy8gQSByb3cgdGhhdCB3cmFwcyBiYWNrd2FyZHMuIEVhY2ggYnV0dG9uIHN0YXJ0cyBhdCBoYWxmIHRoZSByb3cgKGxlc3MgaGFsZiB0aGUgZ2FwKSBhbmQgbmV2ZXIKICAvLyBuYXJyb3dlciB0aGFuIGl0cyB3b3Jkcywgc28gdGhlIHR3byBzaGFyZSBpdCBpbiBvbmUgd2lkdGggdW50aWwgZWl0aGVyIG5lZWRzIG1vcmUgdGhhbiBoYWxmOwogIC8vIHRoZW4gdGhleSB3cmFwLCBhbmQgdGhlIGZpcnN0IChDYW5jZWwpIGdvZXMgdG8gdGhlIGJvdHRvbSBsaW5lLiBPbmUgYWxvbmUgZmlsbHMgdGhlIHJvdy4KICBjb25zdCBsYXlvdXQgPSBzdGFja2VkID8gJ2ZsZXgtY29sLXJldmVyc2UnIDogJ2ZsZXgtd3JhcC1yZXZlcnNlICo6Z3JvdyAqOmJhc2lzLVtjYWxjKDUwJS01cHgpXScKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2AtbXgtMiBtdC0yLjUgZmxleCBnYXAtMi41ICR7bGF5b3V0fSAke2NsYXNzTmFtZX1gfSB7Li4ucmVzdH0+CiAgICAgIHtjaGlsZHJlbn0KICAgIDwvZGl2PgogICkKfQoKLyoqCiAqIEEgYnV0dG9uIHRoYXQgY2xvc2VzIHRoZSBkaWFsb2c7IGBvbkNsaWNrYCBydW5zIGFzIGl0IGRvZXMuIEl0cyBgdmFsdWVgIGlzIHJlcG9ydGVkIGFzIHRoZQogKiBgcmV0dXJuVmFsdWVgIG9mIGBvbk9wZW5DaGFuZ2VgLCBhbmQgYW4gYGFjdGlvbmAgdGhhdCByZXR1cm5zIGEgUHJvbWlzZSBrZWVwcyB0aGUgZGlhbG9nIG9wZW4gdW50aWwgaXQgc2V0dGxlcy4KICogV2l0aCBgdHlwZT0ic3VibWl0ImAgaW5zaWRlIGEgYDxmb3JtIG1ldGhvZD0iZGlhbG9nIj5gIGl0IHN1Ym1pdHMgdGhlIGZvcm0gaW5zdGVhZCwgYW5kIHRoZQogKiBmb3JtIGNsb3NlcyB0aGUgZGlhbG9nIG9uY2UgaXQgaXMgdmFsaWQuCiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NEaWFsb2dDbG9zZSh7IHZhcmlhbnQgPSAncXVpZXQnLCBjbGFzc05hbWUgPSAnJywgdHlwZSwgYWN0aW9uLCAuLi5yZXN0IH06IEdsYXNzRGlhbG9nQ2xvc2VQcm9wcykgewogIGNvbnN0IHsgQ2xvc2U6IERpYWxvZ0Nsb3NlIH0gPSB1c2VDb250ZXh0KFBhcnRzKQogIGNvbnN0IGxvb2sgPSBgJHtBQ1RJT059ICR7TE9PS1t2YXJpYW50XX0gJHtjbGFzc05hbWV9YAogIC8vIEEgcHJlc3MgbGlnaHRzIHRoZSBwYW5lIHdoZXJlIGl0IGxhbmRzLCBhcyBhIGNob2ljZSBpbiBhIG1lbnUgZG9lcy4KICBpZiAodHlwZSA9PT0gJ3N1Ym1pdCcpIHJldHVybiA8YnV0dG9uIGRhdGEtZ2xhc3MtcGljaz0iIiB0eXBlPSJzdWJtaXQiIGNsYXNzTmFtZT17bG9va30gey4uLihyZXN0IGFzIEJ1dHRvbkhUTUxBdHRyaWJ1dGVzPEhUTUxCdXR0b25FbGVtZW50Pil9IC8+CiAgcmV0dXJuIDxEaWFsb2dDbG9zZSBkYXRhLWdsYXNzLXBpY2s9IiIgYWN0aW9uPXthY3Rpb259IGNsYXNzTmFtZT17bG9va30gey4uLnJlc3R9IC8+Cn0KCmV4cG9ydCBkZWZhdWx0IEdsYXNzRGlhbG9nCg==
+import { AlertDialog, AlertDialogBackdrop, AlertDialogClose, AlertDialogContent, AlertDialogDescription, AlertDialogTitle, AlertDialogTrigger, type AlertDialogProps } from '@ui-sdk/react/alert-dialog'
+import { Dialog, DialogBackdrop, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger, type DialogProps } from '@ui-sdk/react/dialog'
+import { Children, createContext, useContext, useMemo, type ButtonHTMLAttributes, type ComponentProps, type CSSProperties, type HTMLAttributes, type ReactElement, type ReactNode } from 'react'
+
+import { GlassButton, type GlassButtonProps } from './glass-button'
+import { GlassCard, type GlassCardProps } from './glass-card'
+import type { GlassOptics } from './glass-layer'
+
+export { createAlertDialogController, createConfirm } from '@ui-sdk/react/alert-dialog'
+export { createDialogController } from '@ui-sdk/react/dialog'
+
+/**
+ * The dialog is always a pane in the middle: a sheet is another component's motion.
+ * `alert` makes it an alert dialog: always modal, a press outside does not close it, and its
+ * controller is `createAlertDialogController()` or the `controller` of a `createConfirm()`.
+ */
+export type GlassDialogProps = (Omit<DialogProps, 'presentation'> & { alert?: false }) | (AlertDialogProps & { alert: true })
+
+export type GlassDialogTriggerProps = {
+  children?: ReactNode
+  /** Render the trigger on the single child element (your own button, a GlassButtonGroupItem) instead of a GlassButton. */
+  asChild?: boolean
+  className?: string
+} & Pick<GlassButtonProps, 'material' | 'size' | 'icon' | 'iconPosition' | 'tint' | 'pull'> &
+  Omit<ComponentProps<typeof DialogTrigger>, 'children' | 'className' | 'render'>
+
+export type GlassDialogContentProps = {
+  children?: ReactNode
+  className?: string
+  /** How dark the page goes behind the dialog, 0–1 (default 0.3). `0` leaves it as it is, and so does `modal={false}`. */
+  dim?: number
+  /** The pane's glass: how much tint covers the page (0–1, default 0.6: white on a light page, black on a dark one). */
+  tint?: number
+  /** The pane's glass: how much the page is frosted, in px like CSS `blur()` (default 10.25). */
+  blur?: number
+} & Pick<GlassCardProps, 'optics'> &
+  Omit<ComponentProps<typeof DialogContent>, 'children' | 'className' | 'render'>
+
+export type GlassDialogCloseProps = {
+  /**
+   * `quiet`: a soft button in the pane's own tone (Cancel, and every other answer). `solid`: the
+   * main action, in Apple's blue. `destructive`: Apple's red, in words on the soft button, for an
+   * answer that destroys something the visitor did not set out to destroy ("Don't Save"). When
+   * they did choose it (Empty Trash), the answer that confirms it is `solid`.
+   */
+  variant?: 'quiet' | 'solid' | 'destructive'
+  className?: string
+} & Omit<ComponentProps<typeof DialogClose>, 'className' | 'render'>
+
+const DIM = 0.3
+/**
+ * The pane's own glass, tuned over a page of text, and the glass of every surface that opens
+ * over the page (GlassPopup's surfaces have the same values): Card's saturation with a 60% tint
+ * (white, or black on a dark page), a 10.25 px frost that lets 11% of the sharp page through
+ * and is a little heavier at the rim, a bend that stays close to the edge, and a 0.3 px line:
+ * black at 8% on light glass, white at 79% on dark.
+ */
+const TINT = 0.6
+const BLUR = 10.25
+const PANE: GlassOptics = { borderColor: '#000000', borderAlpha: 0.08, borderWidth: 0.3, frostMix: 0.89, frostEdge: 1.15, bendDepth: 0.7, bendCurve: 12 }
+const PANE_DARK = { tintColor: '#000000', borderColor: '#ffffff', borderAlpha: 0.79 }
+/**
+ * The pane's way in and out. It only fades and grows about its own middle, so the page the glass
+ * pictured behind it is the page behind it at every size. In: up from 92% on a spring
+ * (omega 16, zeta 0.6, sampled over 0.6 s), so it lands a little past its size and settles,
+ * while it fades up. Out: it sinks to 97% and goes, in a quarter of the time.
+ */
+// (One literal: Tailwind reads class names from the source as they are written.)
+const MOTION =
+  '[transition:opacity_.2s_ease-out,scale_.6s_linear(0,0.094,0.303,0.54,0.752,0.914,1.02,1.076,1.094,1.089,1.07,1.048,1.027,1.011,1,0.993,0.991,0.991,0.993,0.995,1)] data-[starting-style]:scale-[0.92] data-[starting-style]:opacity-0 data-[ending-style]:scale-[0.97] data-[ending-style]:opacity-0 data-[ending-style]:[transition:opacity_.15s_cubic-bezier(0.23,1,0.32,1),scale_.15s_cubic-bezier(0.23,1,0.32,1)] motion-reduce:scale-100!'
+/**
+ * The pane's layout, measured on Apple's alert: the title and message 22 px in from the edge,
+ * the buttons 14 px, 48 px tall capsules 10 px apart, and corners of 14 + 24 = 38 px. An alert
+ * is narrower than a dialog (20rem, a phone's alert), a dialog leaves room for a form (28rem).
+ */
+const PANE_LAYOUT = 'flex-col gap-4 rounded-[38px] px-[22px] pt-[23px] pb-3.5'
+const WIDTH = { dialog: 'w-[min(28rem,calc(100%-2rem))]', alert: 'w-[min(20rem,calc(100%-2rem))]' }
+/** The buttons inside the pane: capsules as tall as a finger needs. */
+const ACTION =
+  'inline-flex h-12 cursor-pointer items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold whitespace-nowrap outline-none transition-[background-color,scale] duration-150 select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3291FF] active:scale-[0.97] motion-reduce:active:scale-100 disabled:cursor-not-allowed disabled:opacity-40 data-[pending]:opacity-60 [&_svg]:size-4 [&_svg]:shrink-0'
+/**
+ * Apple's system colours (iOS 26): the main action in systemBlue, white words on it, and a
+ * destructive answer in systemRed words on the soft button. Each has its dark-mode value.
+ */
+const LOOK = {
+  quiet: 'bg-current/10 hover:bg-current/15',
+  solid: 'bg-[#0088ff] text-white hover:brightness-95 group-data-[glass-tone=dark]/glass:bg-[#0091ff] group-data-[glass-tone=dark]/glass:hover:brightness-110',
+  // The soft button's grey under red words (`current` would be red here): the pane's ink at 10%.
+  destructive:
+    'bg-neutral-900/10 text-[#ff383c] hover:bg-neutral-900/15 group-data-[glass-tone=dark]/glass:bg-white/10 group-data-[glass-tone=dark]/glass:text-[#ff4245] group-data-[glass-tone=dark]/glass:hover:bg-white/15',
+}
+
+/** The parts the dialog is made of: a dialog's, or an alert dialog's. The glass is the same. */
+const DIALOG = { Trigger: DialogTrigger, Backdrop: DialogBackdrop, Content: DialogContent, Title: DialogTitle, Description: DialogDescription, Close: DialogClose }
+// (Only the type of the controller a trigger outside takes differs.)
+const ALERT: typeof DIALOG = { Trigger: AlertDialogTrigger as typeof DialogTrigger, Backdrop: AlertDialogBackdrop, Content: AlertDialogContent, Title: AlertDialogTitle, Description: AlertDialogDescription, Close: AlertDialogClose }
+const Parts = createContext(DIALOG)
+
+/** How the dialog shares the page: beside it (`modal={false}`), nothing is dimmed. */
+const Modal = createContext<DialogProps['modal']>(true)
+
+export function GlassDialog(props: GlassDialogProps) {
+  if (props.alert) {
+    const { alert: _, children, ...options } = props
+    return (
+      <AlertDialog {...options}>
+        <Parts.Provider value={ALERT}>{children}</Parts.Provider>
+      </AlertDialog>
+    )
+  }
+  const { alert: _, children, modal = true, ...options } = props
+  return (
+    <Dialog modal={modal} {...options}>
+      <Modal.Provider value={modal}>{children}</Modal.Provider>
+    </Dialog>
+  )
+}
+
+/** The button that opens the dialog: a GlassButton, with its props. Outside the dialog, connect it with `controller`. */
+export function GlassDialogTrigger({ children, asChild = false, className, material, size, icon, iconPosition, tint, pull, ...rest }: GlassDialogTriggerProps) {
+  const { Trigger: DialogTrigger } = useContext(Parts)
+  if (asChild) return <DialogTrigger render={Children.only(children) as ReactElement} {...rest} />
+  return (
+    <DialogTrigger render={<GlassButton material={material} size={size} icon={icon} iconPosition={iconPosition} tint={tint} pull={pull} className={className} />} {...rest}>
+      {children}
+    </DialogTrigger>
+  )
+}
+
+/**
+ * The pane, in the middle of the page (of its frame with `inline`), and the dim behind it.
+ * 28rem wide at most (20rem for an alert); it is never a scroll box itself (the glass is drawn a little past its
+ * edge), so long content scrolls in an element of its own inside (`min-h-0 overflow-y-auto`).
+ */
+export function GlassDialogContent({ children, className = '', dim = DIM, tint = TINT, blur = BLUR, optics, inline = false, onKeyDown, ...rest }: GlassDialogContentProps) {
+  const modal = useContext(Modal)
+  const parts = useContext(Parts)
+  const { Backdrop: DialogBackdrop, Content: DialogContent } = parts
+  // Yours over the pane's own; a line colour or opacity of yours applies to dark glass too.
+  const glass = useMemo<GlassOptics>(
+    () => ({ ...PANE, ...optics, dark: { ...PANE_DARK, ...(optics?.borderColor ? { borderColor: optics.borderColor } : null), ...(optics?.borderAlpha !== undefined ? { borderAlpha: optics.borderAlpha } : null), ...optics?.dark } }),
+    [optics],
+  )
+  const place = inline ? 'absolute z-50' : 'fixed'
+  const within = inline ? 'max-h-[calc(100%-2rem)]' : 'max-h-[calc(100dvh-2rem)]'
+  return (
+    <>
+      {modal !== false && dim > 0 && (
+        <DialogBackdrop
+          // The glass pictures the page as it is, not its dim.
+          data-glass-skip=""
+          className={`${place} inset-0 m-0 size-auto border-0 bg-black/(--glass-dialog-dim) p-0 transition-opacity duration-200 ease-out data-[ending-style]:opacity-0 data-[ending-style]:duration-150 data-[starting-style]:opacity-0`}
+          style={{ '--glass-dialog-dim': `${Math.min(1, dim) * 100}%` } as CSSProperties}
+        />
+      )}
+      <DialogContent
+        data-glass-skip=""
+        inline={inline}
+        onKeyDown={(event) => {
+          // Command-Period cancels, as it does an alert on Apple platforms: it is Escape.
+          if (event.metaKey && event.key === '.') {
+            event.preventDefault()
+            event.currentTarget.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true }))
+          }
+          onKeyDown?.(event)
+        }}
+        render={
+          <GlassCard
+            tint={tint}
+            blur={blur}
+            optics={glass}
+            className={`group/glass ${place} inset-0 m-auto flex h-fit ${within} ${WIDTH[parts === ALERT ? 'alert' : 'dialog']} ${PANE_LAYOUT} overflow-visible! text-[15px] outline-none ${MOTION} ${className}`}
+          />
+        }
+        {...rest}
+      >
+        {/* A deeper shadow than a card's, under it: the pane stands off the page. */}
+        <span aria-hidden className="pointer-events-none absolute inset-0 -z-[3] rounded-[inherit] shadow-[0_28px_70px_rgb(0_0_0/0.16)]" />
+        {children}
+      </DialogContent>
+    </>
+  )
+}
+
+/**
+ * An icon over the title, at its leading edge, as a Mac shows the app's icon in an alert: your
+ * app's mark, or a symbol of what the alert is about. A caution sign is for the rare alert that
+ * may lose something unexpectedly; used everywhere it stops meaning anything.
+ */
+export function GlassDialogIcon({ className = '', ...rest }: { className?: string } & Omit<HTMLAttributes<HTMLDivElement>, 'className'>) {
+  return <div aria-hidden className={`-mb-1 flex size-12 shrink-0 items-center justify-center rounded-full bg-current/8 [&_svg]:size-6 [&_svg]:shrink-0 ${className}`} {...rest} />
+}
+
+/**
+ * Names the dialog (an `h2`): what happened, in two lines at most. A whole sentence ends in its
+ * mark ("Empty the trash?"); a fragment does not ("Rename Board").
+ */
+export function GlassDialogTitle({ className = '', ...rest }: { className?: string } & Omit<ComponentProps<typeof DialogTitle>, 'className' | 'render'>) {
+  const { Title: DialogTitle } = useContext(Parts)
+  return <DialogTitle className={`text-[17px] leading-[22px] font-semibold text-pretty ${className}`} {...rest} />
+}
+
+/** Says what the title cannot (a `p`): short, in whole sentences, and only when it adds something. */
+export function GlassDialogDescription({ className = '', ...rest }: { className?: string } & Omit<ComponentProps<typeof DialogDescription>, 'className' | 'render'>) {
+  const { Description: DialogDescription } = useContext(Parts)
+  return <DialogDescription className={`-mt-2.5 text-[15px] leading-5 text-pretty opacity-70 ${className}`} {...rest} />
+}
+
+/**
+ * The answers, at the end of the pane, no more than three. Write them in the order of a row:
+ * Cancel first, the main action last. One or two sit side by side, one width each, the main one
+ * trailing; two that do not fit, or three, stack, the main one on top and Cancel at the bottom.
+ * `stack` stacks them always, `stack={false}` keeps three in a row.
+ */
+export function GlassDialogFooter({ className = '', stack, children, ...rest }: { className?: string; stack?: boolean } & Omit<HTMLAttributes<HTMLDivElement>, 'className'>) {
+  const stacked = stack ?? Children.toArray(children).length > 2
+  // A row that wraps backwards. Each button starts at half the row (less half the gap) and never
+  // narrower than its words, so the two share it in one width until either needs more than half;
+  // then they wrap, and the first (Cancel) goes to the bottom line. One alone fills the row.
+  const layout = stacked ? 'flex-col-reverse' : 'flex-wrap-reverse *:grow *:basis-[calc(50%-5px)]'
+  return (
+    <div className={`-mx-2 mt-2.5 flex gap-2.5 ${layout} ${className}`} {...rest}>
+      {children}
+    </div>
+  )
+}
+
+/**
+ * A button that closes the dialog; `onClick` runs as it does. Its `value` is reported as the
+ * `returnValue` of `onOpenChange`, and an `action` that returns a Promise keeps the dialog open until it settles.
+ * With `type="submit"` inside a `<form method="dialog">` it submits the form instead, and the
+ * form closes the dialog once it is valid.
+ */
+export function GlassDialogClose({ variant = 'quiet', className = '', type, action, ...rest }: GlassDialogCloseProps) {
+  const { Close: DialogClose } = useContext(Parts)
+  const look = `${ACTION} ${LOOK[variant]} ${className}`
+  // A press lights the pane where it lands, as a choice in a menu does.
+  if (type === 'submit') return <button data-glass-pick="" type="submit" className={look} {...(rest as ButtonHTMLAttributes<HTMLButtonElement>)} />
+  return <DialogClose data-glass-pick="" action={action} className={look} {...rest} />
+}
+
+export default GlassDialog

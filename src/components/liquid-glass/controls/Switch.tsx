@@ -1,1 +1,206 @@
-J3VzZSBjbGllbnQnCgovLyBCZWhhdmlvdXIgKHJvbGUsIGtleWJvYXJkLCB0aGUgaGlkZGVuIGlucHV0IGEgZm9ybSByZWFkcykgY29tZXMgZnJvbSBVSSBTREsncyBzd2l0Y2guCi8vIE5lZWRzIEB1aS1zZGsvY29yZSBhbmQgQHVpLXNkay9yZWFjdC4KCmltcG9ydCB7IFN3aXRjaCBhcyBTd2l0Y2hDb250cm9sIH0gZnJvbSAnQHVpLXNkay9yZWFjdC9zd2l0Y2gnCmltcG9ydCB7IHVzZUlkLCB1c2VSZWYsIHR5cGUgUG9pbnRlckV2ZW50IH0gZnJvbSAncmVhY3QnCgppbXBvcnQgeyBkcmF3VHJhY2ssIHNjYWxlT3B0aWNzIH0gZnJvbSAnLi9nbGFzcy9kcmF3JwppbXBvcnQgeyBQUkVTUywgcHJlc3NlZExlbnMsIHNhdHVyYXRlLCBzbGlkZXJPcHRpY3MsIHN0ZXBTcHJpbmcsIHR5cGUgU3ByaW5nIH0gZnJvbSAnLi9nbGFzcy9waHlzaWNzJwppbXBvcnQgeyB1c2VHbGFzc0NhbnZhcyB9IGZyb20gJy4vZ2xhc3MvdXNlR2xhc3NDYW52YXMnCmltcG9ydCB7IGZvY3VzUmluZywgdXNlU3luY2VkU3RhdGUsIHR5cGUgVGhlbWUgfSBmcm9tICcuL3NoYXJlZCcKCmV4cG9ydCB0eXBlIFN3aXRjaFByb3BzID0gewogIGNoZWNrZWQ/OiBib29sZWFuCiAgb25DaGFuZ2U/OiAoY2hlY2tlZDogYm9vbGVhbikgPT4gdm9pZAogIGxhYmVsPzogc3RyaW5nCiAgZGVzY3JpcHRpb24/OiBzdHJpbmcKICB0aGVtZT86IFRoZW1lCiAgLyoqIENvbG91ciBvZiB0aGUgdHJhY2sgd2hpbGUgb246IGEgaGV4LCByZ2IoKSBvciBuYW1lZCBjb2xvdXIsIG5vdCBhIENTUyB2YXJpYWJsZS4gRGVmYXVsdHMgdG8gdGhlIGtpdCdzIGJsdWUuICovCiAgY29sb3I/OiBzdHJpbmcKICBzaXplPzogJ3NtJyB8ICdtZCcgfCAnbGcnCiAgbGFiZWxTaWRlPzogJ2xlZnQnIHwgJ3JpZ2h0JwogIGRpc2FibGVkPzogYm9vbGVhbgogIC8qKiBTdWJtaXRzIHdpdGggdGhlIGZvcm0gYXJvdW5kIGl0IHVuZGVyIHRoaXMgbmFtZSB3aGlsZSBvbi4gKi8KICBuYW1lPzogc3RyaW5nCiAgLyoqIFByZXNzZWQgbGVucyBzaXplIHJlbGF0aXZlIHRvIHRoZSByZXN0aW5nIGtub2IuICovCiAgbGVuc1NjYWxlPzogbnVtYmVyCiAgcmVmcmFjdGlvbj86IG51bWJlcgogIGtub2JCb3VuY2U/OiBudW1iZXIKfQoKLy8gRGVzaWduIHVuaXRzOiBhIDYwLXVuaXQtdGFsbCB0cmFjayB3aXRoIGEgNTEtdW5pdCBmcm9zdGVkIGtub2IgKGlPUyBwcm9wb3J0aW9ucykuCmNvbnN0IFRSQUNLID0geyB3OiAxMzcsIGg6IDYwIH0KY29uc3QgS05PQiA9IHsgdzogODEsIGg6IDUxIH0KY29uc3QgUEFEID0gKFRSQUNLLmggLSBLTk9CLmgpIC8gMgpjb25zdCBNQVJHSU4gPSB7IHg6IDYwLCB0b3A6IDUwLCBib3R0b206IDEzMCB9CmNvbnN0IGhlaWdodHMgPSB7IHNtOiAyMiwgbWQ6IDI4LCBsZzogMzYgfQovKiogQSBmbGljazogbGV0IGdvIHdoaWxlIHRoZSBrbm9iIHN0aWxsIG1vdmVzIGF0IGxlYXN0IGBzcGVlZGAgcHggcGVyIG1zIChvdmVyIHRoZSBsYXN0IGB3aW5kb3dgIG1zKSwgYW5kIGl0IGdvZXMgdGhlIHdheSBpdCB3YXMgZmxpY2tlZC4gKi8KY29uc3QgRkxJQ0sgPSB7IHNwZWVkOiAwLjExLCB3aW5kb3c6IDgwIH0KCmV4cG9ydCBmdW5jdGlvbiBTd2l0Y2goewogIGNoZWNrZWQgPSBmYWxzZSwKICBvbkNoYW5nZSwKICBsYWJlbCA9ICdOb3RpZmljYXRpb25zJywKICBkZXNjcmlwdGlvbiwKICB0aGVtZSwKICBjb2xvciwKICBzaXplID0gJ21kJywKICBsYWJlbFNpZGUgPSAncmlnaHQnLAogIGRpc2FibGVkID0gZmFsc2UsCiAgbmFtZSwKICBsZW5zU2NhbGUgPSAxLjU1LAogIHJlZnJhY3Rpb24gPSAyNiwKICBrbm9iQm91bmNlID0gMC4zLAp9OiBTd2l0Y2hQcm9wcykgewogIGNvbnN0IGlkID0gdXNlSWQoKQogIGNvbnN0IFtvbiwgc2V0T25dID0gdXNlU3luY2VkU3RhdGUoY2hlY2tlZCwgb25DaGFuZ2UpCiAgY29uc3QgdW5pdCA9IGhlaWdodHNbc2l6ZV0gLyBUUkFDSy5oCiAgY29uc3QgdyA9IFRSQUNLLncgKiB1bml0CiAgY29uc3QgaCA9IFRSQUNLLmggKiB1bml0CiAgY29uc3QgdHJhdmVsID0gVFJBQ0sudyAtIEtOT0IudyAtIFBBRCAqIDIKCiAgY29uc3Qgc2ltID0gdXNlUmVmKHsKICAgIHBvczogeyB4OiBvbiA/IDEgOiAwLCB2OiAwIH0gYXMgU3ByaW5nLAogICAgcHJlc3M6IHsgeDogMCwgdjogMCB9IGFzIFNwcmluZywKICAgIHByZXNzZWQ6IGZhbHNlLAogICAgZHJhZ1BvczogbnVsbCBhcyBudW1iZXIgfCBudWxsLAogIH0pCiAgLy8gT25lIHBvaW50ZXIgYXQgYSB0aW1lIChhIHNlY29uZCBmaW5nZXIgY2hhbmdlcyBub3RoaW5nKSwgYW5kIHdoZXJlIGl0IGhhcyBiZWVuIGxhdGVseTogYSBmbGljayB0b2dnbGVzIHdoYXRldmVyIHRoZSBrbm9iJ3MgcGxhY2UuCiAgY29uc3QgZHJhZyA9IHVzZVJlZjx7IGlkOiBudW1iZXI7IHN0YXJ0WDogbnVtYmVyOyBzdGFydFBvczogbnVtYmVyOyBtb3ZlZDogYm9vbGVhbjsgdHJhaWw6IHsgeDogbnVtYmVyOyB0OiBudW1iZXIgfVtdIH0gfCBudWxsPihudWxsKQogIGNvbnN0IHBvaW50ZXJUb2dnbGVkID0gdXNlUmVmKGZhbHNlKQoKICBjb25zdCB7IGNhbnZhc1JlZiB9ID0gdXNlR2xhc3NDYW52YXMoewogICAgd2lkdGg6IChUUkFDSy53ICsgTUFSR0lOLnggKiAyKSAqIHVuaXQsCiAgICBoZWlnaHQ6IChUUkFDSy5oICsgTUFSR0lOLnRvcCArIE1BUkdJTi5ib3R0b20pICogdW5pdCwKICAgIHVuaXQsCiAgICBjdXJzb3JMaWdodDogdHJ1ZSwKICAgIHN0ZXAoZHQsIHJlZHVjZWQpIHsKICAgICAgY29uc3QgcyA9IHNpbS5jdXJyZW50CiAgICAgIGNvbnN0IHRhcmdldCA9IHMuZHJhZ1BvcyA/PyAob24gPyAxIDogMCkKICAgICAgaWYgKHJlZHVjZWQpIHsKICAgICAgICBzLnBvcyA9IHsgeDogdGFyZ2V0LCB2OiAwIH0KICAgICAgICBzLnByZXNzID0geyB4OiBzLnByZXNzZWQgPyAxIDogMCwgdjogMCB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgIH0KICAgICAgLy8gVGhlIGtub2Igc3dlbGxzIGludG8gdGhlIGNsZWFyIGxlbnMgd2hpbGUgaXQgY3Jvc3NlcyB0aGUgdHJhY2ssIHRoZW4gc2V0dGxlcy4KICAgICAgY29uc3QgdHJhdmVsbGluZyA9IHMuZHJhZ1BvcyA9PT0gbnVsbCAmJiBNYXRoLmFicyhzLnBvcy54IC0gdGFyZ2V0KSA+IDAuMDgKICAgICAgY29uc3QgYSA9IHMuZHJhZ1BvcyAhPT0gbnVsbCA/IHN0ZXBTcHJpbmcocy5wb3MsIHRhcmdldCwgNDAsIDEsIGR0KSA6IHN0ZXBTcHJpbmcocy5wb3MsIHRhcmdldCwgMTUsIDEgLSBrbm9iQm91bmNlLCBkdCkKICAgICAgY29uc3QgYiA9IHN0ZXBTcHJpbmcocy5wcmVzcywgcy5wcmVzc2VkIHx8IHRyYXZlbGxpbmcgPyAxIDogMCwgUFJFU1Mub21lZ2EsIFBSRVNTLnpldGEsIGR0KQogICAgICByZXR1cm4gYSB8fCBiCiAgICB9LAogICAgZHJhdyhiZywgX2ZnLCB0b2tlbnMpIHsKICAgICAgY29uc3QgcyA9IHNpbS5jdXJyZW50CiAgICAgIGRyYXdUcmFjayhiZywgewogICAgICAgIHg6IE1BUkdJTi54ICogdW5pdCwKICAgICAgICB5OiAoTUFSR0lOLnRvcCArIFRSQUNLLmggLyAyKSAqIHVuaXQsCiAgICAgICAgbGVuZ3RoOiB3LAogICAgICAgIGhlaWdodDogaCwKICAgICAgICBmaWxsRW5kOiAoTUFSR0lOLnggKyBUUkFDSy53KSAqIHVuaXQsCiAgICAgICAgdHJhY2s6IHRva2Vucy50cmFjaywKICAgICAgICBhY2NlbnQ6IGNvbG9yID8/IHRva2Vucy5hY2NlbnQsCiAgICAgICAgZmlsbE9wYWNpdHk6IHNhdHVyYXRlKHMucG9zLngpLAogICAgICB9KQogICAgICBjb25zdCBrID0gKEtOT0IuaCAqIGxlbnNTY2FsZSkgLyAxMjAKICAgICAgY29uc3QgbyA9IHsgLi4uc2NhbGVPcHRpY3Moc2xpZGVyT3B0aWNzLCBrKSwgcmVmcmFjdGlvbiwgY29ybmVyUmFkaXVzOiA5OTkgfQogICAgICBjb25zdCBsZW5zID0gcHJlc3NlZExlbnMocy5wcmVzcy54LCBLTk9CLCB7IHc6IEtOT0IudyAqIGxlbnNTY2FsZSwgaDogS05PQi5oICogbGVuc1NjYWxlIH0sIDEsIG8pCiAgICAgIHJldHVybiB7CiAgICAgICAgLi4ubGVucywKICAgICAgICB4OiBNQVJHSU4ueCArIFBBRCArIEtOT0IudyAvIDIgKyBzLnBvcy54ICogdHJhdmVsLAogICAgICAgIHk6IE1BUkdJTi50b3AgKyBUUkFDSy5oIC8gMiwKICAgICAgICBzdHJldGNoWDogMSwKICAgICAgICBzdHJldGNoWTogMSwKICAgICAgICBzaGlmdFg6IDAsCiAgICAgICAgLy8gVGhlIHJlc3Rpbmcga25vYiBzdGF5cyBhIHdoaXRlIHBpbGwgaW4gYm90aCB0aGVtZXMuCiAgICAgICAgZnJvc3RDZW50ZXI6ICcjZmZmZmZmJywKICAgICAgICBmcm9zdEVkZ2U6ICcjZTllYmVmJywKICAgICAgfQogICAgfSwKICB9KQoKICBjb25zdCBsb2NhbFggPSAoZTogUG9pbnRlckV2ZW50PEhUTUxCdXR0b25FbGVtZW50PikgPT4gZS5jbGllbnRYIC0gZS5jdXJyZW50VGFyZ2V0LmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpLmxlZnQKICBjb25zdCBvblBvaW50ZXJEb3duID0gKGU6IFBvaW50ZXJFdmVudDxIVE1MQnV0dG9uRWxlbWVudD4pID0+IHsKICAgIGlmIChkaXNhYmxlZCB8fCBlLmJ1dHRvbiAhPT0gMCB8fCBkcmFnLmN1cnJlbnQpIHJldHVybgogICAgZS5jdXJyZW50VGFyZ2V0LnNldFBvaW50ZXJDYXB0dXJlKGUucG9pbnRlcklkKQogICAgc2ltLmN1cnJlbnQucHJlc3NlZCA9IHRydWUKICAgIGRyYWcuY3VycmVudCA9IHsgaWQ6IGUucG9pbnRlcklkLCBzdGFydFg6IGxvY2FsWChlKSwgc3RhcnRQb3M6IG9uID8gMSA6IDAsIG1vdmVkOiBmYWxzZSwgdHJhaWw6IFt7IHg6IGxvY2FsWChlKSwgdDogZS50aW1lU3RhbXAgfV0gfQogIH0KICBjb25zdCBvblBvaW50ZXJNb3ZlID0gKGU6IFBvaW50ZXJFdmVudDxIVE1MQnV0dG9uRWxlbWVudD4pID0+IHsKICAgIGNvbnN0IGQgPSBkcmFnLmN1cnJlbnQKICAgIGlmICghZCB8fCBlLnBvaW50ZXJJZCAhPT0gZC5pZCkgcmV0dXJuCiAgICBkLnRyYWlsLnB1c2goeyB4OiBsb2NhbFgoZSksIHQ6IGUudGltZVN0YW1wIH0pCiAgICB3aGlsZSAoZC50cmFpbC5sZW5ndGggPiAyICYmIGUudGltZVN0YW1wIC0gZC50cmFpbFswXS50ID4gRkxJQ0sud2luZG93KSBkLnRyYWlsLnNoaWZ0KCkKICAgIGNvbnN0IGR4ID0gbG9jYWxYKGUpIC0gZC5zdGFydFgKICAgIGlmICghZC5tb3ZlZCAmJiBNYXRoLmFicyhkeCkgPCAzKSByZXR1cm4KICAgIGQubW92ZWQgPSB0cnVlCiAgICBzaW0uY3VycmVudC5kcmFnUG9zID0gc2F0dXJhdGUoZC5zdGFydFBvcyArIGR4IC8gKHRyYXZlbCAqIHVuaXQpKQogIH0KICBjb25zdCBvblBvaW50ZXJVcCA9IChlOiBQb2ludGVyRXZlbnQ8SFRNTEJ1dHRvbkVsZW1lbnQ+KSA9PiB7CiAgICBjb25zdCBkID0gZHJhZy5jdXJyZW50CiAgICBpZiAoZCAmJiBlLnBvaW50ZXJJZCAhPT0gZC5pZCkgcmV0dXJuCiAgICBkcmFnLmN1cnJlbnQgPSBudWxsCiAgICBjb25zdCBzID0gc2ltLmN1cnJlbnQKICAgIHMucHJlc3NlZCA9IGZhbHNlCiAgICBpZiAoIWQpIHJldHVybgogICAgLy8gVGFrZW4gYnkgdGhlIGJyb3dzZXIgKGEgc2Nyb2xsLCBhIHN5c3RlbSBnZXN0dXJlKTogbm90aGluZyBpcyB0b2dnbGVkLgogICAgaWYgKGUudHlwZSA9PT0gJ3BvaW50ZXJjYW5jZWwnKSB7CiAgICAgIHMuZHJhZ1BvcyA9IG51bGwKICAgICAgcmV0dXJuCiAgICB9CiAgICBjb25zdCBmaXJzdCA9IGQudHJhaWxbMF0KICAgIGNvbnN0IHNwYW4gPSBlLnRpbWVTdGFtcCAtIGZpcnN0LnQKICAgIGNvbnN0IHNwZWVkID0gc3BhbiA+IDAgJiYgc3BhbiA8PSBGTElDSy53aW5kb3cgKiAyID8gKGxvY2FsWChlKSAtIGZpcnN0LngpIC8gc3BhbiA6IDAKICAgIGNvbnN0IG5leHQgPSAhZC5tb3ZlZCA/ICFvbiA6IE1hdGguYWJzKHNwZWVkKSA+PSBGTElDSy5zcGVlZCA/IHNwZWVkID4gMCA6IChzLmRyYWdQb3MgPz8gMCkgPiAwLjUKICAgIHMuZHJhZ1BvcyA9IG51bGwKICAgIHBvaW50ZXJUb2dnbGVkLmN1cnJlbnQgPSB0cnVlCiAgICBzZXRPbihuZXh0KQogIH0KCiAgY29uc3QgY29udHJvbCA9ICgKICAgIDxTd2l0Y2hDb250cm9sCiAgICAgIGlkPXtpZH0KICAgICAgY2hlY2tlZD17b259CiAgICAgIC8vIFBvaW50ZXIgcHJlc3NlcyB0b2dnbGUgb24gcG9pbnRlcnVwOyBrZXlib2FyZCBhbmQgbGFiZWwgY2xpY2tzIG9ubHkgYXJyaXZlIGhlcmUuCiAgICAgIG9uQ2hlY2tlZENoYW5nZT17KG5leHQsIGRldGFpbHMpID0+IHsKICAgICAgICBpZiAoIXBvaW50ZXJUb2dnbGVkLmN1cnJlbnQpIHJldHVybiBzZXRPbihuZXh0KQogICAgICAgIHBvaW50ZXJUb2dnbGVkLmN1cnJlbnQgPSBmYWxzZQogICAgICAgIGRldGFpbHMuY2FuY2VsKCkKICAgICAgfX0KICAgICAgZGlzYWJsZWQ9e2Rpc2FibGVkfQogICAgICBuYW1lPXtuYW1lfQogICAgICBvblBvaW50ZXJEb3duPXtvblBvaW50ZXJEb3dufQogICAgICBvblBvaW50ZXJNb3ZlPXtvblBvaW50ZXJNb3ZlfQogICAgICBvblBvaW50ZXJVcD17b25Qb2ludGVyVXB9CiAgICAgIG9uUG9pbnRlckNhbmNlbD17b25Qb2ludGVyVXB9CiAgICAgIGNsYXNzTmFtZT17YHJlbGF0aXZlIHNocmluay0wIGN1cnNvci1wb2ludGVyIHRvdWNoLW5vbmUgcm91bmRlZC1mdWxsIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCBkaXNhYmxlZDpvcGFjaXR5LTQwICR7Zm9jdXNSaW5nfWB9CiAgICAgIHN0eWxlPXt7IHdpZHRoOiB3LCBoZWlnaHQ6IGggfX0KICAgID4KICAgICAgPGNhbnZhcwogICAgICAgIHJlZj17Y2FudmFzUmVmfQogICAgICAgIGFyaWEtaGlkZGVuPSJ0cnVlIgogICAgICAgIGNsYXNzTmFtZT0icG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSIKICAgICAgICBzdHlsZT17ewogICAgICAgICAgbGVmdDogLU1BUkdJTi54ICogdW5pdCwKICAgICAgICAgIHRvcDogLU1BUkdJTi50b3AgKiB1bml0LAogICAgICAgICAgd2lkdGg6IChUUkFDSy53ICsgTUFSR0lOLnggKiAyKSAqIHVuaXQsCiAgICAgICAgICBoZWlnaHQ6IChUUkFDSy5oICsgTUFSR0lOLnRvcCArIE1BUkdJTi5ib3R0b20pICogdW5pdCwKICAgICAgICB9fQogICAgICAvPgogICAgPC9Td2l0Y2hDb250cm9sPgogICkKCiAgaWYgKCFsYWJlbCkgcmV0dXJuIDxzcGFuIGRhdGEtdGhlbWU9e3RoZW1lfSBjbGFzc05hbWU9ImlubGluZS1mbGV4Ij57Y29udHJvbH08L3NwYW4+CgogIHJldHVybiAoCiAgICA8ZGl2IGRhdGEtdGhlbWU9e3RoZW1lfSBjbGFzc05hbWU9e2BpbmxpbmUtZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgJHtsYWJlbFNpZGUgPT09ICdsZWZ0JyA/ICdmbGV4LXJvdy1yZXZlcnNlJyA6ICcnfWB9PgogICAgICB7Y29udHJvbH0KICAgICAgPGxhYmVsIGh0bWxGb3I9e2lkfSBjbGFzc05hbWU9InJlbGF0aXZlIGZsZXggY3Vyc29yLXBvaW50ZXIgZmxleC1jb2wgc2VsZWN0LW5vbmUiPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTNweF0gZm9udC1tZWRpdW0gdGV4dC1uZXV0cmFsLTkwMCBkYXJrOnRleHQtd2hpdGUiPntsYWJlbH08L3NwYW4+CiAgICAgICAge2Rlc2NyaXB0aW9uICYmIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTJweF0gdGV4dC1uZXV0cmFsLTUwMCI+e2Rlc2NyaXB0aW9ufTwvc3Bhbj59CiAgICAgIDwvbGFiZWw+CiAgICA8L2Rpdj4KICApCn0KCmV4cG9ydCBkZWZhdWx0IFN3aXRjaAo=
+'use client'
+
+// Behaviour (role, keyboard, the hidden input a form reads) comes from UI SDK's switch.
+// Needs @ui-sdk/core and @ui-sdk/react.
+
+import { Switch as SwitchControl } from '@ui-sdk/react/switch'
+import { useId, useRef, type PointerEvent } from 'react'
+
+import { drawTrack, scaleOptics } from './glass/draw'
+import { PRESS, pressedLens, saturate, sliderOptics, stepSpring, type Spring } from './glass/physics'
+import { useGlassCanvas } from './glass/useGlassCanvas'
+import { focusRing, useSyncedState, type Theme } from './shared'
+
+export type SwitchProps = {
+  checked?: boolean
+  onChange?: (checked: boolean) => void
+  label?: string
+  description?: string
+  theme?: Theme
+  /** Colour of the track while on: a hex, rgb() or named colour, not a CSS variable. Defaults to the kit's blue. */
+  color?: string
+  size?: 'sm' | 'md' | 'lg'
+  labelSide?: 'left' | 'right'
+  disabled?: boolean
+  /** Submits with the form around it under this name while on. */
+  name?: string
+  /** Pressed lens size relative to the resting knob. */
+  lensScale?: number
+  refraction?: number
+  knobBounce?: number
+}
+
+// Design units: a 60-unit-tall track with a 51-unit frosted knob (iOS proportions).
+const TRACK = { w: 137, h: 60 }
+const KNOB = { w: 81, h: 51 }
+const PAD = (TRACK.h - KNOB.h) / 2
+const MARGIN = { x: 60, top: 50, bottom: 130 }
+const heights = { sm: 22, md: 28, lg: 36 }
+/** A flick: let go while the knob still moves at least `speed` px per ms (over the last `window` ms), and it goes the way it was flicked. */
+const FLICK = { speed: 0.11, window: 80 }
+
+export function Switch({
+  checked = false,
+  onChange,
+  label = 'Notifications',
+  description,
+  theme,
+  color,
+  size = 'md',
+  labelSide = 'right',
+  disabled = false,
+  name,
+  lensScale = 1.55,
+  refraction = 26,
+  knobBounce = 0.3,
+}: SwitchProps) {
+  const id = useId()
+  const [on, setOn] = useSyncedState(checked, onChange)
+  const unit = heights[size] / TRACK.h
+  const w = TRACK.w * unit
+  const h = TRACK.h * unit
+  const travel = TRACK.w - KNOB.w - PAD * 2
+
+  const sim = useRef({
+    pos: { x: on ? 1 : 0, v: 0 } as Spring,
+    press: { x: 0, v: 0 } as Spring,
+    pressed: false,
+    dragPos: null as number | null,
+  })
+  // One pointer at a time (a second finger changes nothing), and where it has been lately: a flick toggles whatever the knob's place.
+  const drag = useRef<{ id: number; startX: number; startPos: number; moved: boolean; trail: { x: number; t: number }[] } | null>(null)
+  const pointerToggled = useRef(false)
+
+  const { canvasRef } = useGlassCanvas({
+    width: (TRACK.w + MARGIN.x * 2) * unit,
+    height: (TRACK.h + MARGIN.top + MARGIN.bottom) * unit,
+    unit,
+    cursorLight: true,
+    step(dt, reduced) {
+      const s = sim.current
+      const target = s.dragPos ?? (on ? 1 : 0)
+      if (reduced) {
+        s.pos = { x: target, v: 0 }
+        s.press = { x: s.pressed ? 1 : 0, v: 0 }
+        return false
+      }
+      // The knob swells into the clear lens while it crosses the track, then settles.
+      const travelling = s.dragPos === null && Math.abs(s.pos.x - target) > 0.08
+      const a = s.dragPos !== null ? stepSpring(s.pos, target, 40, 1, dt) : stepSpring(s.pos, target, 15, 1 - knobBounce, dt)
+      const b = stepSpring(s.press, s.pressed || travelling ? 1 : 0, PRESS.omega, PRESS.zeta, dt)
+      return a || b
+    },
+    draw(bg, _fg, tokens) {
+      const s = sim.current
+      drawTrack(bg, {
+        x: MARGIN.x * unit,
+        y: (MARGIN.top + TRACK.h / 2) * unit,
+        length: w,
+        height: h,
+        fillEnd: (MARGIN.x + TRACK.w) * unit,
+        track: tokens.track,
+        accent: color ?? tokens.accent,
+        fillOpacity: saturate(s.pos.x),
+      })
+      const k = (KNOB.h * lensScale) / 120
+      const o = { ...scaleOptics(sliderOptics, k), refraction, cornerRadius: 999 }
+      const lens = pressedLens(s.press.x, KNOB, { w: KNOB.w * lensScale, h: KNOB.h * lensScale }, 1, o)
+      return {
+        ...lens,
+        x: MARGIN.x + PAD + KNOB.w / 2 + s.pos.x * travel,
+        y: MARGIN.top + TRACK.h / 2,
+        stretchX: 1,
+        stretchY: 1,
+        shiftX: 0,
+        // The resting knob stays a white pill in both themes.
+        frostCenter: '#ffffff',
+        frostEdge: '#e9ebef',
+      }
+    },
+  })
+
+  const localX = (e: PointerEvent<HTMLButtonElement>) => e.clientX - e.currentTarget.getBoundingClientRect().left
+  const onPointerDown = (e: PointerEvent<HTMLButtonElement>) => {
+    if (disabled || e.button !== 0 || drag.current) return
+    e.currentTarget.setPointerCapture(e.pointerId)
+    sim.current.pressed = true
+    drag.current = { id: e.pointerId, startX: localX(e), startPos: on ? 1 : 0, moved: false, trail: [{ x: localX(e), t: e.timeStamp }] }
+  }
+  const onPointerMove = (e: PointerEvent<HTMLButtonElement>) => {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    d.trail.push({ x: localX(e), t: e.timeStamp })
+    while (d.trail.length > 2 && e.timeStamp - d.trail[0].t > FLICK.window) d.trail.shift()
+    const dx = localX(e) - d.startX
+    if (!d.moved && Math.abs(dx) < 3) return
+    d.moved = true
+    sim.current.dragPos = saturate(d.startPos + dx / (travel * unit))
+  }
+  const onPointerUp = (e: PointerEvent<HTMLButtonElement>) => {
+    const d = drag.current
+    if (d && e.pointerId !== d.id) return
+    drag.current = null
+    const s = sim.current
+    s.pressed = false
+    if (!d) return
+    // Taken by the browser (a scroll, a system gesture): nothing is toggled.
+    if (e.type === 'pointercancel') {
+      s.dragPos = null
+      return
+    }
+    const first = d.trail[0]
+    const span = e.timeStamp - first.t
+    const speed = span > 0 && span <= FLICK.window * 2 ? (localX(e) - first.x) / span : 0
+    const next = !d.moved ? !on : Math.abs(speed) >= FLICK.speed ? speed > 0 : (s.dragPos ?? 0) > 0.5
+    s.dragPos = null
+    pointerToggled.current = true
+    setOn(next)
+  }
+
+  const control = (
+    <SwitchControl
+      id={id}
+      checked={on}
+      // Pointer presses toggle on pointerup; keyboard and label clicks only arrive here.
+      onCheckedChange={(next, details) => {
+        if (!pointerToggled.current) return setOn(next)
+        pointerToggled.current = false
+        details.cancel()
+      }}
+      disabled={disabled}
+      name={name}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
+      className={`relative shrink-0 cursor-pointer touch-none rounded-full disabled:cursor-not-allowed disabled:opacity-40 ${focusRing}`}
+      style={{ width: w, height: h }}
+    >
+      <canvas
+        ref={canvasRef}
+        aria-hidden="true"
+        className="pointer-events-none absolute"
+        style={{
+          left: -MARGIN.x * unit,
+          top: -MARGIN.top * unit,
+          width: (TRACK.w + MARGIN.x * 2) * unit,
+          height: (TRACK.h + MARGIN.top + MARGIN.bottom) * unit,
+        }}
+      />
+    </SwitchControl>
+  )
+
+  if (!label) return <span data-theme={theme} className="inline-flex">{control}</span>
+
+  return (
+    <div data-theme={theme} className={`inline-flex items-center gap-3 ${labelSide === 'left' ? 'flex-row-reverse' : ''}`}>
+      {control}
+      <label htmlFor={id} className="relative flex cursor-pointer flex-col select-none">
+        <span className="text-[13px] font-medium text-neutral-900 dark:text-white">{label}</span>
+        {description && <span className="text-[12px] text-neutral-500">{description}</span>}
+      </label>
+    </div>
+  )
+}
+
+export default Switch

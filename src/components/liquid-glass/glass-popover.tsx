@@ -1,1 +1,124 @@
-aW1wb3J0IHsgUG9wb3ZlciwgUG9wb3ZlckNsb3NlLCBQb3BvdmVyQ29udGVudCwgUG9wb3ZlckRlc2NyaXB0aW9uLCBQb3BvdmVyVGl0bGUsIFBvcG92ZXJUcmlnZ2VyLCB0eXBlIFBvcG92ZXJQcm9wcyB9IGZyb20gJ0B1aS1zZGsvcmVhY3QvcG9wb3ZlcicKaW1wb3J0IHsgdXNlQ29udGV4dCwgdHlwZSBDb21wb25lbnRQcm9wcywgdHlwZSBSZWFjdE5vZGUgfSBmcm9tICdyZWFjdCcKCmltcG9ydCB0eXBlIHsgR2xhc3NUZW1wbyB9IGZyb20gJy4vZW5naW5lJwppbXBvcnQgeyBHbGFzc1BvcHVwQW5jaG9yLCBHbGFzc1BvcHVwQ29udGV4dCwgR2xhc3NQb3B1cFN1cmZhY2UsIE9WRVJfQ0VOVEVSLCBPVkVSX0VER0UsIHNwZWxsTGFiZWwsIHVzZUdsYXNzUG9wdXAgfSBmcm9tICcuL2dsYXNzLXBvcHVwJwoKZXhwb3J0IHR5cGUgR2xhc3NQb3BvdmVyUHJvcHMgPSBQb3BvdmVyUHJvcHMgJiB7CiAgLyoqCiAgICogV2hpY2ggd2F5IHRoZSBwb3BvdmVyIGNvbWVzIGludG8gcGxhY2UuIGBib3R0b21gIChkZWZhdWx0KTogdGhlIGJ1dHRvbiBpcyB0aHJvd24gdXAgYW5kIHRoZQogICAqIHBvcG92ZXIgY29tZXMgdXAgZnJvbSBiZWxvdy4gYHRvcGA6IHRoZSBidXR0b24gaXMgdGhyb3duIGRvd24gYW5kIGl0IGNvbWVzIGRvd24gZnJvbSBhYm92ZS4KICAgKi8KICBmcm9tPzogJ3RvcCcgfCAnYm90dG9tJwogIC8qKiBgcXVpY2tgOiBpdCBvcGVucyBpbiAyNTAgbXMgYW5kIHNodXRzIGluIDIwMCAoRW1pbCBLb3dhbHNraSdzIHRpbWluZ3MgZm9yIGEgbGlzdCB0aGF0IG9wZW5zKSwgdGhlIHNhbWUgbW90aW9uIHBsYXllZCBmYXN0ZXIuIERlZmF1bHQ6IHRoZSBwYWdlJ3MgdGVtcG8gKGBzZXRHbGFzc1RlbXBvYCksIGVsc2UgYGRlZmF1bHRgLCB0aGUgdGltZSBpdCB3YXMgbWFkZSB3aXRoLiAqLwogIHRlbXBvPzogR2xhc3NUZW1wbwp9CgpleHBvcnQgdHlwZSBHbGFzc1BvcG92ZXJUcmlnZ2VyUHJvcHMgPSB7IGNoaWxkcmVuPzogUmVhY3ROb2RlOyBjbGFzc05hbWU/OiBzdHJpbmcgfSAmIE9taXQ8Q29tcG9uZW50UHJvcHM8dHlwZW9mIFBvcG92ZXJUcmlnZ2VyPiwgJ2NoaWxkcmVuJyB8ICdjbGFzc05hbWUnIHwgJ3JlbmRlcic+CgpleHBvcnQgdHlwZSBHbGFzc1BvcG92ZXJDb250ZW50UHJvcHMgPSB7CiAgY2hpbGRyZW4/OiBSZWFjdE5vZGUKICBjbGFzc05hbWU/OiBzdHJpbmcKICAvKioKICAgKiBXaGVyZSB0aGUgcG9wb3ZlciBsaWVzIG92ZXIgaXRzIGJ1dHRvbi4gYGNlbnRlcmAgKGRlZmF1bHQpOiBhcm91bmQgaXQsIHRoZSBidXR0b24gaW4gaXRzCiAgICogbWlkZGxlLiBgZWRnZWA6IGZyb20gdGhlIGJ1dHRvbidzIG93biBlZGdlLCBncm93aW5nIGF3YXkgZnJvbSBpdCAoc2VlIGBzaWRlYCkuCiAgICovCiAgb3Zlcj86ICdjZW50ZXInIHwgJ2VkZ2UnCiAgLyoqIFdpdGggYG92ZXI9ImVkZ2UiYDogd2hpY2ggd2F5IHRoZSBwb3BvdmVyIGdyb3dzIGZyb20gaXRzIGJ1dHRvbiwgZG93biAoYGJvdHRvbWApIG9yIHVwIChgdG9wYCkuIEl0IGZsaXBzIHdoZW4gdGhlcmUgaXMgbm8gcm9vbS4gKi8KICBzaWRlPzogJ3RvcCcgfCAnYm90dG9tJwp9ICYgT21pdDxDb21wb25lbnRQcm9wczx0eXBlb2YgUG9wb3ZlckNvbnRlbnQ+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJyB8ICdzaWRlJyB8ICdpbmxpbmUnPgoKZXhwb3J0IHR5cGUgR2xhc3NQb3BvdmVyQ2xvc2VQcm9wcyA9IHsKICAvKiogYHF1aWV0YDogYSBzb2Z0IGJ1dHRvbiBpbiB0aGUgcG9wb3ZlcidzIG93biB0b25lLiBgc29saWRgOiB0aGUgbWFpbiBhY3Rpb24uICovCiAgdmFyaWFudD86ICdxdWlldCcgfCAnc29saWQnCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0gJiBPbWl0PENvbXBvbmVudFByb3BzPHR5cGVvZiBQb3BvdmVyQ2xvc2U+LCAnY2xhc3NOYW1lJyB8ICdyZW5kZXInPgoKLyoqCiAqIFRoZSBwb3BvdmVyIGxpZXMgb3ZlciBpdHMgYnV0dG9uLCB3aGF0ZXZlciB0aGUgYnV0dG9uJ3MgaGVpZ2h0OiBVSSBTREsga2VlcHMgdGhhdCBoZWlnaHQgb24gdGhlCiAqIGNvbnRlbnQgKGAtLWFuY2hvci1oZWlnaHRgKS4gRWRnZSBvbiBlZGdlLCBpdCBpcyBwdWxsZWQgYmFjayBieSBhbGwgb2YgaXQsIGZyb20gd2hpY2hldmVyIHNpZGUKICogaXQgbGFuZGVkIG9uLiBDZW50cmVkLCBieSBoYWxmIG9mIGl0IGFuZCB0aGVuIGJ5IGhhbGYgb2YgaXRzIG93biBoZWlnaHQuIEFsd2F5cyB3aXRoIGEKICogdHJhbnNmb3JtOiBVSSBTREsgcGxhY2VzIHRoZSBib3ggYXMgaWYgaXQgaGFkIG5vbmUsIHdoaWxlIGEgbWFyZ2luIGl0IHdvdWxkIHRha2UgZm9yIGl0cyBvd24KICogZXJyb3IgYW5kIHVuZG8gdGhlIG1vbWVudCB0aGUgYnV0dG9uIG1vdmVzIChhIGhvdmVyJ3Mgc3dlbGwpLCBhIGJ1dHRvbidzIGhlaWdodCBvZmYuCiAqLwpjb25zdCBPVkVSID0gewogIGNlbnRlcjogT1ZFUl9DRU5URVIsCiAgZWRnZTogT1ZFUl9FREdFLAp9CgpleHBvcnQgZnVuY3Rpb24gR2xhc3NQb3BvdmVyKHsgY2hpbGRyZW4sIGZyb20gPSAnYm90dG9tJywgdGVtcG8sIC4uLm9wdGlvbnMgfTogR2xhc3NQb3BvdmVyUHJvcHMpIHsKICBjb25zdCBwb3B1cCA9IHVzZUdsYXNzUG9wdXAoeyBvcGVuaW5nOiAnbW9ycGgnLCBmcm9tLCB0ZW1wbyB9KQogIHJldHVybiAoCiAgICA8UG9wb3ZlciB7Li4ub3B0aW9uc30+CiAgICAgIDxHbGFzc1BvcHVwQ29udGV4dC5Qcm92aWRlciB2YWx1ZT17cG9wdXB9PntjaGlsZHJlbn08L0dsYXNzUG9wdXBDb250ZXh0LlByb3ZpZGVyPgogICAgPC9Qb3BvdmVyPgogICkKfQoKLyoqIFRoZSBidXR0b24gdGhhdCB1bmZvbGRzIGludG8gdGhlIHBvcG92ZXI6IFNlbGVjdCdzIGJ1dHRvbiwgaW4gQnV0dG9uJ3MgZ2xhc3Mgd2l0aCBpdHMgbGlnaHQgYW5kIHNoYWRvdy4gKi8KZXhwb3J0IGZ1bmN0aW9uIEdsYXNzUG9wb3ZlclRyaWdnZXIoeyBjaGlsZHJlbiwgY2xhc3NOYW1lID0gJycsIC4uLnJlc3QgfTogR2xhc3NQb3BvdmVyVHJpZ2dlclByb3BzKSB7CiAgY29uc3QgcG9wdXAgPSB1c2VDb250ZXh0KEdsYXNzUG9wdXBDb250ZXh0KQogIHJldHVybiAoCiAgICA8UG9wb3ZlclRyaWdnZXIKICAgICAgZGF0YS1nbGFzcy1ob3N0PSIiCiAgICAgIGNsYXNzTmFtZT17YGlubGluZS1mbGV4IGgtMTIgc2hyaW5rLTAgY3Vyc29yLXBvaW50ZXIgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yIHJvdW5kZWQtZnVsbCBib3JkZXIgYm9yZGVyLWJsYWNrLzEwIGJnLXdoaXRlLzYwIHB4LTUgdGV4dC1bMTVweF0gZm9udC1tZWRpdW0gd2hpdGVzcGFjZS1ub3dyYXAgdGV4dC1uZXV0cmFsLTkwMCBvdXRsaW5lLW5vbmUgc2VsZWN0LW5vbmUgZm9jdXMtdmlzaWJsZTpyaW5nLTIgZm9jdXMtdmlzaWJsZTpyaW5nLVsjMzI5MUZGXSBmb2N1cy12aXNpYmxlOnJpbmctb2Zmc2V0LTIgZGlzYWJsZWQ6Y3Vyc29yLW5vdC1hbGxvd2VkIGRpc2FibGVkOm9wYWNpdHktNDAgZGFyazpib3JkZXItd2hpdGUvMTUgZGFyazpiZy13aGl0ZS8xMCBkYXJrOnRleHQtd2hpdGUgZGF0YS1bZ2xhc3MtdG9uZT1kYXJrXTp0ZXh0LXdoaXRlIGRhdGEtW2dsYXNzLXRvbmU9bGlnaHRdOnRleHQtbmV1dHJhbC05MDAgWyZfc3ZnXTpzaXplLTQgWyZfc3ZnXTpzaHJpbmstMCAke2NsYXNzTmFtZX1gfQogICAgICB7Li4ucmVzdH0KICAgID4KICAgICAge3BvcHVwICYmIDxHbGFzc1BvcHVwQW5jaG9yIHBvcHVwPXtwb3B1cH0gLz59CiAgICAgIHsvKiBPbmUgZWxlbWVudDogdGhlIGxhYmVsIGdvZXMgYXMgdGhlIGdsYXNzIGxlYXZlcywgYW5kIGl0cyB0ZXh0IGNvbWVzIGJhY2sgbGV0dGVyIGJ5IGxldHRlci4gKi99CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC1baW5oZXJpdF0iPntzcGVsbExhYmVsKGNoaWxkcmVuKX08L3NwYW4+CiAgICA8L1BvcG92ZXJUcmlnZ2VyPgogICkKfQoKLyoqIFRoZSBwb3BvdmVyLCBhcm91bmQgaXRzIGJ1dHRvbiAoYG92ZXI9ImVkZ2UiYDogZnJvbSBpdHMgZWRnZSkgYW5kIGNlbnRyZWQgb24gaXQgdW5sZXNzIGBhbGlnbmAgc2F5cyBvdGhlcndpc2UuIEl0cyBjaGlsZHJlbiBhcmUgeW91cnMuIFBhc3MgYHNpZGVPZmZzZXRgIHRvIHBsYWNlIGl0IHlvdXJzZWxmLiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NQb3BvdmVyQ29udGVudCh7IGNoaWxkcmVuLCBjbGFzc05hbWUgPSAnJywgb3ZlciA9ICdjZW50ZXInLCBzaWRlID0gJ2JvdHRvbScsIGFsaWduID0gJ2NlbnRlcicsIHNpZGVPZmZzZXQsIC4uLnJlc3QgfTogR2xhc3NQb3BvdmVyQ29udGVudFByb3BzKSB7CiAgY29uc3QgcG9wdXAgPSB1c2VDb250ZXh0KEdsYXNzUG9wdXBDb250ZXh0KQogIHJldHVybiAoCiAgICA8UG9wb3ZlckNvbnRlbnQKICAgICAgZGF0YS1nbGFzcy1wb3B1cD0iIgogICAgICBkYXRhLWdsYXNzLXNraXA9IiIKICAgICAgc2lkZT17b3ZlciA9PT0gJ2NlbnRlcicgPyAnYm90dG9tJyA6IHNpZGV9CiAgICAgIGFsaWduPXthbGlnbn0KICAgICAgc2lkZU9mZnNldD17c2lkZU9mZnNldCA/PyAwfQogICAgICBjbGFzc05hbWU9e2Bncm91cC9nbGFzcyB3LTcyIG1heC13LVtjYWxjKDEwMHZ3LTFyZW0pXSByb3VuZGVkLVsyNnB4XSBwLTQgdGV4dC1bMTVweF0gdGV4dC1uZXV0cmFsLTkwMCBvdXRsaW5lLW5vbmUgZGF0YS1bZ2xhc3MtdG9uZT1kYXJrXTp0ZXh0LXdoaXRlIGRhdGEtW2dsYXNzLXRvbmU9bGlnaHRdOnRleHQtbmV1dHJhbC05MDAgJHtzaWRlT2Zmc2V0ID09PSB1bmRlZmluZWQgPyBPVkVSW292ZXJdIDogJyd9ICR7Y2xhc3NOYW1lfWB9CiAgICAgIHsuLi5yZXN0fQogICAgPgogICAgICB7cG9wdXAgJiYgPEdsYXNzUG9wdXBTdXJmYWNlIHBvcHVwPXtwb3B1cH0gLz59CiAgICAgIHsvKiBBIGdyb3VwIG9yIGEgbWVudSBvZiB5b3VyIG93biBpbnNpZGUgdGhlIHBvcG92ZXIgaXMgbm90IHRoaXMgcG9wb3ZlcidzIGFuY2hvci4gKi99CiAgICAgIDxHbGFzc1BvcHVwQ29udGV4dC5Qcm92aWRlciB2YWx1ZT17bnVsbH0+CiAgICAgICAgPGRpdiBkYXRhLWdsYXNzLWxpc3Q9IiIgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIGdhcC0zIj4KICAgICAgICAgIHtjaGlsZHJlbn0KICAgICAgICA8L2Rpdj4KICAgICAgPC9HbGFzc1BvcHVwQ29udGV4dC5Qcm92aWRlcj4KICAgIDwvUG9wb3ZlckNvbnRlbnQ+CiAgKQp9CgovKiogTmFtZXMgdGhlIHBvcG92ZXIgKGFuIGBoMmApLiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NQb3BvdmVyVGl0bGUoeyBjbGFzc05hbWUgPSAnJywgLi4ucmVzdCB9OiB7IGNsYXNzTmFtZT86IHN0cmluZyB9ICYgT21pdDxDb21wb25lbnRQcm9wczx0eXBlb2YgUG9wb3ZlclRpdGxlPiwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4pIHsKICByZXR1cm4gPFBvcG92ZXJUaXRsZSBjbGFzc05hbWU9e2BweC0xIHRleHQtYmFzZSBmb250LXNlbWlib2xkIHRyYWNraW5nLXRpZ2h0ICR7Y2xhc3NOYW1lfWB9IHsuLi5yZXN0fSAvPgp9CgovKiogU2F5cyB3aGF0IHRoZSBwb3BvdmVyIGlzIGZvciAoYSBgcGApLiAqLwpleHBvcnQgZnVuY3Rpb24gR2xhc3NQb3BvdmVyRGVzY3JpcHRpb24oeyBjbGFzc05hbWUgPSAnJywgLi4ucmVzdCB9OiB7IGNsYXNzTmFtZT86IHN0cmluZyB9ICYgT21pdDxDb21wb25lbnRQcm9wczx0eXBlb2YgUG9wb3ZlckRlc2NyaXB0aW9uPiwgJ2NsYXNzTmFtZScgfCAncmVuZGVyJz4pIHsKICByZXR1cm4gPFBvcG92ZXJEZXNjcmlwdGlvbiBjbGFzc05hbWU9e2AtbXQtMiBweC0xIHRleHQtc20gbGVhZGluZy1yZWxheGVkIG9wYWNpdHktNzAgJHtjbGFzc05hbWV9YH0gey4uLnJlc3R9IC8+Cn0KCi8qKiBBIGJ1dHRvbiB0aGF0IGNsb3NlcyB0aGUgcG9wb3ZlcjsgYG9uQ2xpY2tgIHJ1bnMgYXMgaXQgZG9lcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIEdsYXNzUG9wb3ZlckNsb3NlKHsgdmFyaWFudCA9ICdxdWlldCcsIGNsYXNzTmFtZSA9ICcnLCAuLi5yZXN0IH06IEdsYXNzUG9wb3ZlckNsb3NlUHJvcHMpIHsKICBjb25zdCBsb29rID0KICAgIHZhcmlhbnQgPT09ICdzb2xpZCcKICAgICAgPyAnYmctbmV1dHJhbC05MDAgdGV4dC13aGl0ZSBob3ZlcjpiZy1uZXV0cmFsLTgwMCBncm91cC1kYXRhLVtnbGFzcy10b25lPWRhcmtdL2dsYXNzOmJnLXdoaXRlIGdyb3VwLWRhdGEtW2dsYXNzLXRvbmU9ZGFya10vZ2xhc3M6dGV4dC1uZXV0cmFsLTkwMCBncm91cC1kYXRhLVtnbGFzcy10b25lPWRhcmtdL2dsYXNzOmhvdmVyOmJnLW5ldXRyYWwtMjAwJwogICAgICA6ICdiZy1jdXJyZW50LzEwIGhvdmVyOmJnLWN1cnJlbnQvMTUnCiAgcmV0dXJuICgKICAgIDxQb3BvdmVyQ2xvc2UKICAgICAgLy8gQSBwcmVzcyBsaWdodHMgdGhlIHN1cmZhY2Ugd2hlcmUgaXQgbGFuZHMsIGFzIGEgY2hvaWNlIGluIGEgbWVudSBkb2VzLgogICAgICBkYXRhLWdsYXNzLXBpY2s9IiIKICAgICAgY2xhc3NOYW1lPXtgaW5saW5lLWZsZXggaC0xMCBzaHJpbmstMCBjdXJzb3ItcG9pbnRlciBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgcm91bmRlZC1mdWxsIHB4LTUgdGV4dC1zbSBmb250LXNlbWlib2xkIHdoaXRlc3BhY2Utbm93cmFwIG91dGxpbmUtbm9uZSB0cmFuc2l0aW9uLVtiYWNrZ3JvdW5kLWNvbG9yLHNjYWxlXSBkdXJhdGlvbi0xNTAgc2VsZWN0LW5vbmUgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLTIgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLW9mZnNldC0yIGZvY3VzLXZpc2libGU6b3V0bGluZS1bIzMyOTFGRl0gYWN0aXZlOnNjYWxlLVswLjk3XSBtb3Rpb24tcmVkdWNlOmFjdGl2ZTpzY2FsZS0xMDAgWyZfc3ZnXTpzaXplLTQgWyZfc3ZnXTpzaHJpbmstMCAke2xvb2t9ICR7Y2xhc3NOYW1lfWB9CiAgICAgIHsuLi5yZXN0fQogICAgLz4KICApCn0KCmV4cG9ydCBkZWZhdWx0IEdsYXNzUG9wb3Zlcgo=
+import { Popover, PopoverClose, PopoverContent, PopoverDescription, PopoverTitle, PopoverTrigger, type PopoverProps } from '@ui-sdk/react/popover'
+import { useContext, type ComponentProps, type ReactNode } from 'react'
+
+import type { GlassTempo } from './engine'
+import { GlassPopupAnchor, GlassPopupContext, GlassPopupSurface, OVER_CENTER, OVER_EDGE, spellLabel, useGlassPopup } from './glass-popup'
+
+export type GlassPopoverProps = PopoverProps & {
+  /**
+   * Which way the popover comes into place. `bottom` (default): the button is thrown up and the
+   * popover comes up from below. `top`: the button is thrown down and it comes down from above.
+   */
+  from?: 'top' | 'bottom'
+  /** `quick`: it opens in 250 ms and shuts in 200 (Emil Kowalski's timings for a list that opens), the same motion played faster. Default: the page's tempo (`setGlassTempo`), else `default`, the time it was made with. */
+  tempo?: GlassTempo
+}
+
+export type GlassPopoverTriggerProps = { children?: ReactNode; className?: string } & Omit<ComponentProps<typeof PopoverTrigger>, 'children' | 'className' | 'render'>
+
+export type GlassPopoverContentProps = {
+  children?: ReactNode
+  className?: string
+  /**
+   * Where the popover lies over its button. `center` (default): around it, the button in its
+   * middle. `edge`: from the button's own edge, growing away from it (see `side`).
+   */
+  over?: 'center' | 'edge'
+  /** With `over="edge"`: which way the popover grows from its button, down (`bottom`) or up (`top`). It flips when there is no room. */
+  side?: 'top' | 'bottom'
+} & Omit<ComponentProps<typeof PopoverContent>, 'children' | 'className' | 'render' | 'side' | 'inline'>
+
+export type GlassPopoverCloseProps = {
+  /** `quiet`: a soft button in the popover's own tone. `solid`: the main action. */
+  variant?: 'quiet' | 'solid'
+  className?: string
+} & Omit<ComponentProps<typeof PopoverClose>, 'className' | 'render'>
+
+/**
+ * The popover lies over its button, whatever the button's height: UI SDK keeps that height on the
+ * content (`--anchor-height`). Edge on edge, it is pulled back by all of it, from whichever side
+ * it landed on. Centred, by half of it and then by half of its own height. Always with a
+ * transform: UI SDK places the box as if it had none, while a margin it would take for its own
+ * error and undo the moment the button moves (a hover's swell), a button's height off.
+ */
+const OVER = {
+  center: OVER_CENTER,
+  edge: OVER_EDGE,
+}
+
+export function GlassPopover({ children, from = 'bottom', tempo, ...options }: GlassPopoverProps) {
+  const popup = useGlassPopup({ opening: 'morph', from, tempo })
+  return (
+    <Popover {...options}>
+      <GlassPopupContext.Provider value={popup}>{children}</GlassPopupContext.Provider>
+    </Popover>
+  )
+}
+
+/** The button that unfolds into the popover: Select's button, in Button's glass with its light and shadow. */
+export function GlassPopoverTrigger({ children, className = '', ...rest }: GlassPopoverTriggerProps) {
+  const popup = useContext(GlassPopupContext)
+  return (
+    <PopoverTrigger
+      data-glass-host=""
+      className={`inline-flex h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full border border-black/10 bg-white/60 px-5 text-[15px] font-medium whitespace-nowrap text-neutral-900 outline-none select-none focus-visible:ring-2 focus-visible:ring-[#3291FF] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-40 dark:border-white/15 dark:bg-white/10 dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900 [&_svg]:size-4 [&_svg]:shrink-0 ${className}`}
+      {...rest}
+    >
+      {popup && <GlassPopupAnchor popup={popup} />}
+      {/* One element: the label goes as the glass leaves, and its text comes back letter by letter. */}
+      <span className="inline-flex items-center gap-[inherit]">{spellLabel(children)}</span>
+    </PopoverTrigger>
+  )
+}
+
+/** The popover, around its button (`over="edge"`: from its edge) and centred on it unless `align` says otherwise. Its children are yours. Pass `sideOffset` to place it yourself. */
+export function GlassPopoverContent({ children, className = '', over = 'center', side = 'bottom', align = 'center', sideOffset, ...rest }: GlassPopoverContentProps) {
+  const popup = useContext(GlassPopupContext)
+  return (
+    <PopoverContent
+      data-glass-popup=""
+      data-glass-skip=""
+      side={over === 'center' ? 'bottom' : side}
+      align={align}
+      sideOffset={sideOffset ?? 0}
+      className={`group/glass w-72 max-w-[calc(100vw-1rem)] rounded-[26px] p-4 text-[15px] text-neutral-900 outline-none data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900 ${sideOffset === undefined ? OVER[over] : ''} ${className}`}
+      {...rest}
+    >
+      {popup && <GlassPopupSurface popup={popup} />}
+      {/* A group or a menu of your own inside the popover is not this popover's anchor. */}
+      <GlassPopupContext.Provider value={null}>
+        <div data-glass-list="" className="flex flex-col gap-3">
+          {children}
+        </div>
+      </GlassPopupContext.Provider>
+    </PopoverContent>
+  )
+}
+
+/** Names the popover (an `h2`). */
+export function GlassPopoverTitle({ className = '', ...rest }: { className?: string } & Omit<ComponentProps<typeof PopoverTitle>, 'className' | 'render'>) {
+  return <PopoverTitle className={`px-1 text-base font-semibold tracking-tight ${className}`} {...rest} />
+}
+
+/** Says what the popover is for (a `p`). */
+export function GlassPopoverDescription({ className = '', ...rest }: { className?: string } & Omit<ComponentProps<typeof PopoverDescription>, 'className' | 'render'>) {
+  return <PopoverDescription className={`-mt-2 px-1 text-sm leading-relaxed opacity-70 ${className}`} {...rest} />
+}
+
+/** A button that closes the popover; `onClick` runs as it does. */
+export function GlassPopoverClose({ variant = 'quiet', className = '', ...rest }: GlassPopoverCloseProps) {
+  const look =
+    variant === 'solid'
+      ? 'bg-neutral-900 text-white hover:bg-neutral-800 group-data-[glass-tone=dark]/glass:bg-white group-data-[glass-tone=dark]/glass:text-neutral-900 group-data-[glass-tone=dark]/glass:hover:bg-neutral-200'
+      : 'bg-current/10 hover:bg-current/15'
+  return (
+    <PopoverClose
+      // A press lights the surface where it lands, as a choice in a menu does.
+      data-glass-pick=""
+      className={`inline-flex h-10 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold whitespace-nowrap outline-none transition-[background-color,scale] duration-150 select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3291FF] active:scale-[0.97] motion-reduce:active:scale-100 [&_svg]:size-4 [&_svg]:shrink-0 ${look} ${className}`}
+      {...rest}
+    />
+  )
+}
+
+export default GlassPopover

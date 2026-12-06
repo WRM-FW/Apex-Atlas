@@ -1,1 +1,226 @@
-aW1wb3J0IHsgRmllbGQsIEZpZWxkTGFiZWwgfSBmcm9tICdAdWktc2RrL3JlYWN0L2ZpZWxkJwppbXBvcnQgeyBTbGlkZXIsIFNsaWRlclRodW1iLCBTbGlkZXJUcmFjayB9IGZyb20gJ0B1aS1zZGsvcmVhY3Qvc2xpZGVyJwppbXBvcnQgeyB1c2VSZWYsIHR5cGUgUG9pbnRlckV2ZW50IH0gZnJvbSAncmVhY3QnCgppbXBvcnQgeyBkcmF3VHJhY2sgfSBmcm9tICcuL2dsYXNzL2RyYXcnCmltcG9ydCB7IFBSRVNTLCBwcmVzc2VkTGVucywgc2xpZGVyT3B0aWNzLCBzdGVwU3ByaW5nLCBzYXR1cmF0ZSwgdHlwZSBTcHJpbmcgfSBmcm9tICcuL2dsYXNzL3BoeXNpY3MnCmltcG9ydCB7IHVzZUdsYXNzQ2FudmFzIH0gZnJvbSAnLi9nbGFzcy91c2VHbGFzc0NhbnZhcycKaW1wb3J0IHsgSWNvbiwgdHlwZSBJY29uTmFtZSB9IGZyb20gJy4vSWNvbicKaW1wb3J0IHsgdXNlRWxlbWVudFNpemUsIHVzZVN5bmNlZFN0YXRlLCB0eXBlIFRoZW1lIH0gZnJvbSAnLi9zaGFyZWQnCgpleHBvcnQgdHlwZSBSYW5nZVNsaWRlclByb3BzID0gewogIHZhbHVlPzogbnVtYmVyCiAgb25DaGFuZ2U/OiAodmFsdWU6IG51bWJlcikgPT4gdm9pZAogIG1pbj86IG51bWJlcgogIG1heD86IG51bWJlcgogIHN0ZXA/OiBudW1iZXIKICBsYWJlbD86IHN0cmluZwogIC8qKiBTdWJtaXRzIHRoZSB2YWx1ZSB3aXRoIHRoZSBmb3JtIGFyb3VuZCBpdCB1bmRlciB0aGlzIG5hbWUuICovCiAgbmFtZT86IHN0cmluZwogIHRoZW1lPzogVGhlbWUKICAvKiogQ29sb3VyIG9mIHRoZSBmaWxsZWQgcGFydCBvZiB0aGUgdHJhY2s6IGEgaGV4LCByZ2IoKSBvciBuYW1lZCBjb2xvdXIsIG5vdCBhIENTUyB2YXJpYWJsZS4gRGVmYXVsdHMgdG8gdGhlIGtpdCdzIGJsdWUuICovCiAgY29sb3I/OiBzdHJpbmcKICBzaXplPzogJ3NtJyB8ICdtZCcgfCAnbGcnIHwgJ3hsJwogIHN0YXJ0SWNvbj86IEljb25OYW1lIHwgJ25vbmUnCiAgZW5kSWNvbj86IEljb25OYW1lIHwgJ25vbmUnCiAgc2hvd1ZhbHVlPzogYm9vbGVhbgogIC8qKiBBdCByZXN0OiAxIChkZWZhdWx0KSA9IGEgZmxhdCB3aGl0ZSBwaWxsLCAwID0gY2xlYXIgZ2xhc3MuIEhlbGQsIGl0IGlzIGFsd2F5cyBjbGVhciBnbGFzcy4gKi8KICByZXN0RnJvc3Q/OiBudW1iZXIKICByZWZyYWN0aW9uPzogbnVtYmVyCiAgZGlzcGVyc2lvbj86IG51bWJlcgogIHJpbUludGVuc2l0eT86IG51bWJlcgogIG1hZ25pZmljYXRpb24/OiBudW1iZXIKICBtb3Rpb25TdHJldGNoPzogbnVtYmVyCiAgbW90aW9uU21vb3RoaW5nPzogbnVtYmVyCiAgcHJlc3NTcGVlZD86IG51bWJlcgogIHByZXNzQm91bmNlPzogbnVtYmVyCn0KCi8vIFRoZSBoZXJvIHNsaWRlcidzIGRlc2lnbiB1bml0cyAocGFyYW1zLnRzIC8gZW5naW5lLnRzKS4KY29uc3QgVFJBQ0sgPSAzMgpjb25zdCBMRU5TID0geyB3OiAyNDUsIGg6IDEyMCB9CmNvbnN0IFJFU1QgPSB7IHc6IDEzMiwgaDogNjggfQpjb25zdCBQUkVTU19MRUFEID0gMjIKY29uc3QgTUFSR0lOID0geyB4OiA4MCwgdG9wOiA4MCwgYm90dG9tOiAyMjAgfQpjb25zdCB0cmFja0hlaWdodHMgPSB7IHNtOiA4LCBtZDogMTIsIGxnOiAxOCwgeGw6IDI2IH0KCmV4cG9ydCBmdW5jdGlvbiBSYW5nZVNsaWRlcih7CiAgdmFsdWUgPSA1MCwKICBvbkNoYW5nZSwKICBtaW4gPSAwLAogIG1heCA9IDEwMCwKICBzdGVwID0gMSwKICBsYWJlbCA9ICdWb2x1bWUnLAogIG5hbWUsCiAgdGhlbWUsCiAgY29sb3IsCiAgc2l6ZSA9ICdtZCcsCiAgc3RhcnRJY29uID0gJ25vbmUnLAogIGVuZEljb24gPSAnbm9uZScsCiAgc2hvd1ZhbHVlID0gdHJ1ZSwKICByZXN0RnJvc3QgPSAxLAogIHJlZnJhY3Rpb24gPSAzNywKICBkaXNwZXJzaW9uID0gMC4xMiwKICByaW1JbnRlbnNpdHkgPSAwLjU1LAogIG1hZ25pZmljYXRpb24gPSAwLAogIG1vdGlvblN0cmV0Y2ggPSAzLAogIG1vdGlvblNtb290aGluZyA9IDMwLAogIHByZXNzU3BlZWQgPSBQUkVTUy5vbWVnYSwKICBwcmVzc0JvdW5jZSA9IDEgLSBQUkVTUy56ZXRhLAp9OiBSYW5nZVNsaWRlclByb3BzKSB7CiAgY29uc3QgW2N1cnJlbnQsIHNldEN1cnJlbnRdID0gdXNlU3luY2VkU3RhdGUodmFsdWUsIG9uQ2hhbmdlKQogIGNvbnN0IFthcmVhUmVmLCB7IHdpZHRoOiBhcmVhVyB9XSA9IHVzZUVsZW1lbnRTaXplPEhUTUxEaXZFbGVtZW50PigpCgogIGNvbnN0IHVuaXQgPSB0cmFja0hlaWdodHNbc2l6ZV0gLyBUUkFDSwogIGNvbnN0IGxlbmd0aCA9IE1hdGgubWF4KGFyZWFXIC8gdW5pdCwgMSkKICBjb25zdCBhcmVhSCA9IFJFU1QuaCAqIHVuaXQgKyA4CiAgY29uc3QgZnJhY3Rpb24gPSBtYXggPiBtaW4gPyBzYXR1cmF0ZSgoY3VycmVudCAtIG1pbikgLyAobWF4IC0gbWluKSkgOiAwCgogIGNvbnN0IHNpbSA9IHVzZVJlZih7IHZhbHVlOiB7IHg6IGZyYWN0aW9uLCB2OiAwIH0gYXMgU3ByaW5nLCBwcmVzczogeyB4OiAwLCB2OiAwIH0gYXMgU3ByaW5nLCBzdHJldGNoOiAwLCBwcmVzc2VkOiBmYWxzZSB9KQogIC8vIE9uZSBwb2ludGVyIGF0IGEgdGltZSAoYSBzZWNvbmQgZmluZ2VyIGNoYW5nZXMgbm90aGluZykuIGBiZWZvcmVgOiB0aGUgdmFsdWUgdGhlIHByZXNzIGZvdW5kLCBwdXQgYmFjayBpZiB0aGUgYnJvd3NlciB0YWtlcyB0aGUgdG91Y2ggZm9yIGEgc2Nyb2xsIGJlZm9yZSBpdCBoYXMgbW92ZWQgdGhlIHRodW1iLgogIGNvbnN0IGRyYWcgPSB1c2VSZWY8eyBpZDogbnVtYmVyOyBzdGFydFg6IG51bWJlcjsgc3RhcnRGcmFjdGlvbjogbnVtYmVyOyBiZWZvcmU6IG51bWJlcjsgbW92ZWQ6IGJvb2xlYW4gfSB8IG51bGw+KG51bGwpCiAgY29uc3Qgb3B0aWNzID0geyAuLi5zbGlkZXJPcHRpY3MsIHJlZnJhY3Rpb24sIGRpc3BlcnNpb24sIHJpbUludGVuc2l0eSwgbWFnbmlmaWNhdGlvbiB9CgogIGNvbnN0IGdsYXNzQ2VudGVyID0gKCkgPT4gewogICAgY29uc3QgcyA9IHNpbS5jdXJyZW50CiAgICBjb25zdCBsZW5zID0gcHJlc3NlZExlbnMocy5wcmVzcy54LCBSRVNULCBMRU5TLCByZXN0RnJvc3QsIG9wdGljcykKICAgIGNvbnN0IHBjID0gc2F0dXJhdGUocy5wcmVzcy54KQogICAgY29uc3QgaW5zZXQgPSBsZW5zLmh4ICogKDEgLSAwLjQ0ICogcGMpCiAgICByZXR1cm4geyBsZW5zLCB4OiBNYXRoLm1pbihsZW5ndGggLSBpbnNldCwgTWF0aC5tYXgoaW5zZXQsIHMudmFsdWUueCAqIGxlbmd0aCAtIFBSRVNTX0xFQUQgKiBwYykpIH0KICB9CgogIGNvbnN0IHsgY2FudmFzUmVmIH0gPSB1c2VHbGFzc0NhbnZhcyh7CiAgICB3aWR0aDogYXJlYVcgKyBNQVJHSU4ueCAqIDIgKiB1bml0LAogICAgaGVpZ2h0OiAoTUFSR0lOLnRvcCArIE1BUkdJTi5ib3R0b20pICogdW5pdCwKICAgIHVuaXQsCiAgICBjdXJzb3JMaWdodDogdHJ1ZSwKICAgIHN0ZXAoZHQsIHJlZHVjZWQpIHsKICAgICAgY29uc3QgcyA9IHNpbS5jdXJyZW50CiAgICAgIGNvbnN0IHByZXNzVGFyZ2V0ID0gcy5wcmVzc2VkID8gMSA6IDAKICAgICAgaWYgKHJlZHVjZWQpIHsKICAgICAgICBzLnZhbHVlID0geyB4OiBmcmFjdGlvbiwgdjogMCB9CiAgICAgICAgcy5wcmVzcyA9IHsgeDogcHJlc3NUYXJnZXQsIHY6IDAgfQogICAgICAgIHMuc3RyZXRjaCA9IDAKICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgfQogICAgICBjb25zdCBtb3ZpbmcgPSBzdGVwU3ByaW5nKHMudmFsdWUsIGZyYWN0aW9uLCBNYXRoLm1heChtb3Rpb25TbW9vdGhpbmcsIDAuMDEpLCAxLCBkdCkKICAgICAgLy8gVmVsb2NpdHktZHJpdmVuIHNxdWFzaCAmIHN0cmV0Y2gKICAgICAgY29uc3Qgc3BlZWQgPSBzLnZhbHVlLnYgKiBsZW5ndGgKICAgICAgY29uc3Qgc3RyZXRjaCA9IE1hdGgubWF4KC0wLjA0LCBNYXRoLm1pbigwLjA0LCBzcGVlZCAqIDNlLTUgKiBtb3Rpb25TdHJldGNoKSkKICAgICAgcy5zdHJldGNoICs9IChzdHJldGNoIC0gcy5zdHJldGNoKSAqIE1hdGgubWluKDEsIGR0ICogMTgpCiAgICAgIGNvbnN0IHpldGEgPSBNYXRoLm1pbigxLCBNYXRoLm1heCgwLjA1LCAxIC0gcHJlc3NCb3VuY2UpKQogICAgICBjb25zdCBwcmVzc2luZyA9IHN0ZXBTcHJpbmcocy5wcmVzcywgcHJlc3NUYXJnZXQsIE1hdGgubWF4KHByZXNzU3BlZWQsIDAuMDEpLCB6ZXRhLCBkdCkKICAgICAgcmV0dXJuIG1vdmluZyB8fCBwcmVzc2luZyB8fCBNYXRoLmFicyhzLnN0cmV0Y2gpID4gMWUtNAogICAgfSwKICAgIGRyYXcoYmcsIF9mZywgdG9rZW5zKSB7CiAgICAgIGNvbnN0IHMgPSBzaW0uY3VycmVudAogICAgICBkcmF3VHJhY2soYmcsIHsKICAgICAgICB4OiBNQVJHSU4ueCAqIHVuaXQsCiAgICAgICAgeTogTUFSR0lOLnRvcCAqIHVuaXQsCiAgICAgICAgbGVuZ3RoOiBhcmVhVywKICAgICAgICBoZWlnaHQ6IFRSQUNLICogdW5pdCwKICAgICAgICBmaWxsRW5kOiAoTUFSR0lOLnggKyBzLnZhbHVlLnggKiBsZW5ndGgpICogdW5pdCwKICAgICAgICB0cmFjazogdG9rZW5zLnRyYWNrLAogICAgICAgIGFjY2VudDogY29sb3IgPz8gdG9rZW5zLmFjY2VudCwKICAgICAgfSkKICAgICAgY29uc3QgeyBsZW5zLCB4IH0gPSBnbGFzc0NlbnRlcigpCiAgICAgIHJldHVybiB7CiAgICAgICAgLi4ubGVucywKICAgICAgICB4OiBNQVJHSU4ueCArIHgsCiAgICAgICAgeTogTUFSR0lOLnRvcCwKICAgICAgICBzdHJldGNoWDogMSArIE1hdGguYWJzKHMuc3RyZXRjaCksCiAgICAgICAgc3RyZXRjaFk6IDEgLSBNYXRoLmFicyhzLnN0cmV0Y2gpICogMC40NSwKICAgICAgICBzaGlmdFg6IHMuc3RyZXRjaCAqIC02MCwKICAgICAgICAvLyBUaGUgcmVzdGluZyB0aHVtYiBpcyBhIHdoaXRlIHBpbGwgaW4gYm90aCB0aGVtZXM7IGl0IHR1cm5zIHRvIGdsYXNzIG9ubHkgd2hpbGUgaGVsZC4KICAgICAgICBmcm9zdENlbnRlcjogJyNmZmZmZmYnLAogICAgICAgIGZyb3N0RWRnZTogJyNlOWViZWYnLAogICAgICB9CiAgICB9LAogIH0pCgogIGNvbnN0IHNldEZyYWN0aW9uID0gKGY6IG51bWJlcikgPT4gewogICAgY29uc3QgcmF3ID0gbWluICsgc2F0dXJhdGUoZikgKiAobWF4IC0gbWluKQogICAgc2V0Q3VycmVudChNYXRoLm1pbihtYXgsIE1hdGgubWF4KG1pbiwgTWF0aC5yb3VuZChyYXcgLyBzdGVwKSAqIHN0ZXApKSkKICB9CiAgY29uc3QgbG9jYWxYID0gKGU6IFBvaW50ZXJFdmVudDxIVE1MRGl2RWxlbWVudD4pID0+IGUuY2xpZW50WCAtIGUuY3VycmVudFRhcmdldC5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKS5sZWZ0CgogIGNvbnN0IG9uUG9pbnRlckRvd24gPSAoZTogUG9pbnRlckV2ZW50PEhUTUxEaXZFbGVtZW50PikgPT4gewogICAgaWYgKGUuYnV0dG9uICE9PSAwIHx8IGRyYWcuY3VycmVudCkgcmV0dXJuCiAgICBlLmN1cnJlbnRUYXJnZXQuc2V0UG9pbnRlckNhcHR1cmUoZS5wb2ludGVySWQpCiAgICBzaW0uY3VycmVudC5wcmVzc2VkID0gdHJ1ZQogICAgY29uc3QgeCA9IGxvY2FsWChlKQogICAgY29uc3QgeyBsZW5zLCB4OiBneCB9ID0gZ2xhc3NDZW50ZXIoKQogICAgbGV0IHN0YXJ0ID0gZnJhY3Rpb24KICAgIC8vIENsaWNrZWQgdGhlIHRyYWNrIHJhdGhlciB0aGFuIHRoZSBnbGFzczoganVtcCB0aGVyZSwgdGhlbiBkcmFnIHJlbGF0aXZlIHRvIGl0LgogICAgaWYgKE1hdGguYWJzKHggLyB1bml0IC0gZ3gpID4gbGVucy5oeCArIDgpIHsKICAgICAgc3RhcnQgPSB4IC8gYXJlYVcKICAgICAgc2V0RnJhY3Rpb24oc3RhcnQpCiAgICB9CiAgICBkcmFnLmN1cnJlbnQgPSB7IGlkOiBlLnBvaW50ZXJJZCwgc3RhcnRYOiB4LCBzdGFydEZyYWN0aW9uOiBzdGFydCwgYmVmb3JlOiBjdXJyZW50LCBtb3ZlZDogZmFsc2UgfQogICAgZS5wcmV2ZW50RGVmYXVsdCgpCiAgfQogIGNvbnN0IG9uUG9pbnRlck1vdmUgPSAoZTogUG9pbnRlckV2ZW50PEhUTUxEaXZFbGVtZW50PikgPT4gewogICAgY29uc3QgZCA9IGRyYWcuY3VycmVudAogICAgaWYgKCFkIHx8IGUucG9pbnRlcklkICE9PSBkLmlkKSByZXR1cm4KICAgIGNvbnN0IGR4ID0gbG9jYWxYKGUpIC0gZC5zdGFydFgKICAgIGlmIChNYXRoLmFicyhkeCkgPiAzKSBkLm1vdmVkID0gdHJ1ZQogICAgc2V0RnJhY3Rpb24oZC5zdGFydEZyYWN0aW9uICsgZHggLyBhcmVhVykKICB9CiAgY29uc3Qgb25Qb2ludGVyVXAgPSAoZTogUG9pbnRlckV2ZW50PEhUTUxEaXZFbGVtZW50PikgPT4gewogICAgY29uc3QgZCA9IGRyYWcuY3VycmVudAogICAgaWYgKGQgJiYgZS5wb2ludGVySWQgIT09IGQuaWQpIHJldHVybgogICAgLy8gQSB0b3VjaCB0aGUgcGFnZSB0b29rIGZvciBhIHNjcm9sbCBsZWF2ZXMgdGhlIHZhbHVlIGFzIGl0IGZvdW5kIGl0LgogICAgaWYgKGQgJiYgZS50eXBlID09PSAncG9pbnRlcmNhbmNlbCcgJiYgIWQubW92ZWQpIHNldEN1cnJlbnQoZC5iZWZvcmUpCiAgICBkcmFnLmN1cnJlbnQgPSBudWxsCiAgICBzaW0uY3VycmVudC5wcmVzc2VkID0gZmFsc2UKICB9CgogIHJldHVybiAoCiAgICA8RmllbGQgZGF0YS10aGVtZT17dGhlbWV9IGNsYXNzTmFtZT0iZmxleCB3LWZ1bGwgbWF4LXctbWQgZmxleC1jb2wgZ2FwLTIiPgogICAgICB7KGxhYmVsIHx8IHNob3dWYWx1ZSkgJiYgKAogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gcHgtMSB0ZXh0LVsxM3B4XSBmb250LW1lZGl1bSI+CiAgICAgICAgICA8RmllbGRMYWJlbCBjbGFzc05hbWU9InRleHQtbmV1dHJhbC05MDAgZGFyazp0ZXh0LXdoaXRlIj57bGFiZWx9PC9GaWVsZExhYmVsPgogICAgICAgICAge3Nob3dWYWx1ZSAmJiA8c3BhbiBjbGFzc05hbWU9InRleHQtbmV1dHJhbC01MDAgdGFidWxhci1udW1zIj57TWF0aC5yb3VuZChjdXJyZW50KX08L3NwYW4+fQogICAgICAgIDwvZGl2PgogICAgICApfQogICAgICA8U2xpZGVyCiAgICAgICAgdmFsdWU9e2N1cnJlbnR9CiAgICAgICAgb25WYWx1ZUNoYW5nZT17KG5leHQpID0+IHNldEN1cnJlbnQobmV4dCBhcyBudW1iZXIpfQogICAgICAgIG1pbj17bWlufQogICAgICAgIG1heD17bWF4fQogICAgICAgIHN0ZXA9e3N0ZXB9CiAgICAgICAgbGFyZ2VTdGVwPXsobWF4IC0gbWluKSAvIDEwfQogICAgICAgIG5hbWU9e25hbWV9CiAgICAgICAgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtNCB0ZXh0LW5ldXRyYWwtNTAwIgogICAgICA+CiAgICAgICAge3N0YXJ0SWNvbiAhPT0gJ25vbmUnICYmIDxJY29uIG5hbWU9e3N0YXJ0SWNvbn0gc2l6ZT17TWF0aC5tYXgoMTQsIHRyYWNrSGVpZ2h0c1tzaXplXSArIDQpfSBjbGFzc05hbWU9InJlbGF0aXZlIHotMTAiIC8+fQogICAgICAgIDxTbGlkZXJUcmFjawogICAgICAgICAgcmVmPXthcmVhUmVmfQogICAgICAgICAgb25Qb2ludGVyRG93bj17b25Qb2ludGVyRG93bn0KICAgICAgICAgIG9uUG9pbnRlck1vdmU9e29uUG9pbnRlck1vdmV9CiAgICAgICAgICBvblBvaW50ZXJVcD17b25Qb2ludGVyVXB9CiAgICAgICAgICBvblBvaW50ZXJDYW5jZWw9e29uUG9pbnRlclVwfQogICAgICAgICAgY2xhc3NOYW1lPSJyZWxhdGl2ZSBmbGV4LTEgY3Vyc29yLWdyYWIgdG91Y2gtcGFuLXkgWy13ZWJraXQtdGFwLWhpZ2hsaWdodC1jb2xvcjp0cmFuc3BhcmVudF0gcm91bmRlZC1mdWxsIHNlbGVjdC1ub25lIGFjdGl2ZTpjdXJzb3ItZ3JhYmJpbmcgaGFzLVs6Zm9jdXMtdmlzaWJsZV06b3V0bGluZS0yIGhhcy1bOmZvY3VzLXZpc2libGVdOm91dGxpbmUtb2Zmc2V0LTQgaGFzLVs6Zm9jdXMtdmlzaWJsZV06b3V0bGluZS1bIzMyOTFGRl0iCiAgICAgICAgICBzdHlsZT17eyBoZWlnaHQ6IGFyZWFIIH19CiAgICAgICAgPgogICAgICAgICAgPGNhbnZhcwogICAgICAgICAgICByZWY9e2NhbnZhc1JlZn0KICAgICAgICAgICAgYXJpYS1oaWRkZW49InRydWUiCiAgICAgICAgICAgIGNsYXNzTmFtZT0icG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSIKICAgICAgICAgICAgc3R5bGU9e3sKICAgICAgICAgICAgICBsZWZ0OiAtTUFSR0lOLnggKiB1bml0LAogICAgICAgICAgICAgIHRvcDogYXJlYUggLyAyIC0gTUFSR0lOLnRvcCAqIHVuaXQsCiAgICAgICAgICAgICAgd2lkdGg6IGFyZWFXICsgTUFSR0lOLnggKiAyICogdW5pdCwKICAgICAgICAgICAgICBoZWlnaHQ6IChNQVJHSU4udG9wICsgTUFSR0lOLmJvdHRvbSkgKiB1bml0LAogICAgICAgICAgICB9fQogICAgICAgICAgLz4KICAgICAgICAgIHsvKiBUaGUgdGh1bWIgY2FycmllcyB0aGUgaW5wdXQgdGhhdCB0YWtlcyBmb2N1czsgdGhlIGNhbnZhcyBkcmF3cyB0aGUgZ2xhc3MuICovfQogICAgICAgICAgPFNsaWRlclRodW1iIGNsYXNzTmFtZT0icG9pbnRlci1ldmVudHMtbm9uZSBzaXplLXB4IiAvPgogICAgICAgIDwvU2xpZGVyVHJhY2s+CiAgICAgICAge2VuZEljb24gIT09ICdub25lJyAmJiA8SWNvbiBuYW1lPXtlbmRJY29ufSBzaXplPXtNYXRoLm1heCgxNCwgdHJhY2tIZWlnaHRzW3NpemVdICsgNCl9IGNsYXNzTmFtZT0icmVsYXRpdmUgei0xMCIgLz59CiAgICAgIDwvU2xpZGVyPgogICAgPC9GaWVsZD4KICApCn0KCmV4cG9ydCBkZWZhdWx0IFJhbmdlU2xpZGVyCg==
+import { Field, FieldLabel } from '@ui-sdk/react/field'
+import { Slider, SliderThumb, SliderTrack } from '@ui-sdk/react/slider'
+import { useRef, type PointerEvent } from 'react'
+
+import { drawTrack } from './glass/draw'
+import { PRESS, pressedLens, sliderOptics, stepSpring, saturate, type Spring } from './glass/physics'
+import { useGlassCanvas } from './glass/useGlassCanvas'
+import { Icon, type IconName } from './Icon'
+import { useElementSize, useSyncedState, type Theme } from './shared'
+
+export type RangeSliderProps = {
+  value?: number
+  onChange?: (value: number) => void
+  min?: number
+  max?: number
+  step?: number
+  label?: string
+  /** Submits the value with the form around it under this name. */
+  name?: string
+  theme?: Theme
+  /** Colour of the filled part of the track: a hex, rgb() or named colour, not a CSS variable. Defaults to the kit's blue. */
+  color?: string
+  size?: 'sm' | 'md' | 'lg' | 'xl'
+  startIcon?: IconName | 'none'
+  endIcon?: IconName | 'none'
+  showValue?: boolean
+  /** At rest: 1 (default) = a flat white pill, 0 = clear glass. Held, it is always clear glass. */
+  restFrost?: number
+  refraction?: number
+  dispersion?: number
+  rimIntensity?: number
+  magnification?: number
+  motionStretch?: number
+  motionSmoothing?: number
+  pressSpeed?: number
+  pressBounce?: number
+}
+
+// The hero slider's design units (params.ts / engine.ts).
+const TRACK = 32
+const LENS = { w: 245, h: 120 }
+const REST = { w: 132, h: 68 }
+const PRESS_LEAD = 22
+const MARGIN = { x: 80, top: 80, bottom: 220 }
+const trackHeights = { sm: 8, md: 12, lg: 18, xl: 26 }
+
+export function RangeSlider({
+  value = 50,
+  onChange,
+  min = 0,
+  max = 100,
+  step = 1,
+  label = 'Volume',
+  name,
+  theme,
+  color,
+  size = 'md',
+  startIcon = 'none',
+  endIcon = 'none',
+  showValue = true,
+  restFrost = 1,
+  refraction = 37,
+  dispersion = 0.12,
+  rimIntensity = 0.55,
+  magnification = 0,
+  motionStretch = 3,
+  motionSmoothing = 30,
+  pressSpeed = PRESS.omega,
+  pressBounce = 1 - PRESS.zeta,
+}: RangeSliderProps) {
+  const [current, setCurrent] = useSyncedState(value, onChange)
+  const [areaRef, { width: areaW }] = useElementSize<HTMLDivElement>()
+
+  const unit = trackHeights[size] / TRACK
+  const length = Math.max(areaW / unit, 1)
+  const areaH = REST.h * unit + 8
+  const fraction = max > min ? saturate((current - min) / (max - min)) : 0
+
+  const sim = useRef({ value: { x: fraction, v: 0 } as Spring, press: { x: 0, v: 0 } as Spring, stretch: 0, pressed: false })
+  // One pointer at a time (a second finger changes nothing). `before`: the value the press found, put back if the browser takes the touch for a scroll before it has moved the thumb.
+  const drag = useRef<{ id: number; startX: number; startFraction: number; before: number; moved: boolean } | null>(null)
+  const optics = { ...sliderOptics, refraction, dispersion, rimIntensity, magnification }
+
+  const glassCenter = () => {
+    const s = sim.current
+    const lens = pressedLens(s.press.x, REST, LENS, restFrost, optics)
+    const pc = saturate(s.press.x)
+    const inset = lens.hx * (1 - 0.44 * pc)
+    return { lens, x: Math.min(length - inset, Math.max(inset, s.value.x * length - PRESS_LEAD * pc)) }
+  }
+
+  const { canvasRef } = useGlassCanvas({
+    width: areaW + MARGIN.x * 2 * unit,
+    height: (MARGIN.top + MARGIN.bottom) * unit,
+    unit,
+    cursorLight: true,
+    step(dt, reduced) {
+      const s = sim.current
+      const pressTarget = s.pressed ? 1 : 0
+      if (reduced) {
+        s.value = { x: fraction, v: 0 }
+        s.press = { x: pressTarget, v: 0 }
+        s.stretch = 0
+        return false
+      }
+      const moving = stepSpring(s.value, fraction, Math.max(motionSmoothing, 0.01), 1, dt)
+      // Velocity-driven squash & stretch
+      const speed = s.value.v * length
+      const stretch = Math.max(-0.04, Math.min(0.04, speed * 3e-5 * motionStretch))
+      s.stretch += (stretch - s.stretch) * Math.min(1, dt * 18)
+      const zeta = Math.min(1, Math.max(0.05, 1 - pressBounce))
+      const pressing = stepSpring(s.press, pressTarget, Math.max(pressSpeed, 0.01), zeta, dt)
+      return moving || pressing || Math.abs(s.stretch) > 1e-4
+    },
+    draw(bg, _fg, tokens) {
+      const s = sim.current
+      drawTrack(bg, {
+        x: MARGIN.x * unit,
+        y: MARGIN.top * unit,
+        length: areaW,
+        height: TRACK * unit,
+        fillEnd: (MARGIN.x + s.value.x * length) * unit,
+        track: tokens.track,
+        accent: color ?? tokens.accent,
+      })
+      const { lens, x } = glassCenter()
+      return {
+        ...lens,
+        x: MARGIN.x + x,
+        y: MARGIN.top,
+        stretchX: 1 + Math.abs(s.stretch),
+        stretchY: 1 - Math.abs(s.stretch) * 0.45,
+        shiftX: s.stretch * -60,
+        // The resting thumb is a white pill in both themes; it turns to glass only while held.
+        frostCenter: '#ffffff',
+        frostEdge: '#e9ebef',
+      }
+    },
+  })
+
+  const setFraction = (f: number) => {
+    const raw = min + saturate(f) * (max - min)
+    setCurrent(Math.min(max, Math.max(min, Math.round(raw / step) * step)))
+  }
+  const localX = (e: PointerEvent<HTMLDivElement>) => e.clientX - e.currentTarget.getBoundingClientRect().left
+
+  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0 || drag.current) return
+    e.currentTarget.setPointerCapture(e.pointerId)
+    sim.current.pressed = true
+    const x = localX(e)
+    const { lens, x: gx } = glassCenter()
+    let start = fraction
+    // Clicked the track rather than the glass: jump there, then drag relative to it.
+    if (Math.abs(x / unit - gx) > lens.hx + 8) {
+      start = x / areaW
+      setFraction(start)
+    }
+    drag.current = { id: e.pointerId, startX: x, startFraction: start, before: current, moved: false }
+    e.preventDefault()
+  }
+  const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    const dx = localX(e) - d.startX
+    if (Math.abs(dx) > 3) d.moved = true
+    setFraction(d.startFraction + dx / areaW)
+  }
+  const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
+    const d = drag.current
+    if (d && e.pointerId !== d.id) return
+    // A touch the page took for a scroll leaves the value as it found it.
+    if (d && e.type === 'pointercancel' && !d.moved) setCurrent(d.before)
+    drag.current = null
+    sim.current.pressed = false
+  }
+
+  return (
+    <Field data-theme={theme} className="flex w-full max-w-md flex-col gap-2">
+      {(label || showValue) && (
+        <div className="flex items-center justify-between px-1 text-[13px] font-medium">
+          <FieldLabel className="text-neutral-900 dark:text-white">{label}</FieldLabel>
+          {showValue && <span className="text-neutral-500 tabular-nums">{Math.round(current)}</span>}
+        </div>
+      )}
+      <Slider
+        value={current}
+        onValueChange={(next) => setCurrent(next as number)}
+        min={min}
+        max={max}
+        step={step}
+        largeStep={(max - min) / 10}
+        name={name}
+        className="flex items-center gap-4 text-neutral-500"
+      >
+        {startIcon !== 'none' && <Icon name={startIcon} size={Math.max(14, trackHeights[size] + 4)} className="relative z-10" />}
+        <SliderTrack
+          ref={areaRef}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={onPointerUp}
+          className="relative flex-1 cursor-grab touch-pan-y [-webkit-tap-highlight-color:transparent] rounded-full select-none active:cursor-grabbing has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-4 has-[:focus-visible]:outline-[#3291FF]"
+          style={{ height: areaH }}
+        >
+          <canvas
+            ref={canvasRef}
+            aria-hidden="true"
+            className="pointer-events-none absolute"
+            style={{
+              left: -MARGIN.x * unit,
+              top: areaH / 2 - MARGIN.top * unit,
+              width: areaW + MARGIN.x * 2 * unit,
+              height: (MARGIN.top + MARGIN.bottom) * unit,
+            }}
+          />
+          {/* The thumb carries the input that takes focus; the canvas draws the glass. */}
+          <SliderThumb className="pointer-events-none size-px" />
+        </SliderTrack>
+        {endIcon !== 'none' && <Icon name={endIcon} size={Math.max(14, trackHeights[size] + 4)} className="relative z-10" />}
+      </Slider>
+    </Field>
+  )
+}
+
+export default RangeSlider

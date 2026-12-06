@@ -1,1 +1,90 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgR2xhc3NUYWJzIH0gZnJvbSAnQC9jb21wb25lbnRzL3VpL2dsYXNzJwppbXBvcnQgdHlwZSB7IFNlYXNvblllYXIgfSBmcm9tICdAL2xpYi9kYXRhJwoKZXhwb3J0IHR5cGUgTmF2S2V5ID0gJ2hvbWUnIHwgJ2d1aWRlJyB8ICdjb21wYXJlJyB8ICdkYXRhJwoKY29uc3QgTkFWOiB7IGtleTogTmF2S2V5OyBwYXRoOiBzdHJpbmc7IGxhYmVsOiBzdHJpbmcgfVtdID0gWwogIHsga2V5OiAnaG9tZScsIHBhdGg6ICcvJywgbGFiZWw6ICfotZvljobmgLvop4gnIH0sCiAgeyBrZXk6ICdndWlkZScsIHBhdGg6ICcvZ3VpZGUnLCBsYWJlbDogJ+aWsOaJi+aMh+WNlycgfSwKICB7IGtleTogJ2NvbXBhcmUnLCBwYXRoOiAnL2NvbXBhcmUnLCBsYWJlbDogJ+i1m+mBk+WvueavlCcgfSwKICB7IGtleTogJ2RhdGEnLCBwYXRoOiAnL2RhdGEnLCBsYWJlbDogJ+aVsOaNruivtOaYjicgfSwKXQoKZXhwb3J0IGZ1bmN0aW9uIEhlYWRlcih7CiAgeWVhciwKICBuYXZLZXksCiAgcm91dGVGb3IsCiAgb25TZWFzb24sCn06IHsKICB5ZWFyOiBTZWFzb25ZZWFyCiAgbmF2S2V5OiBOYXZLZXkgfCBudWxsCiAgcm91dGVGb3I6IChwOiBzdHJpbmcpID0+IHN0cmluZwogIG9uU2Vhc29uOiAoeTogU2Vhc29uWWVhcikgPT4gdm9pZAp9KSB7CiAgY29uc3QgW29wZW4sIHNldE9wZW5dID0gdXNlU3RhdGUoZmFsc2UpCiAgcmV0dXJuICgKICAgIDxoZWFkZXIgY2xhc3NOYW1lPSJzaXRlLWhlYWQiPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iaGVhZC1pbm5lciI+CiAgICAgICAgPGEgY2xhc3NOYW1lPSJicmFuZCIgaHJlZj17cm91dGVGb3IoJy8nKX0gYXJpYS1sYWJlbD0iQXBleEF0bGFzIOmmlumhtSI+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImJyYW5kLW1hcmsiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3NwYW4+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImJyYW5kLXRleHQiPgogICAgICAgICAgICA8c3Ryb25nPkFwZXhBdGxhczwvc3Ryb25nPgogICAgICAgICAgICA8c21hbGw+e3llYXJ9IEYxIOi1m+mBk+aJi+WGjDwvc21hbGw+CiAgICAgICAgICA8L3NwYW4+CiAgICAgICAgPC9hPgogICAgICAgIDxuYXYgY2xhc3NOYW1lPXsnc2l0ZS1uYXYnICsgKG9wZW4gPyAnIG9wZW4nIDogJycpfSBpZD0ic2l0ZS1uYXYiIGFyaWEtbGFiZWw9IuS4u+WvvOiIqiI+CiAgICAgICAgICB7TkFWLm1hcCgobikgPT4gKAogICAgICAgICAgICA8YQogICAgICAgICAgICAgIGtleT17bi5rZXl9CiAgICAgICAgICAgICAgaHJlZj17cm91dGVGb3Iobi5wYXRoKX0KICAgICAgICAgICAgICBjbGFzc05hbWU9e25hdktleSA9PT0gbi5rZXkgPyAnb24nIDogdW5kZWZpbmVkfQogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldE9wZW4oZmFsc2UpfQogICAgICAgICAgICA+CiAgICAgICAgICAgICAge24ubGFiZWx9CiAgICAgICAgICAgIDwvYT4KICAgICAgICAgICkpfQogICAgICAgIDwvbmF2PgogICAgICAgIDxHbGFzc1RhYnMKICAgICAgICAgIGFyaWEtbGFiZWw9Iui1m+Wto+WIh+aNoiIKICAgICAgICAgIHNpemU9ImxnIgogICAgICAgICAgdmFsdWU9e1N0cmluZyh5ZWFyKX0KICAgICAgICAgIG9uVmFsdWVDaGFuZ2U9eyh2KSA9PiBvblNlYXNvbihOdW1iZXIodikgYXMgU2Vhc29uWWVhcil9CiAgICAgICAgICBvcHRpb25zPXtbCiAgICAgICAgICAgIHsgdmFsdWU6ICcyMDI2JywgbGFiZWw6ICcyMDI2JyB9LAogICAgICAgICAgICB7IHZhbHVlOiAnMjAyNycsIGxhYmVsOiAnMjAyNycgfSwKICAgICAgICAgIF19CiAgICAgICAgICBoaWdobGlnaHRDbGFzc05hbWU9ImJnLVsjZTUxMDczXSB0ZXh0LXdoaXRlIgogICAgICAgIC8+CiAgICAgICAgPGJ1dHRvbgogICAgICAgICAgY2xhc3NOYW1lPSJuYXYtdG9nZ2xlIgogICAgICAgICAgYXJpYS1leHBhbmRlZD17b3Blbn0KICAgICAgICAgIGFyaWEtY29udHJvbHM9InNpdGUtbmF2IgogICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0T3BlbigobykgPT4gIW8pfQogICAgICAgID4KICAgICAgICAgIDxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3NwYW4+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InNyIj7oj5zljZU8L3NwYW4+CiAgICAgICAgPC9idXR0b24+CiAgICAgIDwvZGl2PgogICAgPC9oZWFkZXI+CiAgKQp9CgpleHBvcnQgZnVuY3Rpb24gRm9vdGVyKHsgcm91dGVGb3IgfTogeyByb3V0ZUZvcjogKHA6IHN0cmluZykgPT4gc3RyaW5nIH0pIHsKICByZXR1cm4gKAogICAgPGZvb3RlciBjbGFzc05hbWU9InNpdGUtZm9vdCI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmb290LWlubmVyIj4KICAgICAgICA8cD4KICAgICAgICAgIDxzdHJvbmc+QXBleEF0bGFzPC9zdHJvbmc+IMK3IOmdouWQkSBGMSDmlrDmiYvnmoTotZvpgZPlm77pibTvvIgyMDI2IC8gMjAyNyDlj4zotZvlraPvvInjgILlvK/op5LnvJblj7fkuI7otZvmrrXmloflrZfmnaXoh6rotZvlraPmioDmnK/mjIfljZfkuI7lrpjmlrnpo47moLzotZvpgZPlnLDlm77vvJsyMDI3CiAgICAgICAgICDotZvpgZPlm77mnaXmupDvvJpGb3JtdWxhIDEg5a6Y5pa577yIZm9ybXVsYTEuY29t77yJ77yM54mI5p2D5b2SIEZvcm11bGEgMSDmiYDmnInjgIIKICAgICAgICA8L3A+CiAgICAgICAgPHA+CiAgICAgICAgICDmnKznq5nkuLrpnZ7lrpjmlrnnq5nngrnvvIzkuI4gRm9ybXVsYSAxIOWFrOWPuOS4jeWtmOWcqOmatuWxnuOAgeaOiOadg+aIluWQiOS9nOWFs+ezu++8m0Zvcm11bGEgMeOAgUYxIOetieWQjeensOS4juagh+W/l+S4uiBGb3JtdWxhIE9uZSBHcm91cCDnmoTllYbmoIfjgIIKICAgICAgICA8L3A+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJmb290LWxpbmtzIj4KICAgICAgICAgIDxhIGhyZWY9e3JvdXRlRm9yKCcvZGF0YScpfT7mlbDmja7mnaXmupDkuI7or7TmmI48L2E+IMK3IDxhIGhyZWY9e3JvdXRlRm9yKCcvZ3VpZGUnKX0+5pyv6K+t6YCf5p+lPC9hPgogICAgICAgIDwvcD4KICAgICAgPC9kaXY+CiAgICA8L2Zvb3Rlcj4KICApCn0K
+import { useState } from 'react'
+import { GlassTabs } from '@/components/ui/glass'
+import type { SeasonYear } from '@/lib/data'
+
+export type NavKey = 'home' | 'guide' | 'compare' | 'data'
+
+const NAV: { key: NavKey; path: string; label: string }[] = [
+  { key: 'home', path: '/', label: '赛历总览' },
+  { key: 'guide', path: '/guide', label: '新手指南' },
+  { key: 'compare', path: '/compare', label: '赛道对比' },
+  { key: 'data', path: '/data', label: '数据说明' },
+]
+
+export function Header({
+  year,
+  navKey,
+  routeFor,
+  onSeason,
+}: {
+  year: SeasonYear
+  navKey: NavKey | null
+  routeFor: (p: string) => string
+  onSeason: (y: SeasonYear) => void
+}) {
+  const [open, setOpen] = useState(false)
+  return (
+    <header className="site-head">
+      <div className="head-inner">
+        <a className="brand" href={routeFor('/')} aria-label="ApexAtlas 首页">
+          <span className="brand-mark" aria-hidden="true"></span>
+          <span className="brand-text">
+            <strong>ApexAtlas</strong>
+            <small>{year} F1 赛道手册</small>
+          </span>
+        </a>
+        <nav className={'site-nav' + (open ? ' open' : '')} id="site-nav" aria-label="主导航">
+          {NAV.map((n) => (
+            <a
+              key={n.key}
+              href={routeFor(n.path)}
+              className={navKey === n.key ? 'on' : undefined}
+              onClick={() => setOpen(false)}
+            >
+              {n.label}
+            </a>
+          ))}
+        </nav>
+        <GlassTabs
+          aria-label="赛季切换"
+          size="lg"
+          value={String(year)}
+          onValueChange={(v) => onSeason(Number(v) as SeasonYear)}
+          options={[
+            { value: '2026', label: '2026' },
+            { value: '2027', label: '2027' },
+          ]}
+          highlightClassName="bg-[#e51073] text-white"
+        />
+        <button
+          className="nav-toggle"
+          aria-expanded={open}
+          aria-controls="site-nav"
+          onClick={() => setOpen((o) => !o)}
+        >
+          <span aria-hidden="true"></span>
+          <span className="sr">菜单</span>
+        </button>
+      </div>
+    </header>
+  )
+}
+
+export function Footer({ routeFor }: { routeFor: (p: string) => string }) {
+  return (
+    <footer className="site-foot">
+      <div className="foot-inner">
+        <p>
+          <strong>ApexAtlas</strong> · 面向 F1 新手的赛道图鉴（2026 / 2027 双赛季）。弯角编号与赛段文字来自赛季技术指南与官方风格赛道地图；2027
+          赛道图来源：Formula 1 官方（formula1.com），版权归 Formula 1 所有。
+        </p>
+        <p>
+          本站为非官方站点，与 Formula 1 公司不存在隶属、授权或合作关系；Formula 1、F1 等名称与标志为 Formula One Group 的商标。
+        </p>
+        <p className="foot-links">
+          <a href={routeFor('/data')}>数据来源与说明</a> · <a href={routeFor('/guide')}>术语速查</a>
+        </p>
+      </div>
+    </footer>
+  )
+}

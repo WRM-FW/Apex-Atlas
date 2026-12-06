@@ -1,1 +1,132 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgRm9vdGVyLCBIZWFkZXIsIHR5cGUgTmF2S2V5IH0gZnJvbSAnQC9jb21wb25lbnRzL0hlYWRlcicKaW1wb3J0IHR5cGUgeyBTZWFzb25ZZWFyIH0gZnJvbSAnQC9saWIvZGF0YScKaW1wb3J0IHsgU3VzcGVuc2UsIGxhenkgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgTG9hZGluZyB9IGZyb20gJ0AvY29tcG9uZW50cy9jb21tb24nCgpjb25zdCBDb21wYXJlUGFnZSA9IGxhenkoKCkgPT4gaW1wb3J0KCdAL3BhZ2VzL0NvbXBhcmUnKS50aGVuKChtKSA9PiAoeyBkZWZhdWx0OiBtLkNvbXBhcmVQYWdlIH0pKSkKY29uc3QgRGF0YVBhZ2UgPSBsYXp5KCgpID0+IGltcG9ydCgnQC9wYWdlcy9EYXRhUGFnZScpLnRoZW4oKG0pID0+ICh7IGRlZmF1bHQ6IG0uRGF0YVBhZ2UgfSkpKQpjb25zdCBHdWlkZVBhZ2UgPSBsYXp5KCgpID0+IGltcG9ydCgnQC9wYWdlcy9HdWlkZScpLnRoZW4oKG0pID0+ICh7IGRlZmF1bHQ6IG0uR3VpZGVQYWdlIH0pKSkKY29uc3QgSG9tZVBhZ2UgPSBsYXp5KCgpID0+IGltcG9ydCgnQC9wYWdlcy9Ib21lJykudGhlbigobSkgPT4gKHsgZGVmYXVsdDogbS5Ib21lUGFnZSB9KSkpCmNvbnN0IFRyYWNrUGFnZSA9IGxhenkoKCkgPT4gaW1wb3J0KCdAL3BhZ2VzL1RyYWNrJykudGhlbigobSkgPT4gKHsgZGVmYXVsdDogbS5UcmFja1BhZ2UgfSkpKQoKZnVuY3Rpb24gc3RvcmVkWWVhcigpOiBTZWFzb25ZZWFyIHsKICB0cnkgewogICAgY29uc3QgeSA9IE51bWJlcihsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgnYWEtc2Vhc29uJykpCiAgICBpZiAoeSA9PT0gMjAyNiB8fCB5ID09PSAyMDI3KSByZXR1cm4geSBhcyBTZWFzb25ZZWFyCiAgfSBjYXRjaCB7CiAgICAvKiBpZ25vcmUgKi8KICB9CiAgcmV0dXJuIDIwMjcKfQoKZnVuY3Rpb24gcGFyc2VIYXNoKCk6IHsgeWVhcjogU2Vhc29uWWVhciB8IG51bGw7IHBhcnRzOiBzdHJpbmdbXSB9IHsKICBjb25zdCBoID0gbG9jYXRpb24uaGFzaC5yZXBsYWNlKC9eI1wvPy8sICcnKQogIGNvbnN0IHBhcnRzID0gaC5zcGxpdCgnLycpLmZpbHRlcihCb29sZWFuKQogIGlmIChwYXJ0c1swXSA9PT0gJzIwMjYnIHx8IHBhcnRzWzBdID09PSAnMjAyNycpIHsKICAgIHJldHVybiB7IHllYXI6IE51bWJlcihwYXJ0c1swXSkgYXMgU2Vhc29uWWVhciwgcGFydHM6IHBhcnRzLnNsaWNlKDEpIH0KICB9CiAgcmV0dXJuIHsgeWVhcjogbnVsbCwgcGFydHMgfQp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBBcHAoKSB7CiAgY29uc3QgW3llYXIsIHNldFllYXJdID0gdXNlU3RhdGU8U2Vhc29uWWVhcj4oc3RvcmVkWWVhcikKICBjb25zdCBbcGFydHMsIHNldFBhcnRzXSA9IHVzZVN0YXRlPHN0cmluZ1tdPigoKSA9PiBwYXJzZUhhc2goKS5wYXJ0cykKCiAgY29uc3Qgcm91dGVGb3IgPSB1c2VDYWxsYmFjaygKICAgIChwOiBzdHJpbmcpID0+ICcjLycgKyB5ZWFyICsgKHAgPT09ICcvJyA/ICcvJyA6IHApLAogICAgW3llYXJdLAogICkKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGZ1bmN0aW9uIG9uSGFzaCgpIHsKICAgICAgY29uc3QgcGFyc2VkID0gcGFyc2VIYXNoKCkKICAgICAgaWYgKHBhcnNlZC55ZWFyKSB7CiAgICAgICAgc2V0WWVhcihwYXJzZWQueWVhcikKICAgICAgICB0cnkgewogICAgICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oJ2FhLXNlYXNvbicsIFN0cmluZyhwYXJzZWQueWVhcikpCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAvKiBpZ25vcmUgKi8KICAgICAgICB9CiAgICAgIH0KICAgICAgc2V0UGFydHMocGFyc2VkLnBhcnRzKQogICAgICB3aW5kb3cuc2Nyb2xsVG8oMCwgMCkKICAgIH0KICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdoYXNoY2hhbmdlJywgb25IYXNoKQogICAgb25IYXNoKCkKICAgIHJldHVybiAoKSA9PiB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcignaGFzaGNoYW5nZScsIG9uSGFzaCkKICB9LCBbXSkKCiAgY29uc3Qgb25TZWFzb24gPSB1c2VDYWxsYmFjaygKICAgICh5OiBTZWFzb25ZZWFyKSA9PiB7CiAgICAgIGlmICh5ID09PSB5ZWFyKSByZXR1cm4KICAgICAgc2V0WWVhcih5KQogICAgICB0cnkgewogICAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdhYS1zZWFzb24nLCBTdHJpbmcoeSkpCiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8qIGlnbm9yZSAqLwogICAgICB9CiAgICAgIGNvbnN0IHJlc3QgPSBsb2NhdGlvbi5oYXNoLnJlcGxhY2UoL14jXC8/KDIwMjZ8MjAyNyk/XC8/LywgJycpCiAgICAgIGxvY2F0aW9uLmhhc2ggPSAnIy8nICsgeSArICcvJyArIHJlc3QKICAgIH0sCiAgICBbeWVhcl0sCiAgKQoKICBjb25zdCBnbyA9IHVzZUNhbGxiYWNrKChoYXNoOiBzdHJpbmcpID0+IHsKICAgIGxvY2F0aW9uLmhhc2ggPSBoYXNoCiAgfSwgW10pCgogIGxldCBuYXZLZXk6IE5hdktleSB8IG51bGwgPSBudWxsCiAgbGV0IHBhZ2U6IFJlYWN0LlJlYWN0Tm9kZQogIGlmIChwYXJ0cy5sZW5ndGggPT09IDApIHsKICAgIG5hdktleSA9ICdob21lJwogICAgcGFnZSA9IDxIb21lUGFnZSB5ZWFyPXt5ZWFyfSByb3V0ZUZvcj17cm91dGVGb3J9IGdvPXtnb30gLz4KICB9IGVsc2UgaWYgKHBhcnRzWzBdID09PSAndHJhY2snICYmIHBhcnRzWzFdKSB7CiAgICBuYXZLZXkgPSAnaG9tZScKICAgIHBhZ2UgPSAoCiAgICAgIDxUcmFja1BhZ2UKICAgICAgICBpZD17cGFydHNbMV19CiAgICAgICAgZm9jdXM9e3BhcnRzWzJdID8/IG51bGx9CiAgICAgICAgeWVhcj17eWVhcn0KICAgICAgICByb3V0ZUZvcj17cm91dGVGb3J9CiAgICAgICAgb25ZZWFyUmVzb2x2ZWQ9e3NldFllYXJ9CiAgICAgIC8+CiAgICApCiAgfSBlbHNlIGlmIChwYXJ0c1swXSA9PT0gJ2d1aWRlJykgewogICAgbmF2S2V5ID0gJ2d1aWRlJwogICAgcGFnZSA9IDxHdWlkZVBhZ2UgeWVhcj17eWVhcn0gLz4KICB9IGVsc2UgaWYgKHBhcnRzWzBdID09PSAnY29tcGFyZScpIHsKICAgIG5hdktleSA9ICdjb21wYXJlJwogICAgcGFnZSA9IDxDb21wYXJlUGFnZSB5ZWFyPXt5ZWFyfSBpZHM9e3BhcnRzWzFdID8gcGFydHNbMV0uc3BsaXQoJywnKSA6IG51bGx9IHJvdXRlRm9yPXtyb3V0ZUZvcn0gLz4KICB9IGVsc2UgaWYgKHBhcnRzWzBdID09PSAnZGF0YScpIHsKICAgIG5hdktleSA9ICdkYXRhJwogICAgcGFnZSA9IDxEYXRhUGFnZSB5ZWFyPXt5ZWFyfSAvPgogIH0gZWxzZSB7CiAgICBwYWdlID0gKAogICAgICA8c2VjdGlvbiBjbGFzc05hbWU9ImVyciBmYWRlIiBzdHlsZT17eyBtYXJnaW5Ub3A6IDYwIH19PgogICAgICAgIDxoMj7msqHmib7liLDov5nkuKrpobXpnaI8L2gyPgogICAgICAgIDxwPgogICAgICAgICAg5Zyw5Z2AIDxjb2RlPiMve3BhcnRzLmpvaW4oJy8nKX08L2NvZGU+IOS4jeWtmOWcqOOAggogICAgICAgIDwvcD4KICAgICAgICA8cD4KICAgICAgICAgIDxhIGNsYXNzTmFtZT0iY2hpcCBzb2xpZCIgc3R5bGU9e3sgYmFja2dyb3VuZDogJ3ZhcigtLXMyKScgfX0gaHJlZj17cm91dGVGb3IoJy8nKX0+CiAgICAgICAgICAgIOWbnuWIsOi1m+WOhuaAu+iniAogICAgICAgICAgPC9hPgogICAgICAgIDwvcD4KICAgICAgPC9zZWN0aW9uPgogICAgKQogIH0KCiAgcmV0dXJuICgKICAgIDw+CiAgICAgIDxhIGNsYXNzTmFtZT0ic2tpcCIgaHJlZj0iI3ZpZXciPgogICAgICAgIOi3s+WIsOS4u+imgeWGheWuuQogICAgICA8L2E+CiAgICAgIDxIZWFkZXIgeWVhcj17eWVhcn0gbmF2S2V5PXtuYXZLZXl9IHJvdXRlRm9yPXtyb3V0ZUZvcn0gb25TZWFzb249e29uU2Vhc29ufSAvPgogICAgICA8bWFpbiBpZD0idmlldyIgY2xhc3NOYW1lPSJ2aWV3IiB0YWJJbmRleD17LTF9PgogICAgICAgIDxTdXNwZW5zZSBmYWxsYmFjaz17PExvYWRpbmcgLz59PntwYWdlfTwvU3VzcGVuc2U+CiAgICAgIDwvbWFpbj4KICAgICAgPEZvb3RlciByb3V0ZUZvcj17cm91dGVGb3J9IC8+CiAgICA8Lz4KICApCn0K
+import { useCallback, useEffect, useState } from 'react'
+import { Footer, Header, type NavKey } from '@/components/Header'
+import type { SeasonYear } from '@/lib/data'
+import { Suspense, lazy } from 'react'
+import { Loading } from '@/components/common'
+
+const ComparePage = lazy(() => import('@/pages/Compare').then((m) => ({ default: m.ComparePage })))
+const DataPage = lazy(() => import('@/pages/DataPage').then((m) => ({ default: m.DataPage })))
+const GuidePage = lazy(() => import('@/pages/Guide').then((m) => ({ default: m.GuidePage })))
+const HomePage = lazy(() => import('@/pages/Home').then((m) => ({ default: m.HomePage })))
+const TrackPage = lazy(() => import('@/pages/Track').then((m) => ({ default: m.TrackPage })))
+
+function storedYear(): SeasonYear {
+  try {
+    const y = Number(localStorage.getItem('aa-season'))
+    if (y === 2026 || y === 2027) return y as SeasonYear
+  } catch {
+    /* ignore */
+  }
+  return 2027
+}
+
+function parseHash(): { year: SeasonYear | null; parts: string[] } {
+  const h = location.hash.replace(/^#\/?/, '')
+  const parts = h.split('/').filter(Boolean)
+  if (parts[0] === '2026' || parts[0] === '2027') {
+    return { year: Number(parts[0]) as SeasonYear, parts: parts.slice(1) }
+  }
+  return { year: null, parts }
+}
+
+export default function App() {
+  const [year, setYear] = useState<SeasonYear>(storedYear)
+  const [parts, setParts] = useState<string[]>(() => parseHash().parts)
+
+  const routeFor = useCallback(
+    (p: string) => '#/' + year + (p === '/' ? '/' : p),
+    [year],
+  )
+
+  useEffect(() => {
+    function onHash() {
+      const parsed = parseHash()
+      if (parsed.year) {
+        setYear(parsed.year)
+        try {
+          localStorage.setItem('aa-season', String(parsed.year))
+        } catch {
+          /* ignore */
+        }
+      }
+      setParts(parsed.parts)
+      window.scrollTo(0, 0)
+    }
+    window.addEventListener('hashchange', onHash)
+    onHash()
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  const onSeason = useCallback(
+    (y: SeasonYear) => {
+      if (y === year) return
+      setYear(y)
+      try {
+        localStorage.setItem('aa-season', String(y))
+      } catch {
+        /* ignore */
+      }
+      const rest = location.hash.replace(/^#\/?(2026|2027)?\/?/, '')
+      location.hash = '#/' + y + '/' + rest
+    },
+    [year],
+  )
+
+  const go = useCallback((hash: string) => {
+    location.hash = hash
+  }, [])
+
+  let navKey: NavKey | null = null
+  let page: React.ReactNode
+  if (parts.length === 0) {
+    navKey = 'home'
+    page = <HomePage year={year} routeFor={routeFor} go={go} />
+  } else if (parts[0] === 'track' && parts[1]) {
+    navKey = 'home'
+    page = (
+      <TrackPage
+        id={parts[1]}
+        focus={parts[2] ?? null}
+        year={year}
+        routeFor={routeFor}
+        onYearResolved={setYear}
+      />
+    )
+  } else if (parts[0] === 'guide') {
+    navKey = 'guide'
+    page = <GuidePage year={year} />
+  } else if (parts[0] === 'compare') {
+    navKey = 'compare'
+    page = <ComparePage year={year} ids={parts[1] ? parts[1].split(',') : null} routeFor={routeFor} />
+  } else if (parts[0] === 'data') {
+    navKey = 'data'
+    page = <DataPage year={year} />
+  } else {
+    page = (
+      <section className="err fade" style={{ marginTop: 60 }}>
+        <h2>没找到这个页面</h2>
+        <p>
+          地址 <code>#/{parts.join('/')}</code> 不存在。
+        </p>
+        <p>
+          <a className="chip solid" style={{ background: 'var(--s2)' }} href={routeFor('/')}>
+            回到赛历总览
+          </a>
+        </p>
+      </section>
+    )
+  }
+
+  return (
+    <>
+      <a className="skip" href="#view">
+        跳到主要内容
+      </a>
+      <Header year={year} navKey={navKey} routeFor={routeFor} onSeason={onSeason} />
+      <main id="view" className="view" tabIndex={-1}>
+        <Suspense fallback={<Loading />}>{page}</Suspense>
+      </main>
+      <Footer routeFor={routeFor} />
+    </>
+  )
+}

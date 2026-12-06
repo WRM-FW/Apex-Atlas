@@ -1,1 +1,9 @@
-X19weWNhY2hlX18vCioucHljCi5EU19TdG9yZQpUaHVtYnMuZGIKX3dvcmsvCmRpc3QvCmRpc3QtdGVzdC8Kbm9kZV9tb2R1bGVzLwoqLmxvY2FsCg==
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+_work/
+dist/
+dist-test/
+node_modules/
+*.local

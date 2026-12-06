@@ -1,1 +1,37 @@
-J3VzZSBjbGllbnQnCgppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVJlZiwgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKCi8qKiBQZXItY29tcG9uZW50IHRoZW1lIG92ZXJyaWRlOyBvbWl0IGl0IHRvIGZvbGxvdyB0aGUgcGFnZSAoZGF0YS10aGVtZT0iZGFyayIgb3IgY2xhc3M9ImRhcmsiKS4gKi8KZXhwb3J0IHR5cGUgVGhlbWUgPSAnbGlnaHQnIHwgJ2RhcmsnCgovLyBNaXJyb3JzIGEgcHJvcCBpbnRvIGxvY2FsIHN0YXRlIHNvIGEgY29tcG9uZW50IHN0YXlzIGludGVyYWN0aXZlIG9uIHRoZQovLyBjYW52YXMgd2l0aG91dCBhIGhhbmRsZXIsIHlldCBzdGlsbCBmb2xsb3dzIHRoZSBwcm9wIHdoZW4gaXQgY2hhbmdlcy4KZXhwb3J0IGZ1bmN0aW9uIHVzZVN5bmNlZFN0YXRlPFQ+KHZhbHVlOiBULCBvbkNoYW5nZT86ICh2YWx1ZTogVCkgPT4gdm9pZCkgewogIGNvbnN0IFtzdGF0ZSwgc2V0U3RhdGVdID0gdXNlU3RhdGUodmFsdWUpCiAgdXNlRWZmZWN0KCgpID0+IHNldFN0YXRlKHZhbHVlKSwgW3ZhbHVlXSkKICBjb25zdCB1cGRhdGUgPSAobmV4dDogVCkgPT4gewogICAgc2V0U3RhdGUobmV4dCkKICAgIG9uQ2hhbmdlPy4obmV4dCkKICB9CiAgcmV0dXJuIFtzdGF0ZSwgdXBkYXRlXSBhcyBjb25zdAp9CgpleHBvcnQgY29uc3QgZm9jdXNSaW5nID0KICAnZm9jdXMtdmlzaWJsZTpvdXRsaW5lLTIgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLW9mZnNldC0yIGZvY3VzLXZpc2libGU6b3V0bGluZS1bIzMyOTFGRl0nCgovLyBUcmFja3MgYW4gZWxlbWVudCdzIGJvcmRlci1ib3ggc2l6ZSAoMCDDlyAwIHVudGlsIG1vdW50ZWQpLgpleHBvcnQgZnVuY3Rpb24gdXNlRWxlbWVudFNpemU8VCBleHRlbmRzIEhUTUxFbGVtZW50PigpIHsKICBjb25zdCByZWYgPSB1c2VSZWY8VD4obnVsbCkKICBjb25zdCBbc2l6ZSwgc2V0U2l6ZV0gPSB1c2VTdGF0ZSh7IHdpZHRoOiAwLCBoZWlnaHQ6IDAgfSkKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgZWwgPSByZWYuY3VycmVudAogICAgaWYgKCFlbCkgcmV0dXJuCiAgICBjb25zdCB1cGRhdGUgPSAoKSA9PiBzZXRTaXplKHsgd2lkdGg6IGVsLm9mZnNldFdpZHRoLCBoZWlnaHQ6IGVsLm9mZnNldEhlaWdodCB9KQogICAgdXBkYXRlKCkKICAgIGNvbnN0IG9ic2VydmVyID0gbmV3IFJlc2l6ZU9ic2VydmVyKHVwZGF0ZSkKICAgIG9ic2VydmVyLm9ic2VydmUoZWwpCiAgICByZXR1cm4gKCkgPT4gb2JzZXJ2ZXIuZGlzY29ubmVjdCgpCiAgfSwgW10pCiAgcmV0dXJuIFtyZWYsIHNpemVdIGFzIGNvbnN0Cn0K
+'use client'
+
+import { useEffect, useRef, useState } from 'react'
+
+/** Per-component theme override; omit it to follow the page (data-theme="dark" or class="dark"). */
+export type Theme = 'light' | 'dark'
+
+// Mirrors a prop into local state so a component stays interactive on the
+// canvas without a handler, yet still follows the prop when it changes.
+export function useSyncedState<T>(value: T, onChange?: (value: T) => void) {
+  const [state, setState] = useState(value)
+  useEffect(() => setState(value), [value])
+  const update = (next: T) => {
+    setState(next)
+    onChange?.(next)
+  }
+  return [state, update] as const
+}
+
+export const focusRing =
+  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3291FF]'
+
+// Tracks an element's border-box size (0 × 0 until mounted).
+export function useElementSize<T extends HTMLElement>() {
+  const ref = useRef<T>(null)
+  const [size, setSize] = useState({ width: 0, height: 0 })
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const update = () => setSize({ width: el.offsetWidth, height: el.offsetHeight })
+    update()
+    const observer = new ResizeObserver(update)
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+  return [ref, size] as const
+}

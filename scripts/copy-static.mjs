@@ -1,1 +1,12 @@
-Ly8gQ29weSB0aGUgcnVudGltZSBkYXRhIGZpbGVzIGFuZCBhcnR3b3JrIGludG8gZGlzdC8gYWZ0ZXIgdGhlIFZpdGUgYnVpbGQuCi8vIGRhdGEvIGFuZCBhc3NldHMvIHN0YXkgYXQgdGhlIHJlcG9zaXRvcnkgcm9vdCAodGhleSBhcmUgY29udGVudCwgZWRpdGVkCi8vIGluZGVwZW5kZW50bHkgb2YgdGhlIGFwcCBjb2RlKTsgdGhlIGRlcGxveWVkIGJ1bmRsZSBuZWVkcyB0aGVtIGFsb25nc2lkZQovLyB0aGUgYnVpbHQgaW5kZXguaHRtbC4KaW1wb3J0IHsgY3BTeW5jLCBleGlzdHNTeW5jIH0gZnJvbSAnbm9kZTpmcycKCmZvciAoY29uc3QgZGlyIG9mIFsnZGF0YScsICdhc3NldHMnXSkgewogIGlmIChleGlzdHNTeW5jKGRpcikpIHsKICAgIGNwU3luYyhkaXIsICdkaXN0LycgKyBkaXIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgICBjb25zb2xlLmxvZygnY29waWVkJywgZGlyLCAnLT4gZGlzdC8nICsgZGlyKQogIH0KfQo=
+// Copy the runtime data files and artwork into dist/ after the Vite build.
+// data/ and assets/ stay at the repository root (they are content, edited
+// independently of the app code); the deployed bundle needs them alongside
+// the built index.html.
+import { cpSync, existsSync } from 'node:fs'
+
+for (const dir of ['data', 'assets']) {
+  if (existsSync(dir)) {
+    cpSync(dir, 'dist/' + dir, { recursive: true })
+    console.log('copied', dir, '-> dist/' + dir)
+  }
+}

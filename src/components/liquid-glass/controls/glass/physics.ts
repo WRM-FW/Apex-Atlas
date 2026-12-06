@@ -1,1 +1,149 @@
-ZXhwb3J0IHR5cGUgU3ByaW5nID0geyB4OiBudW1iZXI7IHY6IG51bWJlciB9CgovKiogRGFtcGVkIHNwcmluZyB0b3dhcmQgYHRhcmdldGAgKG9tZWdhID0gc3BlZWQsIHpldGEgPSBkYW1waW5nIHJhdGlvOyAxID0gY3JpdGljYWwpLiAqLwpleHBvcnQgZnVuY3Rpb24gc3RlcFNwcmluZyhzOiBTcHJpbmcsIHRhcmdldDogbnVtYmVyLCBvbWVnYTogbnVtYmVyLCB6ZXRhOiBudW1iZXIsIGR0OiBudW1iZXIpIHsKICBjb25zdCBkID0gcy54IC0gdGFyZ2V0CiAgaWYgKHpldGEgPiAwLjk5OTUpIHsKICAgIGNvbnN0IGIgPSBzLnYgKyBvbWVnYSAqIGQKICAgIGNvbnN0IGUgPSBNYXRoLmV4cCgtb21lZ2EgKiBkdCkKICAgIHMueCA9IHRhcmdldCArIChkICsgYiAqIGR0KSAqIGUKICAgIHMudiA9IChzLnYgLSBvbWVnYSAqIGIgKiBkdCkgKiBlCiAgfSBlbHNlIHsKICAgIGNvbnN0IHdkID0gb21lZ2EgKiBNYXRoLnNxcnQoMSAtIHpldGEgKiB6ZXRhKQogICAgY29uc3QgYiA9IChzLnYgKyB6ZXRhICogb21lZ2EgKiBkKSAvIHdkCiAgICBjb25zdCBlID0gTWF0aC5leHAoLXpldGEgKiBvbWVnYSAqIGR0KQogICAgY29uc3QgY29zID0gTWF0aC5jb3Mod2QgKiBkdCkKICAgIGNvbnN0IHNpbiA9IE1hdGguc2luKHdkICogZHQpCiAgICBjb25zdCB4ID0gKGQgKiBjb3MgKyBiICogc2luKSAqIGUKICAgIHMueCA9IHRhcmdldCArIHgKICAgIHMudiA9IGUgKiB3ZCAqIChiICogY29zIC0gZCAqIHNpbikgLSB6ZXRhICogb21lZ2EgKiB4CiAgfQogIGNvbnN0IHNldHRsZWQgPSBNYXRoLmFicyhzLnggLSB0YXJnZXQpIDwgNWUtNCAqIE1hdGgubWF4KDEsIE1hdGguYWJzKHRhcmdldCkpICYmIE1hdGguYWJzKHMudikgPCAwLjAwNQogIGlmIChzZXR0bGVkKSB7CiAgICBzLnggPSB0YXJnZXQKICAgIHMudiA9IDAKICB9CiAgcmV0dXJuICFzZXR0bGVkCn0KCi8qKiBUaGUgc2xpZGVyJ3MgcHJlc3Mgc3ByaW5nOiBwcmVzc1NwZWVkIDE2LCBwcmVzc0JvdW5jZSAwLjQuICovCmV4cG9ydCBjb25zdCBQUkVTUyA9IHsgb21lZ2E6IDE2LCB6ZXRhOiAwLjYgfQoKLyoqCiAqIEhvdmVyIHN3ZWxsIHNwcmluZ3MuIFdpZHRoIGFuZCBoZWlnaHQgdXNlIGRpZmZlcmVudCBzcGVlZHMgYW5kIGxvdyBkYW1waW5nLCBzbyB0aGV5CiAqIG92ZXJzaG9vdCBvdXQgb2YgcGhhc2UgYW5kIHRoZSBnbGFzcyB3b2JibGVzIGxpa2UgYSBkcm9wIG9mIGxpcXVpZCBhcyBpdCBncm93cy4KICovCmV4cG9ydCBjb25zdCBIT1ZFUl9YID0geyBvbWVnYTogMTcsIHpldGE6IDAuNDIgfQpleHBvcnQgY29uc3QgSE9WRVJfWSA9IHsgb21lZ2E6IDEyLCB6ZXRhOiAwLjM0IH0KCmV4cG9ydCBjb25zdCBsZXJwID0gKGE6IG51bWJlciwgYjogbnVtYmVyLCB0OiBudW1iZXIpID0+IGEgKyAoYiAtIGEpICogdApleHBvcnQgY29uc3Qgc2F0dXJhdGUgPSAodjogbnVtYmVyKSA9PiBNYXRoLm1heCgwLCBNYXRoLm1pbigxLCB2KSkKCi8qKiBBbGwgbGVucyB2YWx1ZXMgYXJlIGluIGRlc2lnbiB1bml0cyAodGhlIHNsaWRlcidzIDc1MCDDlyA1MzIgZnJhbWUpLiAqLwpleHBvcnQgdHlwZSBMZW5zU3RhdGUgPSB7CiAgeDogbnVtYmVyCiAgeTogbnVtYmVyCiAgaHg6IG51bWJlcgogIGh5OiBudW1iZXIKICByYWRpdXM6IG51bWJlcgogIGJldmVsOiBudW1iZXIKICByZWZyYWN0OiBudW1iZXIKICBtYWc6IG51bWJlcgogIGRpc3A6IG51bWJlcgogIGJsdXJDZW50ZXI6IG51bWJlcgogIGJsdXJFZGdlOiBudW1iZXIKICBmcm9zdDogbnVtYmVyCiAgcmltOiBudW1iZXIKICBjYXVzdGljOiBudW1iZXIKICBpbm5lcjogbnVtYmVyCiAgdG9wUmVmbDogbnVtYmVyCiAgc2hhZG93T3BhY2l0eTogbnVtYmVyCiAgc2hhZG93U29mdG5lc3M6IG51bWJlcgogIHNoYWRvd09mZnNldDogbnVtYmVyCiAgc3RyZXRjaFg6IG51bWJlcgogIHN0cmV0Y2hZOiBudW1iZXIKICBzaGlmdFg6IG51bWJlcgogIGZyb3N0Q2VudGVyPzogc3RyaW5nCiAgZnJvc3RFZGdlPzogc3RyaW5nCiAgdmlzaWJsZT86IGJvb2xlYW4KfQoKZXhwb3J0IHR5cGUgR2xhc3NPcHRpY3MgPSB7CiAgcmVmcmFjdGlvbjogbnVtYmVyCiAgcmVzdFJlZnJhY3Rpb246IG51bWJlcgogIGJldmVsV2lkdGg6IG51bWJlcgogIGNvcm5lclJhZGl1czogbnVtYmVyCiAgbWFnbmlmaWNhdGlvbjogbnVtYmVyCiAgZGlzcGVyc2lvbjogbnVtYmVyCiAgYmx1ckNlbnRlcjogbnVtYmVyCiAgYmx1ckVkZ2U6IG51bWJlcgogIGZyb3N0Qmx1cjogbnVtYmVyCiAgcmltSW50ZW5zaXR5OiBudW1iZXIKICB0b3BSZWZsZWN0aW9uOiBudW1iZXIKICBpbm5lclNoYWRpbmc6IG51bWJlcgogIGNhdXN0aWNTdHJlbmd0aDogbnVtYmVyCiAgc2hhZG93T3BhY2l0eTogbnVtYmVyCiAgc2hhZG93U29mdG5lc3M6IG51bWJlcgogIHNoYWRvd09mZnNldDogbnVtYmVyCn0KCi8qKiBEZWZhdWx0cyBvZiB0aGUgaGVybyBzbGlkZXIgKHBhcmFtcy50cykuICovCmV4cG9ydCBjb25zdCBzbGlkZXJPcHRpY3M6IEdsYXNzT3B0aWNzID0gewogIHJlZnJhY3Rpb246IDM3LAogIHJlc3RSZWZyYWN0aW9uOiA2LAogIGJldmVsV2lkdGg6IDYyLAogIGNvcm5lclJhZGl1czogMTI2LAogIG1hZ25pZmljYXRpb246IDAsCiAgZGlzcGVyc2lvbjogMC4xMiwKICBibHVyQ2VudGVyOiAwLjM1LAogIGJsdXJFZGdlOiAyLjIsCiAgZnJvc3RCbHVyOiA0LAogIHJpbUludGVuc2l0eTogMC41NSwKICB0b3BSZWZsZWN0aW9uOiAwLjMsCiAgaW5uZXJTaGFkaW5nOiAwLjEsCiAgY2F1c3RpY1N0cmVuZ3RoOiAwLjA4LAogIHNoYWRvd09wYWNpdHk6IDAuMTIsCiAgc2hhZG93U29mdG5lc3M6IDM0LAogIHNoYWRvd09mZnNldDogMjIsCn0KCi8qKgogKiBNb3JwaCBiZXR3ZWVuIGEgc21hbGwgcmVzdGluZyBwaWxsIGFuZCB0aGUgYmlnIHByZXNzZWQgbGVucyAoZW5naW5lIGFwcGx5UHJlc3MpLgogKiBgcHJlc3NgIG1heSBvdmVyc2hvb3QgMOKApjEgd2l0aCB0aGUgc3ByaW5nOyBgZnJvc3RgIGlzIHRoZSByZXN0aW5nIGZyb3N0IGFtb3VudC4KICovCmV4cG9ydCBmdW5jdGlvbiBwcmVzc2VkTGVucygKICBwcmVzczogbnVtYmVyLAogIHJlc3Q6IHsgdzogbnVtYmVyOyBoOiBudW1iZXIgfSwKICBsZW5zOiB7IHc6IG51bWJlcjsgaDogbnVtYmVyIH0sCiAgZnJvc3RBdFJlc3Q6IG51bWJlciwKICBvOiBHbGFzc09wdGljcyA9IHNsaWRlck9wdGljcywKKTogT21pdDxMZW5zU3RhdGUsICd4JyB8ICd5JyB8ICdzdHJldGNoWCcgfCAnc3RyZXRjaFknIHwgJ3NoaWZ0WCc+IHsKICBjb25zdCBwID0gTWF0aC5tYXgoLTAuMTIsIE1hdGgubWluKDEuMTUsIHByZXNzKSkKICBjb25zdCBwYyA9IHNhdHVyYXRlKHByZXNzKQogIGNvbnN0IGh4ID0gbGVycChyZXN0LncgLyAyLCBsZW5zLncgLyAyLCBwKQogIGNvbnN0IGh5ID0gbGVycChyZXN0LmggLyAyLCBsZW5zLmggLyAyLCBwKQogIGNvbnN0IGZyb3N0ID0gZnJvc3RBdFJlc3QgKiAoMSAtIHBjKQogIGNvbnN0IGNsZWFyID0gMSAtIGZyb3N0CiAgcmV0dXJuIHsKICAgIGh4LAogICAgaHksCiAgICByYWRpdXM6IE1hdGgubWluKGxlcnAocmVzdC5oIC8gMiwgby5jb3JuZXJSYWRpdXMsIHBjKSwgTWF0aC5taW4oaHgsIGh5KSAtIDEpLAogICAgYmV2ZWw6IE1hdGgubWF4KGxlcnAocmVzdC5oICogMC40Miwgby5iZXZlbFdpZHRoLCBwYyksIDIpLAogICAgcmVmcmFjdDogbGVycChvLnJlc3RSZWZyYWN0aW9uLCBvLnJlZnJhY3Rpb24sIHBjKSAqIGxlcnAoMC4wNiwgMSwgY2xlYXIpLAogICAgbWFnOiBvLm1hZ25pZmljYXRpb24gKiBwYywKICAgIGRpc3A6IG8uZGlzcGVyc2lvbiAqIGNsZWFyLAogICAgYmx1ckNlbnRlcjogbGVycChvLmJsdXJDZW50ZXIsIG8uZnJvc3RCbHVyLCBmcm9zdCksCiAgICBibHVyRWRnZTogbGVycChvLmJsdXJFZGdlLCBvLmZyb3N0Qmx1ciwgZnJvc3QpLAogICAgZnJvc3QsCiAgICByaW06IG8ucmltSW50ZW5zaXR5ICogbGVycCgwLjA0LCAxLCBjbGVhciksCiAgICBjYXVzdGljOiBvLmNhdXN0aWNTdHJlbmd0aCAqIGNsZWFyLAogICAgLy8gQSBmdWxseSBmcm9zdGVkICh3aGl0ZSkgcGlsbCBpcyBmbGF0OiBubyBpbm5lciBzaGFkaW5nIGJhbmRzIG9yIHRvcCBkaW1taW5nLgogICAgaW5uZXI6IG8uaW5uZXJTaGFkaW5nICogY2xlYXIsCiAgICB0b3BSZWZsOiBvLnRvcFJlZmxlY3Rpb24gKiBjbGVhciwKICAgIC8vIE9ubHkgY2xlYXIgZ2xhc3MgY2FzdHMgYSBzaGFkb3c7IGEgZnJvc3RlZCBwaWxsIHNpdHMgZmxhdC4KICAgIHNoYWRvd09wYWNpdHk6IG8uc2hhZG93T3BhY2l0eSAqIGxlcnAoMC41NSwgMSwgcGMpICogY2xlYXIsCiAgICBzaGFkb3dTb2Z0bmVzczogby5zaGFkb3dTb2Z0bmVzcyAqIGxlcnAoMC42LCAxLCBwYyksCiAgICBzaGFkb3dPZmZzZXQ6IG8uc2hhZG93T2Zmc2V0ICogbGVycCgwLjUsIDEsIHBjKSwKICB9Cn0KCg==
+export type Spring = { x: number; v: number }
+
+/** Damped spring toward `target` (omega = speed, zeta = damping ratio; 1 = critical). */
+export function stepSpring(s: Spring, target: number, omega: number, zeta: number, dt: number) {
+  const d = s.x - target
+  if (zeta > 0.9995) {
+    const b = s.v + omega * d
+    const e = Math.exp(-omega * dt)
+    s.x = target + (d + b * dt) * e
+    s.v = (s.v - omega * b * dt) * e
+  } else {
+    const wd = omega * Math.sqrt(1 - zeta * zeta)
+    const b = (s.v + zeta * omega * d) / wd
+    const e = Math.exp(-zeta * omega * dt)
+    const cos = Math.cos(wd * dt)
+    const sin = Math.sin(wd * dt)
+    const x = (d * cos + b * sin) * e
+    s.x = target + x
+    s.v = e * wd * (b * cos - d * sin) - zeta * omega * x
+  }
+  const settled = Math.abs(s.x - target) < 5e-4 * Math.max(1, Math.abs(target)) && Math.abs(s.v) < 0.005
+  if (settled) {
+    s.x = target
+    s.v = 0
+  }
+  return !settled
+}
+
+/** The slider's press spring: pressSpeed 16, pressBounce 0.4. */
+export const PRESS = { omega: 16, zeta: 0.6 }
+
+/**
+ * Hover swell springs. Width and height use different speeds and low damping, so they
+ * overshoot out of phase and the glass wobbles like a drop of liquid as it grows.
+ */
+export const HOVER_X = { omega: 17, zeta: 0.42 }
+export const HOVER_Y = { omega: 12, zeta: 0.34 }
+
+export const lerp = (a: number, b: number, t: number) => a + (b - a) * t
+export const saturate = (v: number) => Math.max(0, Math.min(1, v))
+
+/** All lens values are in design units (the slider's 750 × 532 frame). */
+export type LensState = {
+  x: number
+  y: number
+  hx: number
+  hy: number
+  radius: number
+  bevel: number
+  refract: number
+  mag: number
+  disp: number
+  blurCenter: number
+  blurEdge: number
+  frost: number
+  rim: number
+  caustic: number
+  inner: number
+  topRefl: number
+  shadowOpacity: number
+  shadowSoftness: number
+  shadowOffset: number
+  stretchX: number
+  stretchY: number
+  shiftX: number
+  frostCenter?: string
+  frostEdge?: string
+  visible?: boolean
+}
+
+export type GlassOptics = {
+  refraction: number
+  restRefraction: number
+  bevelWidth: number
+  cornerRadius: number
+  magnification: number
+  dispersion: number
+  blurCenter: number
+  blurEdge: number
+  frostBlur: number
+  rimIntensity: number
+  topReflection: number
+  innerShading: number
+  causticStrength: number
+  shadowOpacity: number
+  shadowSoftness: number
+  shadowOffset: number
+}
+
+/** Defaults of the hero slider (params.ts). */
+export const sliderOptics: GlassOptics = {
+  refraction: 37,
+  restRefraction: 6,
+  bevelWidth: 62,
+  cornerRadius: 126,
+  magnification: 0,
+  dispersion: 0.12,
+  blurCenter: 0.35,
+  blurEdge: 2.2,
+  frostBlur: 4,
+  rimIntensity: 0.55,
+  topReflection: 0.3,
+  innerShading: 0.1,
+  causticStrength: 0.08,
+  shadowOpacity: 0.12,
+  shadowSoftness: 34,
+  shadowOffset: 22,
+}
+
+/**
+ * Morph between a small resting pill and the big pressed lens (engine applyPress).
+ * `press` may overshoot 0…1 with the spring; `frost` is the resting frost amount.
+ */
+export function pressedLens(
+  press: number,
+  rest: { w: number; h: number },
+  lens: { w: number; h: number },
+  frostAtRest: number,
+  o: GlassOptics = sliderOptics,
+): Omit<LensState, 'x' | 'y' | 'stretchX' | 'stretchY' | 'shiftX'> {
+  const p = Math.max(-0.12, Math.min(1.15, press))
+  const pc = saturate(press)
+  const hx = lerp(rest.w / 2, lens.w / 2, p)
+  const hy = lerp(rest.h / 2, lens.h / 2, p)
+  const frost = frostAtRest * (1 - pc)
+  const clear = 1 - frost
+  return {
+    hx,
+    hy,
+    radius: Math.min(lerp(rest.h / 2, o.cornerRadius, pc), Math.min(hx, hy) - 1),
+    bevel: Math.max(lerp(rest.h * 0.42, o.bevelWidth, pc), 2),
+    refract: lerp(o.restRefraction, o.refraction, pc) * lerp(0.06, 1, clear),
+    mag: o.magnification * pc,
+    disp: o.dispersion * clear,
+    blurCenter: lerp(o.blurCenter, o.frostBlur, frost),
+    blurEdge: lerp(o.blurEdge, o.frostBlur, frost),
+    frost,
+    rim: o.rimIntensity * lerp(0.04, 1, clear),
+    caustic: o.causticStrength * clear,
+    // A fully frosted (white) pill is flat: no inner shading bands or top dimming.
+    inner: o.innerShading * clear,
+    topRefl: o.topReflection * clear,
+    // Only clear glass casts a shadow; a frosted pill sits flat.
+    shadowOpacity: o.shadowOpacity * lerp(0.55, 1, pc) * clear,
+    shadowSoftness: o.shadowSoftness * lerp(0.6, 1, pc),
+    shadowOffset: o.shadowOffset * lerp(0.5, 1, pc),
+  }
+}
+

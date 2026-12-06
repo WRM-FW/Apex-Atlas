@@ -1,1 +1,32 @@
-ewogICJuYW1lIjogImFwZXhhdGxhcyIsCiAgInByaXZhdGUiOiB0cnVlLAogICJ2ZXJzaW9uIjogIjAuMC4wIiwKICAidHlwZSI6ICJtb2R1bGUiLAogICJzY3JpcHRzIjogewogICAgImRldiI6ICJ2aXRlIiwKICAgICJidWlsZCI6ICJ0c2MgLWIgJiYgdml0ZSBidWlsZCAmJiBub2RlIHNjcmlwdHMvY29weS1zdGF0aWMubWpzIiwKICAgICJsaW50IjogIm94bGludCIsCiAgICAicHJldmlldyI6ICJ2aXRlIHByZXZpZXciCiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgIkB1aS1zZGsvY29yZSI6ICIwLjEuMC1iZXRhLjEzIiwKICAgICJAdWktc2RrL3JlYWN0IjogIjAuMS4wLWJldGEuMTMiLAogICAgImNsc3giOiAiXjIuMS4xIiwKICAgICJsdWNpZGUtcmVhY3QiOiAiXjEuODguMCIsCiAgICAicmVhY3QiOiAiXjE5LjMuMSIsCiAgICAicmVhY3QtZG9tIjogIl4xOS4zLjEiLAogICAgInRhaWx3aW5kLW1lcmdlIjogIl4zLjcuMyIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQHRhaWx3aW5kY3NzL3ZpdGUiOiAiXjQuMy41IiwKICAgICJAdHlwZXMvbm9kZSI6ICJeMjYuNi42IiwKICAgICJAdHlwZXMvcmVhY3QiOiAiXjE5LjMuMCIsCiAgICAiQHR5cGVzL3JlYWN0LWRvbSI6ICJeMTkuMy4wIiwKICAgICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI6ICJeNi4zLjAiLAogICAgIm94bGludCI6ICJeMS45NC4wIiwKICAgICJ0YWlsd2luZGNzcyI6ICJeNC4zLjUiLAogICAgInR5cGVzY3JpcHQiOiAifjcuMC4yIiwKICAgICJ2aXRlIjogIl44LjQuMCIKICB9Cn0=
+{
+  "name": "apexatlas",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && node scripts/copy-static.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

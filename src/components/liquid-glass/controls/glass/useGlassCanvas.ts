@@ -1,1 +1,44 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmIH0gZnJvbSAncmVhY3QnCgppbXBvcnQgdHlwZSB7IEdsYXNzVmlld0hhbmRsZSwgR2xhc3NWaWV3U3BlYywgR2xhc3NWaWV3U3RhdHMgfSBmcm9tICcuL3J1bnRpbWUnCgovKioKICogUmVnaXN0ZXJzIGEgY2FudmFzIHdpdGggdGhlIHNoYXJlZCBnbGFzcyByZW5kZXJlci4gVGhlIHNwZWMgaXMgcmVhZCBmcmVzaCBldmVyeQogKiBmcmFtZSwgc28gY2FsbGVycyBrZWVwIGFuaW1hdGlvbiBzdGF0ZSBpbiByZWZzIGFuZCBzaW1wbHkgcmV0dXJuIGEgbmV3IHNwZWMuCiAqLwpleHBvcnQgZnVuY3Rpb24gdXNlR2xhc3NDYW52YXMoc3BlYzogR2xhc3NWaWV3U3BlYykgewogIGNvbnN0IGNhbnZhc1JlZiA9IHVzZVJlZjxIVE1MQ2FudmFzRWxlbWVudD4obnVsbCkKICBjb25zdCBzcGVjUmVmID0gdXNlUmVmKHNwZWMpCiAgc3BlY1JlZi5jdXJyZW50ID0gc3BlYwogIGNvbnN0IGhhbmRsZSA9IHVzZVJlZjxHbGFzc1ZpZXdIYW5kbGUgfCBudWxsPihudWxsKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgY2FudmFzID0gY2FudmFzUmVmLmN1cnJlbnQKICAgIGlmICghY2FudmFzKSByZXR1cm4KICAgIGxldCBkaXNwb3NlZCA9IGZhbHNlCiAgICAvLyBUaGUgcmVuZGVyZXIgbG9hZHMgbGF6aWx5OiBpdCBpcyB0aGUgY29udHJvbCdzIG93biBjaHVuaywgZmV0Y2hlZCB3aGVuIG9uZSBpcyBvbiB0aGUgcGFnZS4KICAgIGltcG9ydCgnLi9ydW50aW1lJykKICAgICAgLnRoZW4oKHsgZ2V0R2xhc3NSdW50aW1lIH0pID0+IGdldEdsYXNzUnVudGltZSgpKQogICAgICAudGhlbigocnVudGltZSkgPT4gcnVudGltZS5jcmVhdGVWaWV3KGNhbnZhcywgKCkgPT4gc3BlY1JlZi5jdXJyZW50KSkKICAgICAgLnRoZW4oKHZpZXcpID0+IHsKICAgICAgICBpZiAoZGlzcG9zZWQpIHZpZXcuZGlzcG9zZSgpCiAgICAgICAgZWxzZSBoYW5kbGUuY3VycmVudCA9IHZpZXcKICAgICAgfSkKICAgICAgLmNhdGNoKChlcnJvcikgPT4gY29uc29sZS53YXJuKCdMaXF1aWQgZ2xhc3MgcmVuZGVyZXIgdW5hdmFpbGFibGUnLCBlcnJvcikpCiAgICByZXR1cm4gKCkgPT4gewogICAgICBkaXNwb3NlZCA9IHRydWUKICAgICAgaGFuZGxlLmN1cnJlbnQ/LmRpc3Bvc2UoKQogICAgICBoYW5kbGUuY3VycmVudCA9IG51bGwKICAgIH0KICB9LCBbXSkKCiAgLy8gQW55IFJlYWN0IHJlbmRlciAobmV3IHByb3BzLCB0aGVtZSwgc2l6ZSkgcmVwYWludHMgb25jZS4KICB1c2VFZmZlY3QoKCkgPT4gewogICAgaGFuZGxlLmN1cnJlbnQ/LmludmFsaWRhdGUoKQogIH0pCgogIGNvbnN0IGludmFsaWRhdGUgPSB1c2VDYWxsYmFjaygoKSA9PiBoYW5kbGUuY3VycmVudD8uaW52YWxpZGF0ZSgpLCBbXSkKICAvKiogUnVubmluZyB0b3RhbHMgb2YgR1BVIHBhc3NlcyBmb3IgdGhpcyBjYW52YXMgKHplcm8gdW50aWwgdGhlIHJlbmRlcmVyIGlzIHVwKS4gKi8KICBjb25zdCBzdGF0cyA9IHVzZUNhbGxiYWNrKCgpOiBHbGFzc1ZpZXdTdGF0cyA9PiBoYW5kbGUuY3VycmVudD8uc3RhdHMoKSA/PyB7IHJlbmRlcnM6IDAsIG1zOiAwIH0sIFtdKQogIHJldHVybiB7IGNhbnZhc1JlZiwgaW52YWxpZGF0ZSwgc3RhdHMgfQp9Cg==
+import { useCallback, useEffect, useRef } from 'react'
+
+import type { GlassViewHandle, GlassViewSpec, GlassViewStats } from './runtime'
+
+/**
+ * Registers a canvas with the shared glass renderer. The spec is read fresh every
+ * frame, so callers keep animation state in refs and simply return a new spec.
+ */
+export function useGlassCanvas(spec: GlassViewSpec) {
+  const canvasRef = useRef<HTMLCanvasElement>(null)
+  const specRef = useRef(spec)
+  specRef.current = spec
+  const handle = useRef<GlassViewHandle | null>(null)
+
+  useEffect(() => {
+    const canvas = canvasRef.current
+    if (!canvas) return
+    let disposed = false
+    // The renderer loads lazily: it is the control's own chunk, fetched when one is on the page.
+    import('./runtime')
+      .then(({ getGlassRuntime }) => getGlassRuntime())
+      .then((runtime) => runtime.createView(canvas, () => specRef.current))
+      .then((view) => {
+        if (disposed) view.dispose()
+        else handle.current = view
+      })
+      .catch((error) => console.warn('Liquid glass renderer unavailable', error))
+    return () => {
+      disposed = true
+      handle.current?.dispose()
+      handle.current = null
+    }
+  }, [])
+
+  // Any React render (new props, theme, size) repaints once.
+  useEffect(() => {
+    handle.current?.invalidate()
+  })
+
+  const invalidate = useCallback(() => handle.current?.invalidate(), [])
+  /** Running totals of GPU passes for this canvas (zero until the renderer is up). */
+  const stats = useCallback((): GlassViewStats => handle.current?.stats() ?? { renders: 0, ms: 0 }, [])
+  return { canvasRef, invalidate, stats }
+}

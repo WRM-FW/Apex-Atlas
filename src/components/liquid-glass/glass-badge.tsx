@@ -1,1 +1,264 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYgfSBmcm9tICdyZWFjdCcKCmltcG9ydCB7IGRyYXdBcm91bmQsIGRyYXdEb20gfSBmcm9tICcuL2RvbS1zbmFwc2hvdCcKaW1wb3J0IHsgR2xhc3NTdHlsZXMgfSBmcm9tICcuL2dsYXNzLWxheWVyJwppbXBvcnQgeyBnZXRHbGFzc0VuZ2luZSwgcmdiQ3NzLCBzdXJmYWNlQ29sb3JPZiwgdHlwZSBHbGFzc1ZpZXcsIHR5cGUgUmdiIH0gZnJvbSAnLi9lbmdpbmUnCgpleHBvcnQgdHlwZSBHbGFzc0JhZGdlUHJvcHMgPSB7CiAgY2hpbGRyZW46IHN0cmluZwogIC8qKiBTZXBhcmF0b3IgY29sb3VyIChDU1MpLiBEZWZhdWx0OiB0aGUgdGV4dCBjb2xvdXIuICovCiAgZG90Q29sb3I/OiBzdHJpbmcKICAvKiogTG9vcHMgcGVyIHNlY29uZCBhdCByZXN0LiAqLwogIHNwZWVkPzogbnVtYmVyCiAgLyoqIE9wYWNpdHkgb2YgdGhlIHRpbnQgb3ZlciB0aGUgYmFja2Ryb3AgKDDigJMxKS4gKi8KICB0aW50PzogbnVtYmVyCiAgY2xhc3NOYW1lPzogc3RyaW5nCn0KCmNvbnN0IE9QVElPTl9VTklUUyA9IDgwCmNvbnN0IE9QVElDUyA9IChPUFRJT05fVU5JVFMgKiAxLjM1KSAvIDEyMApjb25zdCBIT1ZFUl9TUEVFRCA9IDMuNQpjb25zdCBIT1ZFUl9BQ0NFTCA9IDEuNgoKZXhwb3J0IGZ1bmN0aW9uIEdsYXNzQmFkZ2UoeyBjaGlsZHJlbiwgZG90Q29sb3IsIHNwZWVkID0gMC40LCB0aW50ID0gMC44MiwgY2xhc3NOYW1lID0gJycgfTogR2xhc3NCYWRnZVByb3BzKSB7CiAgY29uc3QgY2FudmFzUmVmID0gdXNlUmVmPEhUTUxDYW52YXNFbGVtZW50PihudWxsKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgY2FudmFzID0gY2FudmFzUmVmLmN1cnJlbnQKICAgIGNvbnN0IGhvc3QgPSBjYW52YXM/LnBhcmVudEVsZW1lbnQKICAgIGNvbnN0IGN0eCA9IGNhbnZhcz8uZ2V0Q29udGV4dCgnMmQnKQogICAgY29uc3QgZW5naW5lID0gZ2V0R2xhc3NFbmdpbmUoKQogICAgaWYgKCFjYW52YXMgfHwgIWhvc3QgfHwgIWN0eCB8fCAhZW5naW5lKSByZXR1cm4KCiAgICBsZXQgdyA9IDAKICAgIGxldCBoID0gMAogICAgbGV0IHN1cmZhY2U6IFJnYiA9IFsxLCAxLCAxXQogICAgbGV0IHBhaW50ID0gJ2JsdWUnCiAgICBsZXQgaW5rID0gJ3doaXRlJwogICAgbGV0IGRvdCA9ICd3aGl0ZScKICAgIGxldCBmb250ID0gJzYwMCAxMnB4IHNhbnMtc2VyaWYnCiAgICBsZXQgb2Zmc2V0ID0gMAogICAgbGV0IHN0aWxsID0gZmFsc2UKICAgIGxldCByYXRlID0gMQogICAgbGV0IGhvdmVyZWQgPSBmYWxzZQogICAgY29uc3Qgc25hcCA9IHsgY2FudmFzOiBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdjYW52YXMnKSwgc21hbGw6IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2NhbnZhcycpLCBzdGFsZTogdHJ1ZSwgYXQ6IDAgfQoKICAgIGNvbnN0IG1lYXN1cmUgPSAoKSA9PiB7CiAgICAgIHcgPSBob3N0Lm9mZnNldFdpZHRoCiAgICAgIGggPSBob3N0Lm9mZnNldEhlaWdodAogICAgICBjb25zdCBzID0gZW5naW5lLnJlc29sdmVDb2xvcihzdXJmYWNlQ29sb3JPZihob3N0LnBhcmVudEVsZW1lbnQpKQogICAgICBzdXJmYWNlID0gW3NbMF0sIHNbMV0sIHNbMl1dCiAgICAgIGNvbnN0IGhhZCA9ICdnbGFzc1JlYWR5JyBpbiBob3N0LmRhdGFzZXQKICAgICAgaWYgKGhhZCkgZGVsZXRlIGhvc3QuZGF0YXNldC5nbGFzc1JlYWR5CiAgICAgIGNvbnN0IHN0ID0gZ2V0Q29tcHV0ZWRTdHlsZShob3N0KQogICAgICBjb25zdCBwID0gZW5naW5lLnJlc29sdmVDb2xvcihzdC5iYWNrZ3JvdW5kQ29sb3IpCiAgICAgIGlmIChoYWQpIGhvc3QuZGF0YXNldC5nbGFzc1JlYWR5ID0gJycKICAgICAgcGFpbnQgPSByZ2JDc3MoW3BbMF0sIHBbMV0sIHBbMl1dKQogICAgICBpbmsgPSBzdC5jb2xvcgogICAgICBkb3QgPSBkb3RDb2xvciA/PyBzdC5jb2xvcgogICAgICBmb250ID0gYCR7c3QuZm9udFdlaWdodH0gJHtzdC5mb250U2l6ZX0gJHtzdC5mb250RmFtaWx5fWAKICAgICAgc25hcC5zdGFsZSA9IHRydWUKICAgIH0KCiAgICBjb25zdCB2aWV3OiBHbGFzc1ZpZXcgPSB7CiAgICAgIGNhbnZhcywKICAgICAgY3R4LAogICAgICBkaXJ0eTogdHJ1ZSwKICAgICAgdmlzaWJsZTogZmFsc2UsCiAgICAgIHN0ZXA6IChkdCwgcmVkdWNlZCkgPT4gewogICAgICAgIHN0aWxsID0gcmVkdWNlZAogICAgICAgIGlmIChyZWR1Y2VkIHx8ICF2aWV3LnZpc2libGUpIHJldHVybiBmYWxzZQogICAgICAgIHJhdGUgKz0gKChob3ZlcmVkID8gSE9WRVJfU1BFRUQgOiAxKSAtIHJhdGUpICogTWF0aC5taW4oMSwgZHQgKiBIT1ZFUl9BQ0NFTCkKICAgICAgICBvZmZzZXQgKz0gZHQgKiBzcGVlZCAqIHJhdGUKICAgICAgICByZXR1cm4gdHJ1ZQogICAgICB9LAogICAgICBsZW5zOiAocmVmcmVzaCkgPT4gewogICAgICAgIGlmIChyZWZyZXNoIHx8ICF3KSBtZWFzdXJlKCkKICAgICAgICBpZiAodyA8IDIgfHwgaCA8IDIpIHJldHVybiBudWxsCiAgICAgICAgY29uc3QgcGFkWCA9IDYKICAgICAgICBjb25zdCBwYWRUb3AgPSA4CiAgICAgICAgY29uc3QgcGFkQm90dG9tID0gTWF0aC5yb3VuZChoICogMC45ICsgNikKICAgICAgICBjb25zdCBib3ggPSBob3N0LmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpCiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgIGxlZnQ6IC1wYWRYLAogICAgICAgICAgdG9wOiAtcGFkVG9wLAogICAgICAgICAgd2lkdGg6IHcgKyAyICogcGFkWCwKICAgICAgICAgIGhlaWdodDogaCArIHBhZFRvcCArIHBhZEJvdHRvbSwKICAgICAgICAgIHVuaXQ6IGggLyBPUFRJT05fVU5JVFMsCiAgICAgICAgICBjeDogcGFkWCArIHcgLyAyLAogICAgICAgICAgY3k6IHBhZFRvcCArIGggLyAyLAogICAgICAgICAgaHg6IHcgLyAyLAogICAgICAgICAgaHk6IGggLyAyLAogICAgICAgICAgcmFkaXVzOiA5OTksCiAgICAgICAgICBib2R5WDogMCwKICAgICAgICAgIGJldmVsOiBPUFRJT05fVU5JVFMgKiAwLjQyLAogICAgICAgICAgc2hhZG93OiAwLjEsCiAgICAgICAgICBzaGFkb3dTb2Z0bmVzczogMzAgKiBPUFRJQ1MsCiAgICAgICAgICBzaGFkb3dPZmZzZXQ6IDEyICogT1BUSUNTLAogICAgICAgICAgc3RyZW5ndGg6IDEsCiAgICAgICAgICBjb2xvcjogc3VyZmFjZSwKICAgICAgICAgIHN1cmZhY2UsCiAgICAgICAgICBlZGdlQ2xlYXI6IDAsCiAgICAgICAgICByZWZyYWN0aW9uOiB7CiAgICAgICAgICAgIHBhaW50OiAoYmFjaykgPT4gewogICAgICAgICAgICAgIGNvbnN0IGRwciA9IGJhY2suZ2V0VHJhbnNmb3JtKCkuYQogICAgICAgICAgICAgIGJhY2sudHJhbnNsYXRlKHBhZFgsIHBhZFRvcCkKICAgICAgICAgICAgICAvLyBXaGF0IHNpdHMgYmVoaW5kIHRoZSBiYWRnZSwgcGFpbnRlZCBhdCBhIHF1YXJ0ZXIgcmVzb2x1dGlvbjogYSBjaGVhcCBibHVyLgogICAgICAgICAgICAgIGNvbnN0IG5vdyA9IHBlcmZvcm1hbmNlLm5vdygpCiAgICAgICAgICAgICAgY29uc3QgVyA9IGJhY2suY2FudmFzLndpZHRoCiAgICAgICAgICAgICAgY29uc3QgSCA9IGJhY2suY2FudmFzLmhlaWdodAogICAgICAgICAgICAgIGlmIChzbmFwLnN0YWxlIHx8IG5vdyAtIHNuYXAuYXQgPiA1MDApIHsKICAgICAgICAgICAgICAgIHNuYXAuc3RhbGUgPSBmYWxzZQogICAgICAgICAgICAgICAgc25hcC5hdCA9IG5vdwogICAgICAgICAgICAgICAgY29uc3Qgc3cgPSBNYXRoLm1heCgxLCBNYXRoLnJvdW5kKFcgLyA0KSkKICAgICAgICAgICAgICAgIGNvbnN0IHNoID0gTWF0aC5tYXgoMSwgTWF0aC5yb3VuZChIIC8gNCkpCiAgICAgICAgICAgICAgICBzbmFwLnNtYWxsLndpZHRoID0gc3cKICAgICAgICAgICAgICAgIHNuYXAuc21hbGwuaGVpZ2h0ID0gc2gKICAgICAgICAgICAgICAgIGNvbnN0IHNjID0gc25hcC5zbWFsbC5nZXRDb250ZXh0KCcyZCcpCiAgICAgICAgICAgICAgICBpZiAoc2MpIHsKICAgICAgICAgICAgICAgICAgc2Muc2V0VHJhbnNmb3JtKGRwciAvIDQsIDAsIDAsIGRwciAvIDQsIChwYWRYICogZHByKSAvIDQsIChwYWRUb3AgKiBkcHIpIC8gNCkKICAgICAgICAgICAgICAgICAgc2MuZmlsbFN0eWxlID0gcmdiQ3NzKHN1cmZhY2UpCiAgICAgICAgICAgICAgICAgIHNjLmZpbGxSZWN0KC1wYWRYLCAtcGFkVG9wLCBXLCBIKQogICAgICAgICAgICAgICAgICBjb25zdCByb290ID0gaG9zdC5vZmZzZXRQYXJlbnQgPz8gZG9jdW1lbnQuYm9keQogICAgICAgICAgICAgICAgICBkcmF3RG9tKHNjLCByb290LCB7CiAgICAgICAgICAgICAgICAgICAgb3JpZ2luOiB7IGxlZnQ6IGJveC5sZWZ0LCB0b3A6IGJveC50b3AgfSwKICAgICAgICAgICAgICAgICAgICByZWdpb246IHsgbGVmdDogYm94LmxlZnQgLSBwYWRYLCB0b3A6IGJveC50b3AgLSBwYWRUb3AsIHJpZ2h0OiBib3gucmlnaHQgKyBwYWRYLCBib3R0b206IGJveC5ib3R0b20gKyBwYWRCb3R0b20gfSwKICAgICAgICAgICAgICAgICAgICBza2lwOiAoZWwpID0+IGVsID09PSBob3N0LAogICAgICAgICAgICAgICAgICAgIG9uU3RhbGU6ICgpID0+IHsKICAgICAgICAgICAgICAgICAgICAgIHNuYXAuc3RhbGUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICB2aWV3LmRpcnR5ID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgZW5naW5lLndha2UoKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIGJhY2suc2F2ZSgpCiAgICAgICAgICAgICAgYmFjay5zZXRUcmFuc2Zvcm0oMSwgMCwgMCwgMSwgMCwgMCkKICAgICAgICAgICAgICBiYWNrLmltYWdlU21vb3RoaW5nUXVhbGl0eSA9ICdoaWdoJwogICAgICAgICAgICAgIGJhY2suZHJhd0ltYWdlKHNuYXAuc21hbGwsIDAsIDAsIFcsIEgpCiAgICAgICAgICAgICAgYmFjay5yZXN0b3JlKCkKICAgICAgICAgICAgICBiYWNrLmdsb2JhbEFscGhhID0gdGludAogICAgICAgICAgICAgIGJhY2suZmlsbFN0eWxlID0gcGFpbnQKICAgICAgICAgICAgICBiYWNrLmZpbGxSZWN0KC1wYWRYLCAtcGFkVG9wLCB3ICsgMiAqIHBhZFgsIGggKyBwYWRUb3AgKyBwYWRCb3R0b20pCiAgICAgICAgICAgICAgYmFjay5nbG9iYWxBbHBoYSA9IDEKICAgICAgICAgICAgICBiYWNrLmZvbnQgPSBmb250CiAgICAgICAgICAgICAgYmFjay50ZXh0QmFzZWxpbmUgPSAnbWlkZGxlJwogICAgICAgICAgICAgIGJhY2suZmlsbFN0eWxlID0gaW5rCiAgICAgICAgICAgICAgY29uc3QgbWlkID0gaCAvIDIgKyAwLjUKICAgICAgICAgICAgICBpZiAoc3RpbGwpIHsKICAgICAgICAgICAgICAgIGJhY2sudGV4dEFsaWduID0gJ2NlbnRlcicKICAgICAgICAgICAgICAgIGJhY2suZmlsbFRleHQoY2hpbGRyZW4sIHcgLyAyLCBtaWQpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgY29uc3QgdHcgPSBiYWNrLm1lYXN1cmVUZXh0KGNoaWxkcmVuKS53aWR0aCArIDEyCiAgICAgICAgICAgICAgYmFjay50ZXh0QWxpZ24gPSAnbGVmdCcKICAgICAgICAgICAgICBmb3IgKGxldCB4ID0gLSgob2Zmc2V0ICUgMSkgKiB0dykgLSB0dzsgeCA8IHcgKyB0dzsgeCArPSB0dykgewogICAgICAgICAgICAgICAgYmFjay5maWxsU3R5bGUgPSBpbmsKICAgICAgICAgICAgICAgIGJhY2suZmlsbFRleHQoY2hpbGRyZW4sIHggKyA2LCBtaWQpCiAgICAgICAgICAgICAgICBiYWNrLmZpbGxTdHlsZSA9IGRvdAogICAgICAgICAgICAgICAgYmFjay5maWxsUmVjdCh4IC0gMiwgaCAvIDIgLSAxLjUsIDQsIDQpCiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICAgICByZWZyYWN0OiAyMiAqIE9QVElDUywKICAgICAgICAgICAgbWFnbmlmeTogMC4xLAogICAgICAgICAgICBkaXNwZXJzaW9uOiAwLjEyLAogICAgICAgICAgICBibHVyQ2VudGVyOiAwLAogICAgICAgICAgICBibHVyRWRnZTogMi4yLAogICAgICAgICAgICBmcm9zdDogMCwKICAgICAgICAgIH0sCiAgICAgICAgICBjdXJzb3JMaWdodDogdHJ1ZSwKICAgICAgICAgIHBvaW50ZXJMaWdodDogdHJ1ZSwKICAgICAgICAgIC8vIFdoYXQgdGhlIHJpbSBvZiBhIGNsZWFyIGJhZGdlIG1pcnJvcnM6IHRoZSBwYWdlIGFyb3VuZCBpdC4gQSBiYWRnZSBpbiBpdHMgb3duCiAgICAgICAgICAvLyBjb2xvdXIgKGB0aW50YCBhYm92ZSBhIGNsZWFyIGJ1dHRvbidzIDAuNikgbWlycm9ycyBub3RoaW5nLgogICAgICAgICAgcmVmbGVjdGlvbjoKICAgICAgICAgICAgdGludCA+IDAuNgogICAgICAgICAgICAgID8gdW5kZWZpbmVkCiAgICAgICAgICAgICAgOiB7CiAgICAgICAgICAgICAgICAgIGhlaWdodDogaCwKICAgICAgICAgICAgICAgICAgcGFpbnQ6IChhcm91bmQsIHJlYWNoKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgZHJhd0Fyb3VuZChhcm91bmQsIGRvY3VtZW50LmJvZHksIHsgbGVmdDogYm94LmxlZnQgLSBwYWRYLCB0b3A6IGJveC50b3AgLSBwYWRUb3AsIHdpZHRoOiB3ICsgMiAqIHBhZFgsIGhlaWdodDogaCArIHBhZFRvcCArIHBhZEJvdHRvbSB9LCByZWFjaCwgewogICAgICAgICAgICAgICAgICAgICAgc2tpcDogKGVsKSA9PiBlbCA9PT0gaG9zdCB8fCBlbC5oYXNBdHRyaWJ1dGUoJ2RhdGEtZ2xhc3Mtc2tpcCcpLAogICAgICAgICAgICAgICAgICAgICAgb25TdGFsZTogZGlydHksCiAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICBzY3JlZW5YOiBib3gubGVmdCArIHcgLyAyLAogICAgICAgICAgc2NyZWVuWTogYm94LnRvcCArIGggLyAyLAogICAgICAgIH0KICAgICAgfSwKICAgICAgZHJhd246ICgpID0+IHsKICAgICAgICBob3N0LmRhdGFzZXQuZ2xhc3NSZWFkeSA9ICcnCiAgICAgIH0sCiAgICAgIGxvc3Q6ICgpID0+IHsKICAgICAgICBkZWxldGUgaG9zdC5kYXRhc2V0LmdsYXNzUmVhZHkKICAgICAgfSwKICAgIH0KCiAgICBjb25zdCBkaXJ0eSA9ICgpID0+IHsKICAgICAgdmlldy5kaXJ0eSA9IHRydWUKICAgICAgZW5naW5lLndha2UoKQogICAgfQogICAgY29uc3QgaW8gPSBuZXcgSW50ZXJzZWN0aW9uT2JzZXJ2ZXIoKFtlbnRyeV0pID0+IHsKICAgICAgdmlldy52aXNpYmxlID0gZW50cnkuaXNJbnRlcnNlY3RpbmcKICAgICAgZGlydHkoKQogICAgfSkKICAgIGlvLm9ic2VydmUoaG9zdCkKICAgIGNvbnN0IHJvID0gbmV3IFJlc2l6ZU9ic2VydmVyKGRpcnR5KQogICAgcm8ub2JzZXJ2ZShob3N0KQogICAgY29uc3QgcGFyZW50ID0gaG9zdC5vZmZzZXRQYXJlbnQKICAgIGlmIChwYXJlbnQpIHJvLm9ic2VydmUocGFyZW50KQogICAgY29uc3QgZW50ZXIgPSAoZTogRXZlbnQpID0+IHsKICAgICAgaWYgKChlIGFzIFBvaW50ZXJFdmVudCkucG9pbnRlclR5cGUgPT09ICdtb3VzZScpIGhvdmVyZWQgPSB0cnVlCiAgICB9CiAgICBjb25zdCBsZWF2ZSA9ICgpID0+IHsKICAgICAgaG92ZXJlZCA9IGZhbHNlCiAgICB9CiAgICBwYXJlbnQ/LmFkZEV2ZW50TGlzdGVuZXIoJ3BvaW50ZXJlbnRlcicsIGVudGVyKQogICAgcGFyZW50Py5hZGRFdmVudExpc3RlbmVyKCdwb2ludGVybGVhdmUnLCBsZWF2ZSkKICAgIGVuZ2luZS5hZGQodmlldykKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGVuZ2luZS5yZW1vdmUodmlldykKICAgICAgY3R4LmNsZWFyUmVjdCgwLCAwLCBjYW52YXMud2lkdGgsIGNhbnZhcy5oZWlnaHQpCiAgICAgIGlvLmRpc2Nvbm5lY3QoKQogICAgICByby5kaXNjb25uZWN0KCkKICAgICAgcGFyZW50Py5yZW1vdmVFdmVudExpc3RlbmVyKCdwb2ludGVyZW50ZXInLCBlbnRlcikKICAgICAgcGFyZW50Py5yZW1vdmVFdmVudExpc3RlbmVyKCdwb2ludGVybGVhdmUnLCBsZWF2ZSkKICAgICAgZGVsZXRlIGhvc3QuZGF0YXNldC5nbGFzc1JlYWR5CiAgICB9CiAgfSwgW2NoaWxkcmVuLCBkb3RDb2xvciwgc3BlZWQsIHRpbnRdKQoKICByZXR1cm4gKAogICAgPHNwYW4KICAgICAgZGF0YS1nbGFzcy1ob3N0PSIiCiAgICAgIGNsYXNzTmFtZT17YHBvaW50ZXItZXZlbnRzLW5vbmUgaW5saW5lLWZsZXggaC1bMjJweF0gdy0xNiBpdGVtcy1jZW50ZXIgb3ZlcmZsb3ctdmlzaWJsZSByb3VuZGVkLWZ1bGwgYmctWyMzMjkxRkZdIHRleHQteHMgbGVhZGluZy1ub25lIGZvbnQtc2VtaWJvbGQgdHJhY2tpbmctWy0wLjAxZW1dIFs6d2hlcmUoJildOnRleHQtd2hpdGUgJHtjbGFzc05hbWV9YH0KICAgID4KICAgICAgPEdsYXNzU3R5bGVzIC8+CiAgICAgIDxjYW52YXMKICAgICAgICByZWY9e2NhbnZhc1JlZn0KICAgICAgICBhcmlhLWhpZGRlbgogICAgICAgIHN0eWxlPXt7IHBvc2l0aW9uOiAnYWJzb2x1dGUnLCBtYXhXaWR0aDogJ25vbmUnLCBwb2ludGVyRXZlbnRzOiAnbm9uZScsIHdpZHRoOiAwLCBoZWlnaHQ6IDAgfX0KICAgICAgLz4KICAgICAgPHNwYW4gY2xhc3NOYW1lPSJzci1vbmx5Ij57Y2hpbGRyZW59PC9zcGFuPgogICAgICB7LyogQ1NTIGZhbGxiYWNrIHVudGlsIHRoZSBnbGFzcyBkcmF3cyAoYW5kIHdpdGhvdXQgV2ViR0wyKS4gKi99CiAgICAgIDxzcGFuCiAgICAgICAgYXJpYS1oaWRkZW4KICAgICAgICBkYXRhLWdsYXNzLWZhbGxiYWNrPSIiCiAgICAgICAgY2xhc3NOYW1lPSJmbGV4IHctZnVsbCBvdmVyZmxvdy1oaWRkZW4gcm91bmRlZC1mdWxsIFttYXNrLWltYWdlOmxpbmVhci1ncmFkaWVudCh0b19yaWdodCx0cmFuc3BhcmVudCwjMDAwXzE4JSwjMDAwXzgyJSx0cmFuc3BhcmVudCldIG1vdGlvbi1yZWR1Y2U6aGlkZGVuIgogICAgICA+CiAgICAgICAgPHNwYW4gZGF0YS1nbGFzcy1tYXJxdWVlPSIiIGNsYXNzTmFtZT0iZmxleCB3LW1heCBzaHJpbmstMCBpdGVtcy1jZW50ZXIiPgogICAgICAgICAge0FycmF5LmZyb20oeyBsZW5ndGg6IDQgfSwgKF8sIGkpID0+ICgKICAgICAgICAgICAgPHNwYW4ga2V5PXtpfSBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIj4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InB4LTEiPntjaGlsZHJlbn08L3NwYW4+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJzaXplLTEiIHN0eWxlPXt7IGJhY2tncm91bmQ6IGRvdENvbG9yID8/ICdjdXJyZW50Q29sb3InIH19IC8+CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICkpfQogICAgICAgIDwvc3Bhbj4KICAgICAgPC9zcGFuPgogICAgICA8c3BhbiBhcmlhLWhpZGRlbiBkYXRhLWdsYXNzLWZhbGxiYWNrPSIiIGNsYXNzTmFtZT0iaGlkZGVuIHctZnVsbCB0ZXh0LWNlbnRlciBtb3Rpb24tcmVkdWNlOmJsb2NrIj4KICAgICAgICB7Y2hpbGRyZW59CiAgICAgIDwvc3Bhbj4KICAgIDwvc3Bhbj4KICApCn0KCmV4cG9ydCBkZWZhdWx0IEdsYXNzQmFkZ2UK
+import { useEffect, useRef } from 'react'
+
+import { drawAround, drawDom } from './dom-snapshot'
+import { GlassStyles } from './glass-layer'
+import { getGlassEngine, rgbCss, surfaceColorOf, type GlassView, type Rgb } from './engine'
+
+export type GlassBadgeProps = {
+  children: string
+  /** Separator colour (CSS). Default: the text colour. */
+  dotColor?: string
+  /** Loops per second at rest. */
+  speed?: number
+  /** Opacity of the tint over the backdrop (0–1). */
+  tint?: number
+  className?: string
+}
+
+const OPTION_UNITS = 80
+const OPTICS = (OPTION_UNITS * 1.35) / 120
+const HOVER_SPEED = 3.5
+const HOVER_ACCEL = 1.6
+
+export function GlassBadge({ children, dotColor, speed = 0.4, tint = 0.82, className = '' }: GlassBadgeProps) {
+  const canvasRef = useRef<HTMLCanvasElement>(null)
+
+  useEffect(() => {
+    const canvas = canvasRef.current
+    const host = canvas?.parentElement
+    const ctx = canvas?.getContext('2d')
+    const engine = getGlassEngine()
+    if (!canvas || !host || !ctx || !engine) return
+
+    let w = 0
+    let h = 0
+    let surface: Rgb = [1, 1, 1]
+    let paint = 'blue'
+    let ink = 'white'
+    let dot = 'white'
+    let font = '600 12px sans-serif'
+    let offset = 0
+    let still = false
+    let rate = 1
+    let hovered = false
+    const snap = { canvas: document.createElement('canvas'), small: document.createElement('canvas'), stale: true, at: 0 }
+
+    const measure = () => {
+      w = host.offsetWidth
+      h = host.offsetHeight
+      const s = engine.resolveColor(surfaceColorOf(host.parentElement))
+      surface = [s[0], s[1], s[2]]
+      const had = 'glassReady' in host.dataset
+      if (had) delete host.dataset.glassReady
+      const st = getComputedStyle(host)
+      const p = engine.resolveColor(st.backgroundColor)
+      if (had) host.dataset.glassReady = ''
+      paint = rgbCss([p[0], p[1], p[2]])
+      ink = st.color
+      dot = dotColor ?? st.color
+      font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`
+      snap.stale = true
+    }
+
+    const view: GlassView = {
+      canvas,
+      ctx,
+      dirty: true,
+      visible: false,
+      step: (dt, reduced) => {
+        still = reduced
+        if (reduced || !view.visible) return false
+        rate += ((hovered ? HOVER_SPEED : 1) - rate) * Math.min(1, dt * HOVER_ACCEL)
+        offset += dt * speed * rate
+        return true
+      },
+      lens: (refresh) => {
+        if (refresh || !w) measure()
+        if (w < 2 || h < 2) return null
+        const padX = 6
+        const padTop = 8
+        const padBottom = Math.round(h * 0.9 + 6)
+        const box = host.getBoundingClientRect()
+        return {
+          left: -padX,
+          top: -padTop,
+          width: w + 2 * padX,
+          height: h + padTop + padBottom,
+          unit: h / OPTION_UNITS,
+          cx: padX + w / 2,
+          cy: padTop + h / 2,
+          hx: w / 2,
+          hy: h / 2,
+          radius: 999,
+          bodyX: 0,
+          bevel: OPTION_UNITS * 0.42,
+          shadow: 0.1,
+          shadowSoftness: 30 * OPTICS,
+          shadowOffset: 12 * OPTICS,
+          strength: 1,
+          color: surface,
+          surface,
+          edgeClear: 0,
+          refraction: {
+            paint: (back) => {
+              const dpr = back.getTransform().a
+              back.translate(padX, padTop)
+              // What sits behind the badge, painted at a quarter resolution: a cheap blur.
+              const now = performance.now()
+              const W = back.canvas.width
+              const H = back.canvas.height
+              if (snap.stale || now - snap.at > 500) {
+                snap.stale = false
+                snap.at = now
+                const sw = Math.max(1, Math.round(W / 4))
+                const sh = Math.max(1, Math.round(H / 4))
+                snap.small.width = sw
+                snap.small.height = sh
+                const sc = snap.small.getContext('2d')
+                if (sc) {
+                  sc.setTransform(dpr / 4, 0, 0, dpr / 4, (padX * dpr) / 4, (padTop * dpr) / 4)
+                  sc.fillStyle = rgbCss(surface)
+                  sc.fillRect(-padX, -padTop, W, H)
+                  const root = host.offsetParent ?? document.body
+                  drawDom(sc, root, {
+                    origin: { left: box.left, top: box.top },
+                    region: { left: box.left - padX, top: box.top - padTop, right: box.right + padX, bottom: box.bottom + padBottom },
+                    skip: (el) => el === host,
+                    onStale: () => {
+                      snap.stale = true
+                      view.dirty = true
+                      engine.wake()
+                    },
+                  })
+                }
+              }
+              back.save()
+              back.setTransform(1, 0, 0, 1, 0, 0)
+              back.imageSmoothingQuality = 'high'
+              back.drawImage(snap.small, 0, 0, W, H)
+              back.restore()
+              back.globalAlpha = tint
+              back.fillStyle = paint
+              back.fillRect(-padX, -padTop, w + 2 * padX, h + padTop + padBottom)
+              back.globalAlpha = 1
+              back.font = font
+              back.textBaseline = 'middle'
+              back.fillStyle = ink
+              const mid = h / 2 + 0.5
+              if (still) {
+                back.textAlign = 'center'
+                back.fillText(children, w / 2, mid)
+                return
+              }
+              const tw = back.measureText(children).width + 12
+              back.textAlign = 'left'
+              for (let x = -((offset % 1) * tw) - tw; x < w + tw; x += tw) {
+                back.fillStyle = ink
+                back.fillText(children, x + 6, mid)
+                back.fillStyle = dot
+                back.fillRect(x - 2, h / 2 - 1.5, 4, 4)
+              }
+            },
+            refract: 22 * OPTICS,
+            magnify: 0.1,
+            dispersion: 0.12,
+            blurCenter: 0,
+            blurEdge: 2.2,
+            frost: 0,
+          },
+          cursorLight: true,
+          pointerLight: true,
+          // What the rim of a clear badge mirrors: the page around it. A badge in its own
+          // colour (`tint` above a clear button's 0.6) mirrors nothing.
+          reflection:
+            tint > 0.6
+              ? undefined
+              : {
+                  height: h,
+                  paint: (around, reach) => {
+                    drawAround(around, document.body, { left: box.left - padX, top: box.top - padTop, width: w + 2 * padX, height: h + padTop + padBottom }, reach, {
+                      skip: (el) => el === host || el.hasAttribute('data-glass-skip'),
+                      onStale: dirty,
+                    })
+                  },
+                },
+          screenX: box.left + w / 2,
+          screenY: box.top + h / 2,
+        }
+      },
+      drawn: () => {
+        host.dataset.glassReady = ''
+      },
+      lost: () => {
+        delete host.dataset.glassReady
+      },
+    }
+
+    const dirty = () => {
+      view.dirty = true
+      engine.wake()
+    }
+    const io = new IntersectionObserver(([entry]) => {
+      view.visible = entry.isIntersecting
+      dirty()
+    })
+    io.observe(host)
+    const ro = new ResizeObserver(dirty)
+    ro.observe(host)
+    const parent = host.offsetParent
+    if (parent) ro.observe(parent)
+    const enter = (e: Event) => {
+      if ((e as PointerEvent).pointerType === 'mouse') hovered = true
+    }
+    const leave = () => {
+      hovered = false
+    }
+    parent?.addEventListener('pointerenter', enter)
+    parent?.addEventListener('pointerleave', leave)
+    engine.add(view)
+    return () => {
+      engine.remove(view)
+      ctx.clearRect(0, 0, canvas.width, canvas.height)
+      io.disconnect()
+      ro.disconnect()
+      parent?.removeEventListener('pointerenter', enter)
+      parent?.removeEventListener('pointerleave', leave)
+      delete host.dataset.glassReady
+    }
+  }, [children, dotColor, speed, tint])
+
+  return (
+    <span
+      data-glass-host=""
+      className={`pointer-events-none inline-flex h-[22px] w-16 items-center overflow-visible rounded-full bg-[#3291FF] text-xs leading-none font-semibold tracking-[-0.01em] [:where(&)]:text-white ${className}`}
+    >
+      <GlassStyles />
+      <canvas
+        ref={canvasRef}
+        aria-hidden
+        style={{ position: 'absolute', maxWidth: 'none', pointerEvents: 'none', width: 0, height: 0 }}
+      />
+      <span className="sr-only">{children}</span>
+      {/* CSS fallback until the glass draws (and without WebGL2). */}
+      <span
+        aria-hidden
+        data-glass-fallback=""
+        className="flex w-full overflow-hidden rounded-full [mask-image:linear-gradient(to_right,transparent,#000_18%,#000_82%,transparent)] motion-reduce:hidden"
+      >
+        <span data-glass-marquee="" className="flex w-max shrink-0 items-center">
+          {Array.from({ length: 4 }, (_, i) => (
+            <span key={i} className="flex items-center">
+              <span className="px-1">{children}</span>
+              <span className="size-1" style={{ background: dotColor ?? 'currentColor' }} />
+            </span>
+          ))}
+        </span>
+      </span>
+      <span aria-hidden data-glass-fallback="" className="hidden w-full text-center motion-reduce:block">
+        {children}
+      </span>
+    </span>
+  )
+}
+
+export default GlassBadge

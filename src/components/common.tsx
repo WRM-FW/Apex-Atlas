@@ -1,1 +1,43 @@
-aW1wb3J0IHsgYXJjaE9mIH0gZnJvbSAnQC9saWIvZGF0YScKCmV4cG9ydCBmdW5jdGlvbiBMb2FkaW5nKHsgbXNnIH06IHsgbXNnPzogc3RyaW5nIH0pIHsKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9ImxvYWRpbmciPgogICAgICA8ZGl2IGNsYXNzTmFtZT0ic3Bpbm5lciI+PC9kaXY+CiAgICAgIHttc2cgfHwgJ+WKoOi9veS4reKApid9CiAgICA8L2Rpdj4KICApCn0KCmV4cG9ydCBmdW5jdGlvbiBMb2FkRXJyb3IoeyBlcnJvciB9OiB7IGVycm9yOiBFcnJvciB9KSB7CiAgcmV0dXJuICgKICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0iZXJyIGZhZGUiPgogICAgICA8aDI+6aG16Z2i5Yqg6L295aSx6LSlPC9oMj4KICAgICAgPHA+e2Vycm9yLm1lc3NhZ2V9PC9wPgogICAgICA8cD4KICAgICAgICDlpoLmnpzkvaDlnKjmnKzlnLDnm7TmjqXlj4zlh7vmiZPlvIAgPGNvZGU+aW5kZXguaHRtbDwvY29kZT7vvIzmtY/op4jlmajkvJrnpoHmraLor7vlj5bmlbDmja7mlofku7bjgIIg6K+35Zyo6aG555uu55uu5b2V5LiL5ZCv5Yqo5LiA5Liq5pys5Zyw5pyN5Yqh5Zmo77yI5L6L5aaCeycgJ30KICAgICAgICA8Y29kZT5weXRob24gLW0gaHR0cC5zZXJ2ZXIgODA4MDwvY29kZT7vvInlkI7orr/pl64gPGNvZGU+aHR0cDovL2xvY2FsaG9zdDo4MDgwPC9jb2RlPuOAggogICAgICA8L3A+CiAgICA8L3NlY3Rpb24+CiAgKQp9CgpleHBvcnQgZnVuY3Rpb24gUGlwcyh7IG4sIG1heCA9IDUgfTogeyBuOiBudW1iZXI7IG1heD86IG51bWJlciB9KSB7CiAgcmV0dXJuICgKICAgIDxzcGFuIGNsYXNzTmFtZT0icGlwcyI+CiAgICAgIHtBcnJheS5mcm9tKHsgbGVuZ3RoOiBtYXggfSwgKF8sIGkpID0+ICgKICAgICAgICA8c3BhbiBrZXk9e2l9IGNsYXNzTmFtZT17J3BpcCcgKyAoaSArIDEgPD0gbiA/ICcgb24nIDogJycpfT48L3NwYW4+CiAgICAgICkpfQogICAgPC9zcGFuPgogICkKfQoKZXhwb3J0IGZ1bmN0aW9uIEFyY2hDaGlwKHsgaWQgfTogeyBpZDogc3RyaW5nIH0pIHsKICBjb25zdCBhID0gYXJjaE9mKGlkKQogIHJldHVybiAoCiAgICA8c3BhbiBjbGFzc05hbWU9InRhZ2xpbmUiPgogICAgICA8c3BhbiBjbGFzc05hbWU9ImRvdCIgc3R5bGU9e3sgYmFja2dyb3VuZDogYS5jb2xvciB9fT48L3NwYW4+CiAgICAgIHthLnpofQogICAgPC9zcGFuPgogICkKfQo=
+import { archOf } from '@/lib/data'
+
+export function Loading({ msg }: { msg?: string }) {
+  return (
+    <div className="loading">
+      <div className="spinner"></div>
+      {msg || '加载中…'}
+    </div>
+  )
+}
+
+export function LoadError({ error }: { error: Error }) {
+  return (
+    <section className="err fade">
+      <h2>页面加载失败</h2>
+      <p>{error.message}</p>
+      <p>
+        如果你在本地直接双击打开 <code>index.html</code>，浏览器会禁止读取数据文件。 请在项目目录下启动一个本地服务器（例如{' '}
+        <code>python -m http.server 8080</code>）后访问 <code>http://localhost:8080</code>。
+      </p>
+    </section>
+  )
+}
+
+export function Pips({ n, max = 5 }: { n: number; max?: number }) {
+  return (
+    <span className="pips">
+      {Array.from({ length: max }, (_, i) => (
+        <span key={i} className={'pip' + (i + 1 <= n ? ' on' : '')}></span>
+      ))}
+    </span>
+  )
+}
+
+export function ArchChip({ id }: { id: string }) {
+  const a = archOf(id)
+  return (
+    <span className="tagline">
+      <span className="dot" style={{ background: a.color }}></span>
+      {a.zh}
+    </span>
+  )
+}

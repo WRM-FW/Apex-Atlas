@@ -1,1 +1,119 @@
-J3VzZSBjbGllbnQnCgovLyBHbGFzc0NhcmQg4oCUIGEgY2FyZCBtYWRlIG9mIGxpcXVpZCBnbGFzcy4gWW91ciBjb250ZW50IHNpdHMgb24gaXQ7IGl0cyBmYWNlIGZyb3N0cyBhbmQKLy8gdGludHMgd2hhdGV2ZXIgbGllcyBiZWhpbmQgdGhlIGNhcmQsIHNvIHRoZSB0ZXh0IHN0YXlzIHJlYWRhYmxlLCBhbmQgaXRzIHJpbSBwdWxscyBpdAovLyB0b3dhcmRzIHRoZSBjZW50cmUuCi8vCi8vICAgPEdsYXNzQ2FyZCBjbGFzc05hbWU9InctNjQgcC01Ij7igKY8L0dsYXNzQ2FyZD4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBmcm9zdGVkIGdsYXNzCi8vICAgPEdsYXNzQ2FyZCBsaXZlIGNsYXNzTmFtZT0ic2l6ZS00NCBwLTQiPuKApjwvR2xhc3NDYXJkPiAgICAgICAgICAgICAgICAgICAgICAvLyBzb21ldGhpbmcgbW92ZXMgYmVoaW5kIGl0Ci8vICAgPEdsYXNzQ2FyZCBibHVyPXswfSB0aW50PXswLjN9IGNsYXNzTmFtZT0idy02NCBwLTUiPuKApjwvR2xhc3NDYXJkPiAgICAgICAgICAvLyBjbGVhcmVyIGdsYXNzCi8vICAgPEdsYXNzQ2FyZCBtYXRlcmlhbD0idGludGVkIiBjbGFzc05hbWU9ImJnLXNreS01MDAgcC01IHRleHQtd2hpdGUiPuKApjwvR2xhc3NDYXJkPgovLwovLyBUaGUgZ2xhc3MgdGFrZXMgdGhlIGNhcmQncyBjb3JuZXJzIChyb3VuZGVkLVsyOHB4XSB1bmxlc3MgeW91IGJyaW5nIGEgYHJvdW5kZWQtKmAgY2xhc3MpCi8vIGFuZCBzdGF5cyBzdGlsbCB1bmRlciB0aGUgcG9pbnRlcjogYSBjYXJkIGhvbGRzIGNvbnRlbnQsIGl0IGlzIG5vdCBhIGJ1dHRvbi4gU2l6ZSBhbmQKLy8gcGFkZGluZyBhcmUgeW91cnMsIHdpdGggY2xhc3Nlcy4gQ09QWSBWRVJCQVRJTS4gTUlUIOKAlCBodHRwczovL2dpdGh1Yi5jb20vYmlsYWxndXJzZW4vbGlxdWlkLWdsYXNzCgppbXBvcnQgeyB1c2VNZW1vLCB0eXBlIENTU1Byb3BlcnRpZXMsIHR5cGUgSFRNTEF0dHJpYnV0ZXMsIHR5cGUgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnCgppbXBvcnQgeyBHbGFzc0xheWVyLCB0eXBlIEdsYXNzTWF0ZXJpYWwsIHR5cGUgR2xhc3NPcHRpY3MgfSBmcm9tICcuL2dsYXNzLWxheWVyJwoKZXhwb3J0IHR5cGUgR2xhc3NDYXJkUHJvcHMgPSB7CiAgY2hpbGRyZW4/OiBSZWFjdE5vZGUKICAvKiogR2xhc3MgbG9vay4gRGVmYXVsdCBgY2xlYXJgOiBmcm9zdHMgYW5kIGJlbmRzIHdoYXQgaXMgYmVoaW5kLiBgdGludGVkYCB0YWtlcyB0aGUgY2FyZCdzIG93biBiYWNrZ3JvdW5kIGNvbG91ci4gKi8KICBtYXRlcmlhbD86IEdsYXNzTWF0ZXJpYWwKICAvKiogQ2xlYXIgZ2xhc3M6IGhvdyBtdWNoIHRpbnQgY292ZXJzIHRoZSBiYWNrZHJvcCAoMOKAkzEpLiBEZWZhdWx0OiAwLjg1IG9mIHdoaXRlIG9uIGEgbGlnaHQgcGFnZSwgMC42MiBvZiBhIGRhcmsgZ3JleSBvbiBhIGRhcmsgb25lOyB5b3VycyBhcHBsaWVzIHRvIGJvdGguICovCiAgdGludD86IG51bWJlcgogIC8qKiBDbGVhciBnbGFzczogaG93IG11Y2ggdGhlIGJhY2tkcm9wIGlzIGZyb3N0ZWQsIGluIHB4IGxpa2UgQ1NTIGBibHVyKClgIChkZWZhdWx0IDMpLiBgMGAgc2hvd3MgaXQgc2hhcnAuICovCiAgYmx1cj86IG51bWJlcgogIC8qKiBSZXBhaW50IHRoZSBiYWNrZHJvcCBldmVyeSBmcmFtZSwgZm9yIGNvbnRlbnQgdGhhdCBtb3ZlcyBiZWhpbmQgdGhlIGNhcmQuIEl0IHRoZW4gZHJhd3Mgd2hpbGUgb24gc2NyZWVuLiAqLwogIGxpdmU/OiBib29sZWFuCiAgLyoqIEZpbmUtdHVuaW5nIG9mIHRoZSBnbGFzczogdGludCBjb2xvdXIsIGEgcmltIGxpbmUsIGZyb3N0IG1peCwgYmVuZCwgbGlnaHQgYW5kIHNoYWRvdy4gTWVyZ2VkIG92ZXIgdGhlIGNhcmQncyBvd24uICovCiAgb3B0aWNzPzogR2xhc3NPcHRpY3MKICBjbGFzc05hbWU/OiBzdHJpbmcKfSAmIE9taXQ8SFRNTEF0dHJpYnV0ZXM8SFRNTERpdkVsZW1lbnQ+LCAnY2hpbGRyZW4nIHwgJ2NsYXNzTmFtZSc+CgovLyBUaGUgY2FyZCdzIG93biBnbGFzczogdGhlIHJpbSBwdWxscyB0aGUgYmFja2Ryb3AgdG93YXJkcyB0aGUgY2VudHJlIGJ5IDYuNSUgb2YgdGhlIHZpZXdwb3J0LAovLyBmYWRpbmcgYXMgKDEg4oiSIGQgLyAoMC43IMOXIGhhbGYpKV4xMiwgc28gdGhlIGJlbmQgc3RheXMgY2xvc2UgdG8gdGhlIGVkZ2U7IHRoZW4gYSAzIHB4IGZyb3N0IG92ZXIKLy8gdGhlIGJlbnQgcGljdHVyZSwgMS41IHRpbWVzIGFzIHNhdHVyYXRlZCwgdW5kZXIgYW4gODUlIHdoaXRlIHRpbnQgKDYyJSBvZiByZ2IoNDAgNDAgNDApIG9uIGEgZGFyawovLyBwYWdlKS4gTGlnaHQgZ2xhc3MgZHJhd3Mgbm8gbGluZSBhdCBpdHMgZWRnZS4gRGFyayBnbGFzcyBoYXMgYSB3aGl0ZSBsaW5lIGF0IDQ1JSBqdXN0IGluc2lkZSBpdHMKLy8gcmltLCAwLjk1IHB4IHdpZGUsIGFuZCBhIDAuMSBweCBibGFjayBvdXRsaW5lIGF0IDE3JSBvbiBpdHMgdmVyeSBlZGdlIChEQVJLLCBiZWxvdykuIFRoZSBkYXJrCi8vIHRpbnQsIHRoZSBmcm9zdCBhbmQgdGhlIHNhdHVyYXRpb24gYXJlIHRob3NlIG9mIEdsaXNzZSdzIGdsYXNzIChnaXRodWIuY29tLzBremgvZ2xpc3NlLCBNSVQpOwovLyB0aGUgd2hpdGUgdGludCBpcyBoZWF2aWVyIHRoYW4gaXRzIDYwJSwgc28gd2hhdCBpcyBvbiBhIGxpZ2h0IGNhcmQgcmVhZHMgb3ZlciBhbnkgY29sb3VyLiBObwovLyBjb2xvdXIgc3BsaXQsIG5vIGxpZ2h0LiBUaGUgZHJvcCBzaGFkb3cgaXMgQ1NTIChTSEFET1csIGJlbG93KSwgdHdvIHNvZnQgbGF5ZXJzIHVuZGVyIHRoZSBjYXJkLAovLyBzbyBpdCByZWFkcyB0aGUgc2FtZSBhdCBldmVyeSBjYXJkIHNpemUuCmNvbnN0IENBUkRfT1BUSUNTOiBHbGFzc09wdGljcyA9IHsKICBiZW5kTW9kZTogJ3JhZGlhbCcsCiAgLy8gTGlnaHQgZ2xhc3MgaGFzIG5laXRoZXIgbGluZTogdGhlaXIgY29sb3VycyBhbmQgd2lkdGhzIHN0YXksIHNvIGEgYGJvcmRlckFscGhhYCBvciBhbgogIC8vIGBvdXRsaW5lQWxwaGFgIG9mIHlvdXJzIGlzIGFsbCBpdCB0YWtlcyB0byBkcmF3IG9uZS4KICBib3JkZXJDb2xvcjogJyMwMDAwMDAnLAogIGJvcmRlckFscGhhOiAwLAogIGJvcmRlcldpZHRoOiAwLjk1LAogIG91dGxpbmVDb2xvcjogJyMwMDAwMDAnLAogIG91dGxpbmVBbHBoYTogMCwKICBvdXRsaW5lV2lkdGg6IDAuMSwKICBmcm9zdE1peDogMSwKICBmcm9zdEVkZ2U6IDEsCiAgc2F0dXJhdGlvbjogMS41LAogIHJlZnJhY3Rpb246IDEsCiAgYmVuZERlcHRoOiAwLjcsCiAgYmVuZEN1cnZlOiAxMiwKICBkaXNwZXJzaW9uOiAwLAogIG1hZ25pZnk6IDAsCiAgbGlnaHQ6IDAsCiAgY3Vyc29yTGlnaHQ6IGZhbHNlLAogIHNoYWRvdzogMCwKfQpjb25zdCBTSEFET1cgPSAnMCAxNi41cHggMzZweCByZ2JhKDAsIDAsIDAsIDAuMDgpLCAwIDI2LjRweCA1NS45cHggcmdiYSgwLCAwLCAwLCAwLjA4KScKY29uc3QgVElOVCA9IDAuODUKLyoqIERhcmsgZ2xhc3M6IGl0cyBvd24gdGludCBjb2xvdXIgYW5kIGNvdmVyLCBhIHdoaXRlIGxpbmUganVzdCBpbnNpZGUgdGhlIHJpbSBhbmQgYSBmYWludCBibGFjayBvdXRsaW5lIG9uIHRoZSB2ZXJ5IGVkZ2UuICovCmNvbnN0IERBUksgPSB7IHRpbnRDb2xvcjogJyMyODI4MjgnLCB0aW50OiAwLjYyLCBib3JkZXJDb2xvcjogJyNmZmZmZmYnLCBib3JkZXJBbHBoYTogMC40NSwgb3V0bGluZUNvbG9yOiAnIzAwMDAwMCcsIG91dGxpbmVBbHBoYTogMC4xNyB9CmNvbnN0IEJMVVIgPSAzCgovLyBUaGUgbG9vayBiZWZvcmUgdGhlIGdsYXNzIGRyYXdzIChmaXJzdCBwYWludCwgYW5kIHRoZSBwZXJtYW5lbnQgbG9vayB3aXRob3V0IFdlYkdMMik6Ci8vIHRoZSBzYW1lIHRpbnQsIGZyb3N0IGFuZCBsaW5lIGluIENTUywgdGhyb3VnaCAtLWdsYXNzLWNhcmQtdGludCAoLWRhcmspIGFuZCAtLWdsYXNzLWNhcmQtYmx1ci4KY29uc3QgZmFsbGJhY2s6IFJlY29yZDxHbGFzc01hdGVyaWFsLCBzdHJpbmc+ID0gewogIC8vIFRleHQgZm9sbG93cyB0aGUgZ2xhc3MncyBvd24gdG9uZSBvbmNlIGl0IGRyYXdzLCBzbyBpdCByZWFkcyBvbiBhbnkgYmFja2Ryb3AuCiAgY2xlYXI6CiAgICAnYm9yZGVyIGJvcmRlci10cmFuc3BhcmVudCBiZy13aGl0ZS8oLS1nbGFzcy1jYXJkLXRpbnQpIHRleHQtbmV1dHJhbC05MDAgYmFja2Ryb3AtYmx1ci0oLS1nbGFzcy1jYXJkLWJsdXIpIGJhY2tkcm9wLXNhdHVyYXRlLTE1MCBkYXJrOmJvcmRlci13aGl0ZS80NSBkYXJrOmJnLVsjMjgyODI4XS8oLS1nbGFzcy1jYXJkLXRpbnQtZGFyaykgZGFyazp0ZXh0LXdoaXRlIGRhdGEtW2dsYXNzLXRvbmU9ZGFya106dGV4dC13aGl0ZSBkYXRhLVtnbGFzcy10b25lPWxpZ2h0XTp0ZXh0LW5ldXRyYWwtOTAwJywKICB0aW50ZWQ6ICcnLAp9CgpleHBvcnQgZnVuY3Rpb24gR2xhc3NDYXJkKHsgY2hpbGRyZW4sIG1hdGVyaWFsID0gJ2NsZWFyJywgdGludCwgYmx1ciA9IEJMVVIsIGxpdmUgPSBmYWxzZSwgb3B0aWNzLCBjbGFzc05hbWUgPSAnJywgc3R5bGUsIC4uLnJlc3QgfTogR2xhc3NDYXJkUHJvcHMpIHsKICAvLyBSb3VuZGVkIHVubGVzcyB5b3UgYnJpbmcgeW91ciBvd24gY29ybmVyczogYW55IGByb3VuZGVkLSpgIGNsYXNzIHJlcGxhY2VzIHRoZSBkZWZhdWx0CiAgLy8gKHRoZSBzdHlsZXNoZWV0J3Mgb3JkZXIsIG5vdCB0aGUgY2xhc3Mgb3JkZXIsIHdvdWxkIG90aGVyd2lzZSBkZWNpZGUgd2hpY2ggb25lIHdpbnMpLgogIGNvbnN0IGNvcm5lcnMgPSAvKF58XHMpIT9yb3VuZGVkLS8udGVzdChjbGFzc05hbWUpID8gJycgOiAncm91bmRlZC1bMjhweF0nCiAgY29uc3QgbG9vayA9IHsKICAgICctLWdsYXNzLWNhcmQtdGludCc6IGAke01hdGgubWluKDEsIE1hdGgubWF4KDAsIHRpbnQgPz8gVElOVCkpICogMTAwfSVgLAogICAgJy0tZ2xhc3MtY2FyZC10aW50LWRhcmsnOiBgJHtNYXRoLm1pbigxLCBNYXRoLm1heCgwLCB0aW50ID8/IERBUksudGludCkpICogMTAwfSVgLAogICAgJy0tZ2xhc3MtY2FyZC1ibHVyJzogYCR7TWF0aC5tYXgoMCwgYmx1cil9cHhgLAogIH0gYXMgQ1NTUHJvcGVydGllcwogIC8vIFlvdXJzIG92ZXIgdGhlIGNhcmQncyBvd24uIERhcmsgZ2xhc3MgaGFzIGl0cyBvd24gdGludCwgbGluZSBhbmQgb3V0bGluZTsgYSBgdGludGAsIGEgbGluZSBvcgogIC8vIG91dGxpbmUgY29sb3VyLCBvciBhIGxpbmUgb3Igb3V0bGluZSBvcGFjaXR5IG9mIHlvdXJzIGFwcGxpZXMgdG8gaXQgdG9vLgogIGNvbnN0IGdsYXNzID0gdXNlTWVtbzxHbGFzc09wdGljcz4oCiAgICAoKSA9PiAoewogICAgICAuLi5DQVJEX09QVElDUywKICAgICAgLi4ub3B0aWNzLAogICAgICBkYXJrOiB7CiAgICAgICAgdGludENvbG9yOiBEQVJLLnRpbnRDb2xvciwKICAgICAgICB0aW50OiB0aW50ID8/IERBUksudGludCwKICAgICAgICBib3JkZXJDb2xvcjogb3B0aWNzPy5ib3JkZXJDb2xvciA/PyBEQVJLLmJvcmRlckNvbG9yLAogICAgICAgIGJvcmRlckFscGhhOiBvcHRpY3M/LmJvcmRlckFscGhhID8/IERBUksuYm9yZGVyQWxwaGEsCiAgICAgICAgb3V0bGluZUNvbG9yOiBvcHRpY3M/Lm91dGxpbmVDb2xvciA/PyBEQVJLLm91dGxpbmVDb2xvciwKICAgICAgICBvdXRsaW5lQWxwaGE6IG9wdGljcz8ub3V0bGluZUFscGhhID8/IERBUksub3V0bGluZUFscGhhLAogICAgICAgIC4uLm9wdGljcz8uZGFyaywKICAgICAgfSwKICAgIH0pLAogICAgW29wdGljcywgdGludF0sCiAgKQogIHJldHVybiAoCiAgICA8ZGl2IGRhdGEtZ2xhc3MtaG9zdD0iIiBjbGFzc05hbWU9e2Ake2Nvcm5lcnN9ICR7ZmFsbGJhY2tbbWF0ZXJpYWxdfSAke2NsYXNzTmFtZX1gfSBzdHlsZT17eyAuLi5sb29rLCAuLi5zdHlsZSB9fSB7Li4ucmVzdH0+CiAgICAgIHsvKiBUaGUgZ2xhc3MgbGF5ZXIgbXVzdCBiZSB0aGUgaG9zdCdzIGZpcnN0IGNoaWxkLiAqL30KICAgICAgPEdsYXNzTGF5ZXIgbWF0ZXJpYWw9e21hdGVyaWFsfSB0aW50PXt0aW50ID8/IFRJTlR9IGJsdXI9e2JsdXJ9IGxpdmU9e2xpdmV9IHN3ZWxsPXtmYWxzZX0gb3B0aWNzPXtnbGFzc30gLz4KICAgICAgey8qIFRoZSBkcm9wIHNoYWRvdywgdW5kZXIgdGhlIGdsYXNzOiBhbiBvdXRlciBib3gtc2hhZG93IG5ldmVyIHBhaW50cyBpbnNpZGUgaXRzIG93biBib3guICovfQogICAgICA8c3BhbiBhcmlhLWhpZGRlbiBjbGFzc05hbWU9InBvaW50ZXItZXZlbnRzLW5vbmUgYWJzb2x1dGUgaW5zZXQtMCByb3VuZGVkLVtpbmhlcml0XSIgc3R5bGU9e3sgekluZGV4OiAtMiwgYm94U2hhZG93OiBTSEFET1cgfX0gLz4KICAgICAge2NoaWxkcmVufQogICAgPC9kaXY+CiAgKQp9CgpleHBvcnQgZGVmYXVsdCBHbGFzc0NhcmQK
+'use client'
+
+// GlassCard — a card made of liquid glass. Your content sits on it; its face frosts and
+// tints whatever lies behind the card, so the text stays readable, and its rim pulls it
+// towards the centre.
+//
+//   <GlassCard className="w-64 p-5">…</GlassCard>                              // frosted glass
+//   <GlassCard live className="size-44 p-4">…</GlassCard>                      // something moves behind it
+//   <GlassCard blur={0} tint={0.3} className="w-64 p-5">…</GlassCard>          // clearer glass
+//   <GlassCard material="tinted" className="bg-sky-500 p-5 text-white">…</GlassCard>
+//
+// The glass takes the card's corners (rounded-[28px] unless you bring a `rounded-*` class)
+// and stays still under the pointer: a card holds content, it is not a button. Size and
+// padding are yours, with classes. COPY VERBATIM. MIT — https://github.com/bilalgursen/liquid-glass
+
+import { useMemo, type CSSProperties, type HTMLAttributes, type ReactNode } from 'react'
+
+import { GlassLayer, type GlassMaterial, type GlassOptics } from './glass-layer'
+
+export type GlassCardProps = {
+  children?: ReactNode
+  /** Glass look. Default `clear`: frosts and bends what is behind. `tinted` takes the card's own background colour. */
+  material?: GlassMaterial
+  /** Clear glass: how much tint covers the backdrop (0–1). Default: 0.85 of white on a light page, 0.62 of a dark grey on a dark one; yours applies to both. */
+  tint?: number
+  /** Clear glass: how much the backdrop is frosted, in px like CSS `blur()` (default 3). `0` shows it sharp. */
+  blur?: number
+  /** Repaint the backdrop every frame, for content that moves behind the card. It then draws while on screen. */
+  live?: boolean
+  /** Fine-tuning of the glass: tint colour, a rim line, frost mix, bend, light and shadow. Merged over the card's own. */
+  optics?: GlassOptics
+  className?: string
+} & Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'className'>
+
+// The card's own glass: the rim pulls the backdrop towards the centre by 6.5% of the viewport,
+// fading as (1 − d / (0.7 × half))^12, so the bend stays close to the edge; then a 3 px frost over
+// the bent picture, 1.5 times as saturated, under an 85% white tint (62% of rgb(40 40 40) on a dark
+// page). Light glass draws no line at its edge. Dark glass has a white line at 45% just inside its
+// rim, 0.95 px wide, and a 0.1 px black outline at 17% on its very edge (DARK, below). The dark
+// tint, the frost and the saturation are those of Glisse's glass (github.com/0kzh/glisse, MIT);
+// the white tint is heavier than its 60%, so what is on a light card reads over any colour. No
+// colour split, no light. The drop shadow is CSS (SHADOW, below), two soft layers under the card,
+// so it reads the same at every card size.
+const CARD_OPTICS: GlassOptics = {
+  bendMode: 'radial',
+  // Light glass has neither line: their colours and widths stay, so a `borderAlpha` or an
+  // `outlineAlpha` of yours is all it takes to draw one.
+  borderColor: '#000000',
+  borderAlpha: 0,
+  borderWidth: 0.95,
+  outlineColor: '#000000',
+  outlineAlpha: 0,
+  outlineWidth: 0.1,
+  frostMix: 1,
+  frostEdge: 1,
+  saturation: 1.5,
+  refraction: 1,
+  bendDepth: 0.7,
+  bendCurve: 12,
+  dispersion: 0,
+  magnify: 0,
+  light: 0,
+  cursorLight: false,
+  shadow: 0,
+}
+const SHADOW = '0 16.5px 36px rgba(0, 0, 0, 0.08), 0 26.4px 55.9px rgba(0, 0, 0, 0.08)'
+const TINT = 0.85
+/** Dark glass: its own tint colour and cover, a white line just inside the rim and a faint black outline on the very edge. */
+const DARK = { tintColor: '#282828', tint: 0.62, borderColor: '#ffffff', borderAlpha: 0.45, outlineColor: '#000000', outlineAlpha: 0.17 }
+const BLUR = 3
+
+// The look before the glass draws (first paint, and the permanent look without WebGL2):
+// the same tint, frost and line in CSS, through --glass-card-tint (-dark) and --glass-card-blur.
+const fallback: Record<GlassMaterial, string> = {
+  // Text follows the glass's own tone once it draws, so it reads on any backdrop.
+  clear:
+    'border border-transparent bg-white/(--glass-card-tint) text-neutral-900 backdrop-blur-(--glass-card-blur) backdrop-saturate-150 dark:border-white/45 dark:bg-[#282828]/(--glass-card-tint-dark) dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900',
+  tinted: '',
+}
+
+export function GlassCard({ children, material = 'clear', tint, blur = BLUR, live = false, optics, className = '', style, ...rest }: GlassCardProps) {
+  // Rounded unless you bring your own corners: any `rounded-*` class replaces the default
+  // (the stylesheet's order, not the class order, would otherwise decide which one wins).
+  const corners = /(^|\s)!?rounded-/.test(className) ? '' : 'rounded-[28px]'
+  const look = {
+    '--glass-card-tint': `${Math.min(1, Math.max(0, tint ?? TINT)) * 100}%`,
+    '--glass-card-tint-dark': `${Math.min(1, Math.max(0, tint ?? DARK.tint)) * 100}%`,
+    '--glass-card-blur': `${Math.max(0, blur)}px`,
+  } as CSSProperties
+  // Yours over the card's own. Dark glass has its own tint, line and outline; a `tint`, a line or
+  // outline colour, or a line or outline opacity of yours applies to it too.
+  const glass = useMemo<GlassOptics>(
+    () => ({
+      ...CARD_OPTICS,
+      ...optics,
+      dark: {
+        tintColor: DARK.tintColor,
+        tint: tint ?? DARK.tint,
+        borderColor: optics?.borderColor ?? DARK.borderColor,
+        borderAlpha: optics?.borderAlpha ?? DARK.borderAlpha,
+        outlineColor: optics?.outlineColor ?? DARK.outlineColor,
+        outlineAlpha: optics?.outlineAlpha ?? DARK.outlineAlpha,
+        ...optics?.dark,
+      },
+    }),
+    [optics, tint],
+  )
+  return (
+    <div data-glass-host="" className={`${corners} ${fallback[material]} ${className}`} style={{ ...look, ...style }} {...rest}>
+      {/* The glass layer must be the host's first child. */}
+      <GlassLayer material={material} tint={tint ?? TINT} blur={blur} live={live} swell={false} optics={glass} />
+      {/* The drop shadow, under the glass: an outer box-shadow never paints inside its own box. */}
+      <span aria-hidden className="pointer-events-none absolute inset-0 rounded-[inherit]" style={{ zIndex: -2, boxShadow: SHADOW }} />
+      {children}
+    </div>
+  )
+}
+
+export default GlassCard
