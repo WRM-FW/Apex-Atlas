@@ -29,6 +29,20 @@
   --head-h: 62px;
   --shadow: 0 18px 40px -22px rgba(0, 0, 0, .8);
   --ease: cubic-bezier(.22, .61, .36, 1);
+
+  /* Liquid Glass tokens (CSS approximation — no WebGL refraction;
+     this is a non-React static site, see the glass layer section).
+     Glass goes on controls only; panels and lists stay solid. */
+  --glass-blur: 14px;
+  --glass-sat: 160%;
+  --glass-tint: rgba(247, 244, 241, .08);          /* tinted glass on dark UI */
+  --glass-tint-head: rgba(13, 13, 20, .55);        /* header bar over page */
+  --glass-tint-dark: rgba(13, 13, 20, .72);        /* floating card over maps */
+  --glass-tint-paper: rgba(247, 244, 241, .55);    /* light glass on paper maps */
+  --glass-rim: rgba(247, 244, 241, .22);
+  --glass-hi: rgba(255, 255, 255, .13);            /* top edge highlight */
+  --glass-shadow: 0 10px 30px -14px rgba(0, 0, 0, .65);
+  --glass-fallback: #1b1b28;                      /* solid colour, no backdrop-filter */
 }
 
 * { box-sizing: border-box; }
@@ -408,6 +422,86 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 
 .fade { animation: fade .32s var(--ease); }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+
+/* ============================================================
+   Liquid Glass layer (CSS approximation)
+   The official Liquid Glass kit is React 19 + Tailwind v4 with a
+   WebGL2 refraction engine; this site is framework-free static
+   HTML/CSS/JS, so per the skill's compatibility gate it gets a
+   backdrop-filter approximation instead — NO real refraction.
+   Rules kept from the design system:
+   - glass on controls only (header bar, season switch, buttons,
+     chips, search/select, small overlays floating on artwork);
+     layout panels, lists and cards themselves stay solid;
+   - no glass inside glass; one layer per element;
+   - clear glass only where artwork shows through (map tip, card
+     round badge), tinted glass on flat dark surfaces;
+   - solid-colour fallback when backdrop-filter is unavailable.
+   ============================================================ */
+
+/* geometry + solid fallback (also the no-backdrop-filter look) */
+.crumb {
+  padding: 6px 14px; border: 1px solid var(--line-2); border-radius: 999px;
+  background: var(--glass-fallback);
+}
+.tcard-map .rn { color: rgba(13, 13, 20, .82); }
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  /* shared tinted-glass surface for controls on the dark UI */
+  .season-switch, .fchip, .search, .chip:not(.solid),
+  .panel-nav button, .picker select, .nav-toggle, .crumb, .stat {
+    background: var(--glass-tint);
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+    backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+    border-color: var(--glass-rim);
+    box-shadow: inset 0 1px 0 var(--glass-hi);
+  }
+  .site-head {
+    background: var(--glass-tint-head);
+    -webkit-backdrop-filter: blur(16px) saturate(var(--glass-sat));
+    backdrop-filter: blur(16px) saturate(var(--glass-sat));
+    box-shadow: inset 0 1px 0 var(--glass-hi);
+  }
+  /* the season switch is one grouped control: keep its rim quiet */
+  .season-switch { box-shadow: inset 0 1px 0 var(--glass-hi); }
+  .season-switch button[aria-pressed="true"] { box-shadow: 0 2px 10px -2px rgba(229, 16, 115, .55); }
+
+  /* clear glass: small overlays floating on the track artwork */
+  .map-tip {
+    background: var(--glass-tint-dark);
+    -webkit-backdrop-filter: blur(8px) saturate(140%);
+    backdrop-filter: blur(8px) saturate(140%);
+    border-color: rgba(247, 244, 241, .28);
+    box-shadow: inset 0 1px 0 var(--glass-hi), var(--glass-shadow);
+  }
+  .tcard-map .rn {
+    padding: 1px 7px; border-radius: 999px;
+    background: var(--glass-tint-paper);
+    -webkit-backdrop-filter: blur(6px) saturate(140%);
+    backdrop-filter: blur(6px) saturate(140%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 2px 8px -2px rgba(13, 13, 20, .35);
+  }
+  /* filter chips sitting on the paper map card get the light tint */
+  .map-card .fchip {
+    background: rgba(247, 244, 241, .45);
+    border-color: rgba(13, 13, 20, .28);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55);
+  }
+  .map-card .fchip[aria-pressed="true"] { background: #0d0d14; box-shadow: none; }
+}
+
+/* users who ask the OS for reduced transparency get solid surfaces */
+@media (prefers-reduced-transparency: reduce) {
+  .site-head, .season-switch, .fchip, .search, .chip:not(.solid),
+  .panel-nav button, .picker select, .nav-toggle, .crumb, .stat,
+  .map-tip, .tcard-map .rn, .map-card .fchip {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .site-head { background: rgba(13, 13, 20, .97); }
+  .map-tip { background: #0d0d14; }
+  .tcard-map .rn, .map-card .fchip { background: var(--paper); }
+}
 
 /* ---------------- responsive ---------------- */
 @media (max-width: 1080px) {

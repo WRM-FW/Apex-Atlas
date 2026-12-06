@@ -19,7 +19,7 @@
      update (and keep it in sync with the ?v= on the css/js refs in
      index.html) so returning visitors pick up new JSON instead of the copy
      their browser cached on first visit. */
-  var DATA_VERSION = '20261206-2';
+  var DATA_VERSION = '20261207-1';
 
   var cache = {};
   function getJSON(rel) {
