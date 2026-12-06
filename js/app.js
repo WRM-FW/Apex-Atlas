@@ -7,6 +7,35 @@
   var toggle = document.getElementById('nav-toggle');
   var esc = AA.esc;
 
+  /* season state: routes may carry a year prefix (#/2027/track/...);
+     bare legacy routes fall back to the stored/default season (2027). */
+  var YEAR = 2027;
+  try { var savedY = +localStorage.getItem('aa-season'); if (savedY === 2026 || savedY === 2027) YEAR = savedY; } catch (e) {}
+  function R(p) { return '#/' + YEAR + (p === '/' ? '/' : p); }
+  function loadSeason() { return AA.season(YEAR); }
+  function syncSeasonUI() {
+    var bs = document.getElementById('brand-season');
+    if (bs) bs.textContent = YEAR + ' F1 赛道手册';
+    Array.prototype.forEach.call(document.querySelectorAll('#season-switch button'), function (b) {
+      b.setAttribute('aria-pressed', String(+b.dataset.year === YEAR));
+    });
+    var map = { home: '/', guide: '/guide', compare: '/compare', data: '/data' };
+    Array.prototype.forEach.call(navEl.querySelectorAll('a'), function (a) {
+      if (map[a.dataset.nav]) a.setAttribute('href', R(map[a.dataset.nav]));
+    });
+    var brand = document.querySelector('.brand');
+    if (brand) brand.setAttribute('href', R('/'));
+  }
+  var switchEl = document.getElementById('season-switch');
+  if (switchEl) switchEl.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var y = +b.dataset.year; if (y === YEAR) return;
+    YEAR = y;
+    try { localStorage.setItem('aa-season', String(y)); } catch (err) {}
+    var rest = location.hash.replace(/^#\/?(2026|2027)?\/?/, '');
+    location.hash = '#/' + y + '/' + rest;
+  });
+
   var ARCH = {
     'speed-temple': { zh: '极速殿堂型', color: 'var(--s3)' },
     'high-downforce': { zh: '高下压力流动型', color: 'var(--s1)' },
@@ -29,7 +58,7 @@
       '请在项目目录下启动一个本地服务器（例如 <code>python -m http.server 8080</code>）后访问 ' +
       '<code>http://localhost:8080</code>。</p></section>';
   }
-  function setTitle(s) { document.title = s ? (s + ' · ApexAtlas') : 'ApexAtlas · 2026 F1 赛道新手手册'; }
+  function setTitle(s) { document.title = s ? (s + ' · ApexAtlas') : 'ApexAtlas · F1 赛道新手手册'; }
   function pips(n, max) {
     var out = '';
     for (var i = 1; i <= (max || 5); i++) out += '<span class="pip' + (i <= n ? ' on' : '') + '"></span>';
@@ -61,12 +90,13 @@
      ============================================================ */
   function pageHome() {
     loading();
-    AA.season().then(function (S) {
+    loadSeason().then(function (S) {
       markNav('home');
       setTitle('');
       var ts = S.tracks;
       var sprints = ts.filter(function (t) { return t.sprint; }).length;
-      var corners = ts.reduce(function (a, t) { return a + t.corners_total; }, 0);
+      var corners = ts.reduce(function (a, t) { return a + (t.hotspots || t.corners_total); }, 0);
+      var roundsN = ts.filter(function (t) { return t.status !== 'cancelled'; }).length;
       var longest = ts.reduce(function (a, t) { return t.length_km > a.length_km ? t : a; });
       var shortest = ts.reduce(function (a, t) { return t.length_km < a.length_km ? t : a; });
 
@@ -74,11 +104,11 @@
         '<div class="hero fade">' +
           '<div class="hero-top">' +
             '<div>' +
-              '<span class="eyebrow">FIA Formula 1 World Championship · 2026</span>' +
+              '<span class="eyebrow">FIA Formula 1 World Championship · ' + S.season.year + '</span>' +
               '<h1>用一张赛道图，<em>看懂</em>一场比赛</h1>' +
               '<p class="lede" style="margin-top:16px">' + esc(S.season.intro) + '</p>' +
               '<div class="hero-stats">' +
-                '<div class="stat"><b>' + S.season.rounds + '</b><span>场大奖赛</span></div>' +
+                '<div class="stat"><b>' + roundsN + '</b><span>场大奖赛</span></div>' +
                 '<div class="stat"><b>' + sprints + '</b><span>含冲刺赛</span></div>' +
                 '<div class="stat"><b>' + corners + '</b><span>可点击弯角</span></div>' +
                 '<div class="stat"><b>' + esc(AA.km(longest.length_km)) + '</b><span>最长 ' + esc(longest.circuit_zh) + '</span></div>' +
@@ -86,9 +116,9 @@
               '</div>' +
             '</div>' +
             '<div class="cols-2" style="grid-template-columns:1fr">' +
-              '<div class="note blue"><b>第一次看 F1？</b> 先花三分钟弄懂 2026 年的三个新变化：' +
-              '主动空气动力学、电机功率提升至近三倍、超车模式取代 DRS。' +
-              '<div style="margin-top:10px"><a class="chip solid" style="background:var(--s2)" href="#/guide">阅读新手指南 →</a></div></div>' +
+              '<div class="note blue"><b>第一次看 F1？</b> 先花三分钟弄懂 ' + S.season.year + ' 年的规则要点：' +
+              '主动空气动力学、动力单元配比与超车模式。' +
+              '<div style="margin-top:10px"><a class="chip solid" style="background:var(--s2)" href="' + R('/guide') + '">阅读新手指南 →</a></div></div>' +
             '</div>' +
           '</div>' +
           '<div class="hero-strip"></div>' +
@@ -96,13 +126,16 @@
 
         '<section>' +
           '<div class="sec-head"><div><span class="eyebrow">Step 1</span><h2>先看懂地图上的符号</h2></div>' +
-            '<a class="chip" href="#/guide">完整图例</a></div>' +
+            '<a class="chip" href="' + R('/guide') + '">完整图例</a></div>' +
           '<div class="cols-2">' + legendMini(S.map_legend[0]) + legendMini(S.map_legend[1]) + legendMini(S.map_legend[2]) + '</div>' +
         '</section>' +
 
         '<section>' +
-          '<div class="sec-head"><div><span class="eyebrow">Step 2</span><h2>2026 赛季 24 张赛道地图</h2></div></div>' +
-          '<p class="map-hint">' + S.tracks.length + ' 张地图 = 本赛季 ' + S.season.rounds + ' 站大奖赛 + 吉达 1 张。吉达未列入 2026 赛历，作为高速街道赛道的范例保留，所以可点击弯角总数 ' + corners + ' 个里包含它的弯角。</p>' +
+          '<div class="sec-head"><div><span class="eyebrow">Step 2</span><h2>' + S.season.year + ' 赛季 ' + S.tracks.length + ' 张赛道地图</h2></div></div>' +
+          '<p class="map-hint">' + S.tracks.length + ' 张地图 = 本赛季 ' + roundsN + ' 站大奖赛' +
+            (ts.some(function (t) { return t.status === 'cancelled'; }) ? ' + 已取消分站（已标注、作为赛道范例保留）' : '') +
+            '。可点击弯角共 ' + corners + ' 个' +
+            (ts.some(function (t) { return t.status === 'subject-to-homologation'; }) ? '；其中土耳其站须通过 FIA 赛道认证后生效' : '') + '。</p>' +
           '<div class="filters" id="filters">' +
             '<button class="fchip" data-f="all" aria-pressed="true">全部</button>' +
             Object.keys(ARCH).map(function (k) {
@@ -122,7 +155,7 @@
               '<h3>' + esc(a.zh) + '</h3><div class="rng">' + esc(a.en) + '</div><p>' + esc(a.desc) + '</p>' +
               '<div class="td-chips" style="margin-top:12px">' + a.tracks.map(function (id) {
                 var t = ts.filter(function (x) { return x.id === id; })[0];
-                return t ? '<a class="chip" href="#/track/' + id + '">' + esc(t.circuit_zh) + '</a>' : '';
+                return t ? '<a class="chip" href="' + R('/track/') + id + '">' + esc(t.circuit_zh) + '</a>' : '';
               }).join('') + '</div></div>';
           }).join('') + '</div>' +
         '</section>';
@@ -144,7 +177,7 @@
         }).map(card).join('') || '<p class="lede">没有匹配的赛道，换个关键词试试。</p>';
       }
       function card(t) {
-        return '<a class="tcard" href="#/track/' + t.id + '">' +
+        return '<a class="tcard" href="' + R('/track/') + t.id + '">' +
           '<div class="tcard-map"><span class="rn">' + esc(t.round) + '</span>' +
             '<img src="' + AA.url(t.thumb) + '" alt="' + esc(t.circuit_zh) + '赛道缩略图" loading="lazy"></div>' +
           '<div class="tcard-body">' +
@@ -177,8 +210,31 @@
      ============================================================ */
   function pageTrack(id, focus) {
     loading();
-    Promise.all([AA.track(id), AA.season()]).then(function (r) {
+    Promise.all([AA.track(id), loadSeason()]).then(function (r) {
       var t = r[0], S = r[1];
+      if (!S.tracks.some(function (x) { return x.id === id; })) {
+        var other = YEAR === 2027 ? 2026 : 2027;
+        return AA.season(other).then(function (S2) {
+          if (S2.tracks.some(function (x) { return x.id === id; })) { YEAR = other; syncSeasonUI(); }
+          return renderTrack(t, S2.tracks.some(function (x) { return x.id === id; }) ? S2 : S, id, focus);
+        });
+      }
+      return renderTrack(t, S, id, focus);
+    }).catch(fail);
+  }
+  function renderTrack(t, S, id, focus) {
+    {
+      var entry = S.tracks.filter(function (x) { return x.id === t.id; })[0];
+      if (entry) {
+        t = Object.assign({}, t, {
+          round: entry.round, dates: entry.dates, sprint: entry.sprint,
+          laps: entry.laps, length_km: entry.length_km,
+          status: entry.status || t.status,
+          name_zh: entry.name_zh, name_en: entry.name_en,
+          corners: Object.assign({}, t.corners, { total: entry.corners_total })
+        });
+      }
+    }
       markNav('home');
       setTitle(t.circuit_zh);
       var list = S.tracks;
@@ -187,10 +243,10 @@
       var next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
 
       view.innerHTML = '' +
-        '<div class="crumb"><a href="#/">← 2026 赛历总览</a></div>' +
+        '<div class="crumb"><a href="' + R('/') + '">← ' + S.season.year + ' 赛历总览</a></div>' +
         '<div class="td-head fade">' +
           '<div class="td-title"><span class="td-flag">' + t.flag + '</span>' +
-            '<div><span class="eyebrow">' + esc(t.round === '—' ? '未列入本赛季赛历' : 'Round ' + t.round.replace('R', '')) +
+            '<div><span class="eyebrow">' + esc(t.status === 'cancelled' ? '已取消分站 · 原定列入本赛季赛历' : (t.round === '—' ? '赛道条目' : 'Round ' + t.round.replace('R', ''))) +
             ' · ' + esc(t.kind) + '</span><h1>' + esc(t.name_zh) + '</h1></div></div>' +
           '<div class="td-names">' + esc(t.circuit_zh) + ' · ' + esc(t.circuit_en) +
             ' · ' + esc(t.country) + esc(t.city) + '</div>' +
@@ -229,7 +285,8 @@
         '</section>' +
 
         '<section><div class="sec-head"><div><span class="eyebrow">Data</span><h2>赛道规格与负荷</h2></div></div>' +
-          (t.round === '—' ? '<div class="note" style="margin-bottom:14px">未列入 2026 赛历，以下为这条赛道本身的规格数据，不对应当前赛季的比赛周末。</div>' : '') +
+          (t.status === 'cancelled' ? '<div class="note" style="margin-bottom:14px">本站原定列入 ' + S.season.year + ' 赛历，后被取消且未举行；以下为这条赛道本身的规格数据，不对应本赛季的比赛周末。</div>' : '') +
+          (t.metrics ? '' : '<div class="note" style="margin-bottom:14px">本站四项负荷评级尚无可靠来源，暂缺不填，待确认后补充。</div>') +
           specBlock(t) + '</section>' +
 
         '<section><div class="sec-head"><div><span class="eyebrow">Sectors</span><h2>三大赛段拆解</h2></div></div>' +
@@ -250,15 +307,15 @@
               '<span><h4>' + esc(g.name) + '</h4><p>' + esc(g.text) + '</p></span></button>';
           }).join('') + '</div></section>' +
 
-        '<section><div class="sec-head"><div><span class="eyebrow">2026</span><h2>新规下的调校与看点</h2></div></div>' +
+        '<section><div class="sec-head"><div><span class="eyebrow">' + S.season.year + '</span><h2>本赛季的调校与看点</h2></div></div>' +
           '<div class="cols-2">' +
             '<div class="note"><b>关键调校</b><br>' + esc(t.setup_2026) + '</div>' +
             '<div class="note green"><b>新手看点</b><br>' + esc(t.watch) + '</div>' +
           '</div></section>' +
 
         '<div class="pager">' +
-          (prev ? '<a href="#/track/' + prev.id + '"><span>上一站 ' + esc(prev.round) + '</span><b>' + esc(prev.circuit_zh) + '</b></a>' : '<span></span>') +
-          (next ? '<a class="next" href="#/track/' + next.id + '"><span>下一站 ' + esc(next.round) + '</span><b>' + esc(next.circuit_zh) + '</b></a>' : '<span></span>') +
+          (prev ? '<a href="' + R('/track/') + prev.id + '"><span>上一站 ' + esc(prev.round) + '</span><b>' + esc(prev.circuit_zh) + '</b></a>' : '<span></span>') +
+          (next ? '<a class="next" href="' + R('/track/') + next.id + '"><span>下一站 ' + esc(next.round) + '</span><b>' + esc(next.circuit_zh) + '</b></a>' : '<span></span>') +
         '</div>';
 
       function legendItems(items) {
@@ -284,7 +341,7 @@
       }
 
       function specBlock(t) {
-        var m = t.metrics;
+        var m = t.metrics || { throttle_pct: 0, downforce: ['待确认', 0], braking: ['待确认', 0], tyre_wear: ['待确认', 0] };
         var rec = t.record
           ? '<div class="spec"><div class="lab">圈速纪录</div><div class="val">' + esc(t.record.time) +
             '</div><div class="sub">' + esc(t.record.driver) + ' · ' + t.record.year + '</div></div>'
@@ -423,7 +480,6 @@
           showGroup(gi, focus);
         }
       }
-    }).catch(fail);
   }
 
   /* ============================================================
@@ -431,7 +487,7 @@
      ============================================================ */
   function pageGuide() {
     loading();
-    AA.season().then(function (S) {
+    loadSeason().then(function (S) {
       markNav('guide');
       setTitle('新手指南');
       var cats = ['全部'].concat(S.glossary.map(function (g) { return g.cat; })
@@ -439,9 +495,9 @@
 
       view.innerHTML = '' +
         '<div class="hero fade" style="padding-bottom:6px">' +
-          '<span class="eyebrow">Beginner guide · 2026</span>' +
-          '<h1>三分钟搞懂 2026 的新规则</h1>' +
-          '<p class="lede" style="margin-top:14px">2026 是 F1 规则大改的一年。下面这五条解释了你在新赛季转播里' +
+          '<span class="eyebrow">Beginner guide · ' + S.season.year + '</span>' +
+          '<h1>三分钟搞懂 ' + S.season.year + ' 的规则</h1>' +
+          '<p class="lede" style="margin-top:14px">' + S.season.year + ' 赛季的规则要点。下面这些条目解释了你在本赛季转播里' +
           '会反复听到的名词，也解释了为什么每条赛道的取舍变得不一样。</p>' +
         '</div>' +
         '<section style="margin-top:26px">' +
@@ -459,7 +515,7 @@
             return '<tr><td><b>' + esc(x.item) + '</b></td><td>' + esc(x.text) + '</td></tr>';
           }).join('') + '</tbody></table></div></section>' +
 
-        '<section><div class="sec-head"><div><span class="eyebrow">What to watch</span><h2>2026 观赛三个着力点</h2></div></div>' +
+        '<section><div class="sec-head"><div><span class="eyebrow">What to watch</span><h2>' + S.season.year + ' 观赛三个着力点</h2></div></div>' +
           '<div class="sectors">' + S.watch_tips.map(function (x, i) {
             return '<div class="sector" style="--sc:var(--s' + ((i % 3) + 1) + ')"><h3>' + esc(x.title) + '</h3>' +
               '<div class="rng">Tip ' + (i + 1) + '</div><p>' + esc(x.text) + '</p></div>';
@@ -507,7 +563,7 @@
      ============================================================ */
   function pageCompare(ids) {
     loading();
-    AA.season().then(function (S) {
+    loadSeason().then(function (S) {
       markNav('compare');
       setTitle('赛道对比');
       var chosen = (ids && ids.length ? ids : ['monza', 'monaco', 'suzuka']).slice(0, 3);
@@ -544,13 +600,13 @@
       }
       function sync() {
         picker.innerHTML = chosen.map(options).join('') +
-          '<a class="chip" href="#/compare/' + chosen.join(',') + '">生成可分享链接</a>';
+          '<a class="chip" href="' + R('/compare/') + chosen.join(',') + '">生成可分享链接</a>';
         Promise.all(chosen.map(function (id) { return AA.track(id); })).then(function (list) {
           cmp.innerHTML = list.map(col).join('');
         });
       }
       function col(t) {
-        return '<div class="cmp-col"><div class="top"><a href="#/track/' + t.id + '">' +
+        return '<div class="cmp-col"><div class="top"><a href="' + R('/track/') + t.id + '">' +
           '<img src="' + AA.url(t.map.thumb) + '" alt="' + esc(t.circuit_zh) + '"></a></div>' +
           '<div class="nm"><h3>' + t.flag + ' ' + esc(t.circuit_zh) + '</h3>' +
           '<div class="tcard-sub">' + esc(t.round) + ' · ' + esc(t.kind) + '</div></div>' +
@@ -588,7 +644,7 @@
      ============================================================ */
   function pageData() {
     loading();
-    AA.season().then(function (S) {
+    loadSeason().then(function (S) {
       markNav('data');
       setTitle('数据说明');
       var d = S.data_sources;
@@ -603,6 +659,7 @@
           '<div class="clist">' + d.notes.map(function (n) {
             return '<div class="note" style="width:100%">' + esc(n) + '</div>';
           }).join('') + '</div></section>' +
+        (d.attribution ? '<section><div class="note blue">' + esc(d.attribution) + '</div></section>' : '') +
         '<section><div class="sec-head"><div><h2>怎么自己加一条赛道</h2></div></div>' +
           '<div class="cols-2"><div class="note"><b>只改数据，不改代码</b><br>' +
           '把新地图放进 <code>assets/maps/</code>，按同样格式在 <code>data/tracks/</code> 增加一个 JSON：' +
@@ -621,6 +678,12 @@
     if (window.__aaCleanup) { window.__aaCleanup(); window.__aaCleanup = null; }
     var h = location.hash.replace(/^#\/?/, '');
     var parts = h.split('/').filter(Boolean);
+    if (parts[0] === '2026' || parts[0] === '2027') {
+      YEAR = +parts[0];
+      try { localStorage.setItem('aa-season', String(YEAR)); } catch (e) {}
+      parts = parts.slice(1);
+    }
+    syncSeasonUI();
     window.scrollTo(0, 0);
     if (!parts.length) return pageHome();
     if (parts[0] === 'track' && parts[1]) return pageTrack(parts[1], parts[2] || null);
@@ -628,7 +691,7 @@
     if (parts[0] === 'compare') return pageCompare(parts[1] ? parts[1].split(',') : null);
     if (parts[0] === 'data') return pageData();
     view.innerHTML = '<section class="err fade" style="margin-top:60px"><h2>没找到这个页面</h2>' +
-      '<p>地址 <code>#/' + esc(h) + '</code> 不存在。</p><p><a class="chip solid" style="background:var(--s2)" href="#/">回到赛历总览</a></p></section>';
+      '<p>地址 <code>#/' + esc(h) + '</code> 不存在。</p><p><a class="chip solid" style="background:var(--s2)" href="' + R('/') + '">回到赛历总览</a></p></section>';
     setTitle('页面不存在');
   }
   window.addEventListener('hashchange', route);

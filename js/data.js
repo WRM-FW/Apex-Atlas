@@ -33,7 +33,7 @@
     return cache[rel];
   }
 
-  function season() { return getJSON('data/season.json'); }
+  function season(year) { return getJSON(year === 2027 ? 'data/season-2027.json' : 'data/season.json'); }
   function track(id) { return getJSON('data/tracks/' + id + '.json'); }
 
   var esc = function (s) {

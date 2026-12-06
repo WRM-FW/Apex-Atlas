@@ -1,0 +1,228 @@
+{
+  "id": "istanbul-park",
+  "round": "R17",
+  "name_zh": "土耳其大奖赛",
+  "name_en": "Turkish Grand Prix",
+  "circuit_zh": "伊斯坦布尔公园",
+  "circuit_en": "Istanbul Park",
+  "country": "土耳其",
+  "city": "伊斯坦布尔",
+  "flag": "🇹🇷",
+  "dates": "10月01-03日",
+  "sprint": false,
+  "kind": "专用赛道",
+  "archetype": "high-downforce",
+  "length_km": 5.338,
+  "laps": 55,
+  "corners": {
+    "total": 14,
+    "left": null,
+    "right": null,
+    "guide_total": 14
+  },
+  "record": {
+    "time": "1:24.770",
+    "driver": "J.P. Montoya",
+    "year": 2005
+  },
+  "metrics": null,
+  "intro": "土耳其大奖赛 2027 年回归伊斯坦布尔公园（10月01–03日），上次办赛为 2021 年；该站已签约至 2031 年，但 2027 站须先通过 FIA 赛道认证（homologation）后才正式生效，本页状态据此标为附条件。",
+  "sectors": [
+    {
+      "id": "S1",
+      "rng": [
+        1,
+        6
+      ],
+      "title": "Sector 1 弯角群",
+      "text": "本段包含主直道末端的 1 号弯与赛道东南侧弯段，弯角编号 1–6 依次排布，分段颜色为粉色。",
+      "corners": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "S2",
+      "rng": [
+        7,
+        10
+      ],
+      "title": "Sector 2 弯角群",
+      "text": "本段包含赛道东北侧弯段与著名的 8 号弯所在的大弧段，弯角编号 7–10 依次排布，分段颜色为黄色。",
+      "corners": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "id": "S3",
+      "rng": [
+        11,
+        14
+      ],
+      "title": "Sector 3 弯角群",
+      "text": "本段为西南向长直道及其末端弯段，弯角编号 11–14 依次排布，分段颜色为蓝色，最后回到主直道。",
+      "corners": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    }
+  ],
+  "corner_groups": [
+    {
+      "cs": "T1-T6",
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "name": "Sector 1 弯角群",
+      "text": "本组弯角解析待补充，现可通过地图热点逐弯定位。",
+      "sector": "S1"
+    },
+    {
+      "cs": "T7-T10",
+      "codes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "name": "Sector 2 弯角群",
+      "text": "本组弯角解析待补充，现可通过地图热点逐弯定位。",
+      "sector": "S2"
+    },
+    {
+      "cs": "T11-T14",
+      "codes": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "name": "Sector 3 弯角群",
+      "text": "本组弯角解析待补充，现可通过地图热点逐弯定位。",
+      "sector": "S3"
+    }
+  ],
+  "hotspots": [
+    {
+      "n": "1",
+      "x": 49.4,
+      "y": 95.3,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "2",
+      "x": 53.6,
+      "y": 66.4,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "3",
+      "x": 74.6,
+      "y": 73.8,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "4",
+      "x": 74.6,
+      "y": 53.1,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "5",
+      "x": 84.0,
+      "y": 62.3,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "6",
+      "x": 85.0,
+      "y": 47.6,
+      "sector": "S1",
+      "group": 0
+    },
+    {
+      "n": "7",
+      "x": 62.8,
+      "y": 19.6,
+      "sector": "S2",
+      "group": 1
+    },
+    {
+      "n": "8",
+      "x": 90.9,
+      "y": 11.1,
+      "sector": "S2",
+      "group": 1
+    },
+    {
+      "n": "9",
+      "x": 54.4,
+      "y": 7.8,
+      "sector": "S2",
+      "group": 1
+    },
+    {
+      "n": "10",
+      "x": 55.0,
+      "y": 16.6,
+      "sector": "S2",
+      "group": 1
+    },
+    {
+      "n": "11",
+      "x": 43.3,
+      "y": 51.8,
+      "sector": "S3",
+      "group": 2
+    },
+    {
+      "n": "12",
+      "x": 8.0,
+      "y": 79.1,
+      "sector": "S3",
+      "group": 2
+    },
+    {
+      "n": "13",
+      "x": 16.3,
+      "y": 81.8,
+      "sector": "S3",
+      "group": 2
+    },
+    {
+      "n": "14",
+      "x": 10.8,
+      "y": 95.7,
+      "sector": "S3",
+      "group": 2
+    }
+  ],
+  "setup_2026": "2027 年口径的调校解析待补充；本页先以中性说明占位，不预设具体调校结论。",
+  "watch": "先看 8 号弯所在大弧段的通过方式与长直道末端的争夺，具体观赛要点待补充。",
+  "map": {
+    "file": "assets/maps/istanbul-park.webp",
+    "thumb": "assets/maps/istanbul-park_thumb.webp",
+    "w": 1600,
+    "h": 900
+  },
+  "status": "subject-to-homologation"
+}

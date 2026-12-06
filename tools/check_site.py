@@ -57,6 +57,13 @@ for ref in ['assets/maps/', 'assets/dim/', 'data/tracks/', 'data/season.json', '
 # ---- 3: validate track data ------------------------------------------------
 season = json.load(open(os.path.join(ROOT, 'data', 'season.json'), encoding='utf-8'))
 ids = [t['id'] for t in season['tracks']]
+# 2027 season file (same site, season switcher): its track ids extend the index
+season27_path = os.path.join(ROOT, 'data', 'season-2027.json')
+if os.path.exists(season27_path):
+    season27 = json.load(open(season27_path, encoding='utf-8'))
+    for t in season27['tracks']:
+        if t['id'] not in ids:
+            ids.append(t['id'])
 if len(ids) != len(set(ids)):
     errors.append('season.json has duplicate track ids')
 

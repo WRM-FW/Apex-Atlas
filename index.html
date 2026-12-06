@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ApexAtlas · 2026 F1 赛道新手手册</title>
-<meta name="description" content="ApexAtlas 用 2026 赛季官方风格赛道地图，带 F1 新手逐弯看懂每条赛道的布局、赛段特性与关键数据。">
+<title>ApexAtlas · F1 赛道新手手册（2026 / 2027）</title>
+<meta name="description" content="ApexAtlas 用官方风格赛道地图，带 F1 新手逐弯看懂每条赛道的布局、赛段特性与关键数据。含 2026 / 2027 双赛季，可切换浏览。">
 <meta name="theme-color" content="#101018">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="assets/favicon.png" type="image/png" sizes="64x64">
@@ -21,7 +21,7 @@
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text">
         <strong>ApexAtlas</strong>
-        <small>2026 F1 赛道手册</small>
+        <small id="brand-season">2027 F1 赛道手册</small>
       </span>
     </a>
     <nav class="site-nav" id="site-nav" aria-label="主导航">
@@ -30,6 +30,10 @@
       <a href="#/compare" data-nav="compare">赛道对比</a>
       <a href="#/data" data-nav="data">数据说明</a>
     </nav>
+    <div class="season-switch" id="season-switch" role="group" aria-label="赛季切换">
+      <button type="button" data-year="2026" aria-pressed="false">2026</button>
+      <button type="button" data-year="2027" aria-pressed="true">2027</button>
+    </div>
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
       <span aria-hidden="true"></span><span class="sr">菜单</span>
     </button>
@@ -40,7 +44,7 @@
 
 <footer class="site-foot">
   <div class="foot-inner">
-    <p><strong>ApexAtlas</strong> · 面向 F1 新手的 2026 赛季赛道图鉴。弯角编号与赛段文字来自《2026 赛季 F1 全赛道技术指南》与官方风格赛道地图。</p>
+    <p><strong>ApexAtlas</strong> · 面向 F1 新手的赛道图鉴（2026 / 2027 双赛季）。弯角编号与赛段文字来自赛季技术指南与官方风格赛道地图；2027 赛道图来源：Formula 1 官方（formula1.com），版权归 Formula 1 所有。</p>
     <p class="foot-links"><a href="#/data">数据来源与说明</a> · <a href="#/guide">术语速查</a></p>
   </div>
 </footer>
