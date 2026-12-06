@@ -15,10 +15,16 @@
     return BASE + String(rel).replace(/^\.?\//, '');
   }
 
+  /* Cache-busting version for data files. Bump this on every major content
+     update (and keep it in sync with the ?v= on the css/js refs in
+     index.html) so returning visitors pick up new JSON instead of the copy
+     their browser cached on first visit. */
+  var DATA_VERSION = '20261206-2';
+
   var cache = {};
   function getJSON(rel) {
     if (cache[rel]) return cache[rel];
-    cache[rel] = fetch(url(rel), { cache: 'force-cache' })
+    cache[rel] = fetch(url(rel) + '?v=' + DATA_VERSION, { cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + rel);
         return r.json();
@@ -46,7 +52,7 @@
   function pct(n) { return n + '%'; }
 
   global.AA = {
-    BASE: BASE, url: url, season: season, track: track,
+    BASE: BASE, url: url, season: season, track: track, DATA_VERSION: DATA_VERSION,
     esc: esc, km: km, pct: pct
   };
 })(window);
