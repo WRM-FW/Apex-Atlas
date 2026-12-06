@@ -10,47 +10,9 @@
 <link rel="alternate icon" href="assets/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="mask-icon" href="assets/favicon.svg" color="#e51073">
-<link rel="stylesheet" href="css/app.css?v=20261207-1">
 </head>
 <body>
-<a class="skip" href="#view">跳到主要内容</a>
-
-<header class="site-head">
-  <div class="head-inner">
-    <a class="brand" href="#/" aria-label="ApexAtlas 首页">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-text">
-        <strong>ApexAtlas</strong>
-        <small id="brand-season">2027 F1 赛道手册</small>
-      </span>
-    </a>
-    <nav class="site-nav" id="site-nav" aria-label="主导航">
-      <a href="#/" data-nav="home">赛历总览</a>
-      <a href="#/guide" data-nav="guide">新手指南</a>
-      <a href="#/compare" data-nav="compare">赛道对比</a>
-      <a href="#/data" data-nav="data">数据说明</a>
-    </nav>
-    <div class="season-switch" id="season-switch" role="group" aria-label="赛季切换">
-      <button type="button" data-year="2026" aria-pressed="false">2026</button>
-      <button type="button" data-year="2027" aria-pressed="true">2027</button>
-    </div>
-    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
-      <span aria-hidden="true"></span><span class="sr">菜单</span>
-    </button>
-  </div>
-</header>
-
-<main id="view" class="view" tabindex="-1"></main>
-
-<footer class="site-foot">
-  <div class="foot-inner">
-    <p><strong>ApexAtlas</strong> · 面向 F1 新手的赛道图鉴（2026 / 2027 双赛季）。弯角编号与赛段文字来自赛季技术指南与官方风格赛道地图；2027 赛道图来源：Formula 1 官方（formula1.com），版权归 Formula 1 所有。</p>
-    <p class="foot-links"><a href="#/data">数据来源与说明</a> · <a href="#/guide">术语速查</a></p>
-  </div>
-</footer>
-
-<script src="js/data.js?v=20261207-1"></script>
-<script src="js/map.js?v=20261207-1"></script>
-<script src="js/app.js?v=20261207-1"></script>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
