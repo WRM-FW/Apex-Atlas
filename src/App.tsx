@@ -112,7 +112,7 @@ export default function App() {
     page = <GuidePage year={year} />
   } else if (parts[0] === 'compare') {
     navKey = 'compare'
-    page = <ComparePage year={year} ids={parts[1] ? parts[1].split(',') : null} routeFor={routeFor} />
+    page = <ComparePage year={year} routeFor={routeFor} />
   } else if (parts[0] === 'data') {
     navKey = 'data'
     page = <DataPage year={year} />

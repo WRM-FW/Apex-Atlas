@@ -113,7 +113,7 @@ export function GuidePage({ year }: { year: SeasonYear }) {
               size="sm"
               aria-pressed={cat === c}
               onClick={() => setCat(c)}
-              className={cat === c ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+              className={cat === c ? 'bg-[#c20e63] font-semibold text-white' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
             >
               {c}
             </GlassButton>

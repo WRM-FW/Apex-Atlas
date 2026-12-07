@@ -230,7 +230,7 @@ function TrackBody({
                   size="sm"
                   aria-pressed={sector === ''}
                   onClick={() => setSector('')}
-                  className={sector === '' ? 'bg-[#0d0d14] font-semibold text-[#f7f4f1]' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
+                  className={sector === '' ? 'bg-[#c20e63] font-semibold text-white' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
                 >
                   全部赛段
                 </GlassButton>
@@ -241,7 +241,7 @@ function TrackBody({
                     size="sm"
                     aria-pressed={sector === s}
                     onClick={() => setSector(s)}
-                    className={sector === s ? 'bg-[#0d0d14] font-semibold text-[#f7f4f1]' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
+                    className={sector === s ? 'bg-[#c20e63] font-semibold text-white' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
                   >
                     <span className="dot" style={{ background: 'var(--s' + (i + 1) + ')', display: 'inline-block' }}></span> Sector {i + 1}
                   </GlassButton>
