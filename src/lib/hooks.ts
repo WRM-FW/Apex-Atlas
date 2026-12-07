@@ -1,25 +1,35 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { fetchSeason, fetchTrack, type SeasonData, type SeasonYear, type TrackData } from './data'
 
-type State<T> = { data: T | null; error: Error | null }
+type State<T> = { data: T | null; error: Error | null; pending: boolean }
 
+/**
+ * Fetch with stale-while-revalidate semantics: when the key changes (e.g.
+ * the season), the previous data stays on screen until the new data
+ * arrives — the page never blanks back to a full-screen spinner, and the
+ * page component (with its local UI state) is never unmounted mid-switch.
+ * The full-screen Loading state only appears when there is no data yet.
+ */
 function useFetch<T>(key: string, fn: () => Promise<T>): State<T> {
-  const [state, setState] = useState<State<T>>({ data: null, error: null })
+  const [state, setState] = useState<State<T>>({ data: null, error: null, pending: true })
+  const fnRef = useRef(fn)
+  fnRef.current = fn
   useEffect(() => {
     let alive = true
-    setState({ data: null, error: null })
-    fn().then(
+    setState((s) => ({ data: s.data, error: null, pending: true }))
+    fnRef.current().then(
       (data) => {
-        if (alive) setState({ data, error: null })
+        if (alive) setState({ data, error: null, pending: false })
       },
       (error: Error) => {
-        if (alive) setState({ data: null, error })
+        // With previous data on screen, a failed refresh keeps the old
+        // content instead of replacing the page with an error.
+        if (alive) setState((s) => (s.data ? { data: s.data, error: null, pending: false } : { data: null, error, pending: false }))
       },
     )
     return () => {
       alive = false
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key])
   return state
 }

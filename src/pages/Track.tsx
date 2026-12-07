@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArchChip, LoadError, Loading, Pips } from '@/components/common'
-import { GlassButton } from '@/components/ui/glass'
+import { GlassButton, GlassCard } from '@/components/ui/glass'
 import { TrackMap, type Selection } from '@/components/TrackMap'
 import {
   fetchSeason,
@@ -31,7 +31,9 @@ export function TrackPage({
 
   useEffect(() => {
     let alive = true
-    setState(null)
+    // Keep the previous track on screen while the next one loads (season
+    // switch / prev-next navigation): no full-screen spinner, no remount
+    // flash. Loading only shows when there is nothing to display yet.
     setError(null)
     ;(async () => {
       const raw = await fetchTrack(id)
@@ -64,9 +66,12 @@ export function TrackPage({
     if (state) document.title = state.t.circuit_zh + ' · ApexAtlas'
   }, [state])
 
-  if (error) return <LoadError error={error} />
+  if (error && !state) return <LoadError error={error} />
   if (!state) return <Loading />
-  return <TrackBody t={state.t} S={state.S} focus={focus} routeFor={routeFor} />
+  // Keyed by track id: a different track mounts a fresh body (its corner
+  // selection state starts clean) at the moment its data arrives, while a
+  // season-only change keeps the same body — and its selection — mounted.
+  return <TrackBody key={state.t.id} t={state.t} S={state.S} focus={focus} routeFor={routeFor} />
 }
 
 const LEGEND_MARKS: Record<string, React.ReactNode> = {
@@ -220,17 +225,36 @@ function TrackBody({
             <div className="map-card" ref={mapCardRef}>
               <TrackMap track={t} sel={sel} sector={sector} onPick={pick} />
               <div className="map-tools">
-                <button className="fchip" aria-pressed={sector === ''} onClick={() => setSector('')}>
+                <GlassButton
+                  material="tinted"
+                  size="sm"
+                  aria-pressed={sector === ''}
+                  onClick={() => setSector('')}
+                  className={sector === '' ? 'bg-[#0d0d14] font-semibold text-[#f7f4f1]' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
+                >
                   全部赛段
-                </button>
+                </GlassButton>
                 {['S1', 'S2', 'S3'].map((s, i) => (
-                  <button key={s} className="fchip" aria-pressed={sector === s} onClick={() => setSector(s)}>
+                  <GlassButton
+                    key={s}
+                    material="tinted"
+                    size="sm"
+                    aria-pressed={sector === s}
+                    onClick={() => setSector(s)}
+                    className={sector === s ? 'bg-[#0d0d14] font-semibold text-[#f7f4f1]' : 'bg-[rgba(13,13,20,0.05)] text-[rgba(13,13,20,0.78)]'}
+                  >
                     <span className="dot" style={{ background: 'var(--s' + (i + 1) + ')', display: 'inline-block' }}></span> Sector {i + 1}
-                  </button>
+                  </GlassButton>
                 ))}
-                <button className="fchip legend-toggle" aria-expanded={legendOpen} onClick={() => setLegendOpen((o) => !o)}>
+                <GlassButton
+                  material="tinted"
+                  size="sm"
+                  aria-expanded={legendOpen}
+                  onClick={() => setLegendOpen((o) => !o)}
+                  className="legend-toggle bg-[rgba(13,13,20,0.09)] font-semibold text-[rgba(13,13,20,0.88)]"
+                >
                   图例
-                </button>
+                </GlassButton>
               </div>
               {legendOpen && (
                 <ul className="legend">
@@ -249,9 +273,9 @@ function TrackBody({
               点击地图上的弯角气泡查看解析；键盘可用 ← → 逐个弯角浏览。
             </p>
           </div>
-          <aside className="panel" aria-live="polite">
+          <GlassCard material="tinted" className="panel" role="complementary" aria-live="polite">
             <PanelContent t={t} sel={sel} byCode={byCode} onJump={jumpGroup} />
-          </aside>
+          </GlassCard>
         </div>
       </section>
 
@@ -263,59 +287,59 @@ function TrackBody({
           </div>
         </div>
         {t.status === 'cancelled' && (
-          <div className="note" style={{ marginBottom: 14 }}>
+          <GlassCard material="tinted" className="note" style={{ marginBottom: 14 }}>
             本站原定列入 {S.season.year} 赛历，后被取消且未举行；以下为这条赛道本身的规格数据，不对应本赛季的比赛周末。
-          </div>
+          </GlassCard>
         )}
         {t.status === 'subject-to-homologation' && (
-          <div className="note" style={{ marginBottom: 14 }}>
+          <GlassCard material="tinted" className="note" style={{ marginBottom: 14 }}>
             本站已列入 {S.season.year} 赛历，但赛道须通过 FIA 认证后方可正式生效；以下数据按已公布的赛道布局整理，认证结果以 FIA 后续公告为准。
-          </div>
+          </GlassCard>
         )}
         {!t.metrics && (
-          <div className="note" style={{ marginBottom: 14 }}>
+          <GlassCard material="tinted" className="note" style={{ marginBottom: 14 }}>
             本站四项负荷评级尚无可靠来源，暂缺不填，待确认后补充。
-          </div>
+          </GlassCard>
         )}
         <div className="spec-grid">
-          <div className="spec">
+          <GlassCard material="tinted" className="spec">
             <div className="lab">单圈长度</div>
             <div className="val">
               {t.length_km.toFixed(3)} <small>km</small>
             </div>
             <div className="sub">{t.laps} 圈</div>
-          </div>
-          <div className="spec">
+          </GlassCard>
+          <GlassCard material="tinted" className="spec">
             <div className="lab">弯角数量</div>
             <div className="val">
               {t.corners.total} <small>个</small>
             </div>
             <div className="sub">{lr}</div>
-          </div>
+          </GlassCard>
           {t.record ? (
-            <div className="spec">
+            <GlassCard material="tinted" className="spec">
               <div className="lab">圈速纪录</div>
               <div className="val">{t.record.time}</div>
               <div className="sub">
                 {t.record.driver} · {t.record.year}
               </div>
-            </div>
+            </GlassCard>
           ) : (
-            <div className="spec">
+            <GlassCard material="tinted" className="spec">
               <div className="lab">圈速纪录</div>
               <div className="val">
                 <small>指南未收录</small>
               </div>
               <div className="sub">本站无官方数据章节</div>
-            </div>
+            </GlassCard>
           )}
-          <div className="spec">
+          <GlassCard material="tinted" className="spec">
             <div className="lab">正赛距离口径</div>
             <div className="val">
               ≥ {threshold} <small>km</small>
             </div>
             <div className="sub">计划 {t.laps} 圈 · 跑完超过该距离的最少完整圈数（不是长度×圈数的乘积）</div>
-          </div>
+          </GlassCard>
         </div>
         <div className="meters" style={{ marginTop: 16 }}>
           <Meter title="全油门比例" barCls="s3" pct={m.throttle_pct} label={<span>踩满油门的时间占比</span>} value={<b>{m.throttle_pct}%</b>} />
@@ -334,24 +358,27 @@ function TrackBody({
         </div>
         <div className="sectors">
           {t.sectors.map((s, i) => (
-            <div className="sector" key={s.id} style={{ ['--sc' as string]: 'var(--s' + (i + 1) + ')' } as React.CSSProperties}>
+            <GlassCard material="tinted" className="sector" key={s.id} style={{ ['--sc' as string]: 'var(--s' + (i + 1) + ')' } as React.CSSProperties}>
+              <span className="sector-bar" aria-hidden="true"></span>
               <h3>
                 Sector {i + 1} · {s.title}
               </h3>
               <div className="rng">{rngLabel(s)}</div>
               <p>{s.text}</p>
               <div style={{ marginTop: 12 }}>
-                <button
-                  className="fchip"
+                <GlassButton
+                  material="tinted"
+                  size="sm"
+                  className="bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.85)]"
                   onClick={() => {
                     setSector(s.id)
                     mapCardRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })
                   }}
                 >
                   在地图上高亮
-                </button>
+                </GlassButton>
               </div>
-            </div>
+            </GlassCard>
           ))}
         </div>
       </section>
@@ -366,7 +393,22 @@ function TrackBody({
         </div>
         <div className="clist" ref={clistRef}>
           {t.corner_groups.map((g, i) => (
-            <button key={i} className={'crow' + (sel.g === i ? ' on' : '')} data-g={i} onClick={() => jumpGroup(i)}>
+            <GlassCard
+              key={i}
+              material="tinted"
+              className={'crow' + (sel.g === i ? ' on' : '')}
+              data-g={i}
+              role="button"
+              tabIndex={0}
+              aria-pressed={sel.g === i}
+              onClick={() => jumpGroup(i)}
+              onKeyDown={(e: React.KeyboardEvent) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault()
+                  jumpGroup(i)
+                }
+              }}
+            >
               <span className="code">
                 {g.cs}
                 <i>{g.sector || ''}</i>
@@ -375,7 +417,7 @@ function TrackBody({
                 <h4>{g.name}</h4>
                 <p>{g.text}</p>
               </span>
-            </button>
+            </GlassCard>
           ))}
         </div>
       </section>
@@ -388,34 +430,38 @@ function TrackBody({
           </div>
         </div>
         <div className="cols-2">
-          <div className="note">
+          <GlassCard material="tinted" className="note">
             <b>关键调校</b>
             <br />
             {Number(S.season.year) === 2027
               ? '2027 调校分析待确认：本站暂无 2027 赛季专属的调校资料，不沿用 2026 赛季内容冒充本赛季分析，待可靠来源确认后补充。'
               : t.setup_2026}
-          </div>
-          <div className="note green">
+          </GlassCard>
+          <GlassCard material="tinted" className="note green">
             <b>新手看点</b>
             <br />
             {t.watch}
-          </div>
+          </GlassCard>
         </div>
       </section>
 
       <div className="pager">
         {prev ? (
           <a href={routeFor('/track/' + prev.id)}>
-            <span>上一站 {prev.round}</span>
-            <b>{prev.circuit_zh}</b>
+            <GlassCard material="tinted" className="pager-card">
+              <span>上一站 {prev.round}</span>
+              <b>{prev.circuit_zh}</b>
+            </GlassCard>
           </a>
         ) : (
           <span></span>
         )}
         {next ? (
           <a className="next" href={routeFor('/track/' + next.id)}>
-            <span>下一站 {next.round}</span>
-            <b>{next.circuit_zh}</b>
+            <GlassCard material="tinted" className="pager-card">
+              <span>下一站 {next.round}</span>
+              <b>{next.circuit_zh}</b>
+            </GlassCard>
           </a>
         ) : (
           <span></span>
@@ -439,7 +485,7 @@ function Meter({
   value: React.ReactNode
 }) {
   return (
-    <div className="meter">
+    <GlassCard material="tinted" className="meter-glass">
       <div className="lab">
         <b style={{ color: 'var(--text)' }}>{title}</b>
       </div>
@@ -450,7 +496,7 @@ function Meter({
         {label}
         {value}
       </div>
-    </div>
+    </GlassCard>
   )
 }
 

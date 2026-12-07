@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ArchChip, LoadError, Loading } from '@/components/common'
-import { GlassButton, GlassSelect } from '@/components/ui/glass'
+import { GlassButton, GlassCard, GlassSelect } from '@/components/ui/glass'
 import {
   assetUrl,
   fetchTrack,
@@ -133,7 +133,7 @@ function CompareCol({
 }) {
   const mt = t.metrics
   return (
-    <div className="cmp-col">
+    <GlassCard material="tinted" className="cmp-col rounded-[22px] bg-[#181824]">
       <div className="top">
         <a href={routeFor('/track/' + t.id)}>
           <img src={assetUrl(t.map.thumb)} alt={t.circuit_zh} />
@@ -166,7 +166,7 @@ function CompareCol({
           </dd>
         </div>
       </dl>
-    </div>
+    </GlassCard>
   )
 }
 

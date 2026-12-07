@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { LoadError, Loading } from '@/components/common'
+import { GlassButton, GlassCard } from '@/components/ui/glass'
 import type { SeasonYear } from '@/lib/data'
 import { useSeason } from '@/lib/hooks'
 
@@ -34,7 +35,7 @@ export function GuidePage({ year }: { year: SeasonYear }) {
 
       <section style={{ marginTop: 26 }}>
         {S.rules.map((r, i) => (
-          <div className="acc" key={r.id} data-open={open === i}>
+          <GlassCard material="tinted" className="acc" key={r.id} data-open={open === i}>
             <button aria-expanded={open === i} onClick={() => setOpen(open === i ? -1 : i)}>
               <span className="t">{r.title}</span>
               <span className="s">{r.short}</span>
@@ -43,7 +44,7 @@ export function GuidePage({ year }: { year: SeasonYear }) {
             <div className="body">
               <p>{r.body}</p>
             </div>
-          </div>
+          </GlassCard>
         ))}
       </section>
 
@@ -54,26 +55,28 @@ export function GuidePage({ year }: { year: SeasonYear }) {
             <h2>怎么看一张赛道地图</h2>
           </div>
         </div>
-        <div className="tbl-wrap">
-          <table className="tbl">
-            <thead>
-              <tr>
-                <th style={{ width: 180 }}>图上元素</th>
-                <th>含义与用途</th>
-              </tr>
-            </thead>
-            <tbody>
-              {S.map_legend.map((x) => (
-                <tr key={x.item}>
-                  <td>
-                    <b>{x.item}</b>
-                  </td>
-                  <td>{x.text}</td>
+        <GlassCard material="tinted" className="tbl-glass">
+          <div className="tbl-scroll">
+            <table className="tbl">
+              <thead>
+                <tr>
+                  <th style={{ width: 180 }}>图上元素</th>
+                  <th>含义与用途</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {S.map_legend.map((x) => (
+                  <tr key={x.item}>
+                    <td>
+                      <b>{x.item}</b>
+                    </td>
+                    <td>{x.text}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </GlassCard>
       </section>
 
       <section>
@@ -85,11 +88,12 @@ export function GuidePage({ year }: { year: SeasonYear }) {
         </div>
         <div className="sectors">
           {S.watch_tips.map((x, i) => (
-            <div className="sector" key={x.title} style={{ ['--sc' as string]: 'var(--s' + ((i % 3) + 1) + ')' } as React.CSSProperties}>
+            <GlassCard material="tinted" className="sector" key={x.title} style={{ ['--sc' as string]: 'var(--s' + ((i % 3) + 1) + ')' } as React.CSSProperties}>
+              <span className="sector-bar" aria-hidden="true"></span>
               <h3>{x.title}</h3>
               <div className="rng">Tip {i + 1}</div>
               <p>{x.text}</p>
-            </div>
+            </GlassCard>
           ))}
         </div>
       </section>
@@ -103,33 +107,42 @@ export function GuidePage({ year }: { year: SeasonYear }) {
         </div>
         <div className="filters">
           {cats.map((c) => (
-            <button key={c} className="fchip" aria-pressed={cat === c} onClick={() => setCat(c)}>
+            <GlassButton
+              key={c}
+              material="tinted"
+              size="sm"
+              aria-pressed={cat === c}
+              onClick={() => setCat(c)}
+              className={cat === c ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+            >
               {c}
-            </button>
+            </GlassButton>
           ))}
         </div>
-        <div className="tbl-wrap">
-          <table className="tbl">
-            <thead>
-              <tr>
-                <th style={{ width: 150 }}>术语</th>
-                <th style={{ width: 190 }}>英文</th>
-                <th>含义</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((g) => (
-                <tr key={g.term + g.en}>
-                  <td>
-                    <b>{g.term}</b>
-                  </td>
-                  <td style={{ color: 'var(--muted)' }}>{g.en}</td>
-                  <td>{g.text}</td>
+        <GlassCard material="tinted" className="tbl-glass">
+          <div className="tbl-scroll">
+            <table className="tbl">
+              <thead>
+                <tr>
+                  <th style={{ width: 150 }}>术语</th>
+                  <th style={{ width: 190 }}>英文</th>
+                  <th>含义</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {rows.map((g) => (
+                  <tr key={g.term + g.en}>
+                    <td>
+                      <b>{g.term}</b>
+                    </td>
+                    <td style={{ color: 'var(--muted)' }}>{g.en}</td>
+                    <td>{g.text}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </GlassCard>
       </section>
     </>
   )

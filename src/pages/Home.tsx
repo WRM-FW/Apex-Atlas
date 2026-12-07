@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search } from 'lucide-react'
 import { ArchChip, LoadError, Loading } from '@/components/common'
-import { GlassButton, GlassSearch } from '@/components/ui/glass'
+import { GlassButton, GlassCard, GlassSearch } from '@/components/ui/glass'
 import { ARCH, assetUrl, km, type SeasonData } from '@/lib/data'
 import { useSeason } from '@/lib/hooks'
 import type { SeasonYear } from '@/lib/data'
@@ -85,37 +85,37 @@ function HomeBody({
               {S.season.intro}
             </p>
             <div className="hero-stats">
-              <div className="stat">
+              <GlassCard material="tinted" className="stat">
                 <b>{roundsN}</b>
                 <span>场大奖赛</span>
-              </div>
-              <div className="stat">
+              </GlassCard>
+              <GlassCard material="tinted" className="stat">
                 <b>{sprints}</b>
                 <span>含冲刺赛</span>
-              </div>
-              <div className="stat">
+              </GlassCard>
+              <GlassCard material="tinted" className="stat">
                 <b>{corners}</b>
                 <span>可点击弯角</span>
-              </div>
-              <div className="stat">
+              </GlassCard>
+              <GlassCard material="tinted" className="stat">
                 <b>{km(longest.length_km)}</b>
                 <span>最长 {longest.circuit_zh}</span>
-              </div>
-              <div className="stat">
+              </GlassCard>
+              <GlassCard material="tinted" className="stat">
                 <b>{km(shortest.length_km)}</b>
                 <span>最短 {shortest.circuit_zh}</span>
-              </div>
+              </GlassCard>
             </div>
           </div>
           <div className="cols-2" style={{ gridTemplateColumns: '1fr' }}>
-            <div className="note blue">
+            <GlassCard material="tinted" className="note blue">
               <b>第一次看 F1？</b> 先花三分钟弄懂 {S.season.year} 年的规则要点： 主动空气动力学、动力单元配比与超车模式。
               <div style={{ marginTop: 10 }}>
                 <GlassButton material="tinted" size="md" className="bg-[#e51073] text-white" asChild>
                   <a href={routeFor('/guide')}>阅读新手指南 →</a>
                 </GlassButton>
               </div>
-            </div>
+            </GlassCard>
           </div>
         </div>
         <div className="hero-strip"></div>
@@ -127,17 +127,17 @@ function HomeBody({
             <span className="eyebrow">Step 1</span>
             <h2>先看懂地图上的符号</h2>
           </div>
-          <a className="chip" href={routeFor('/guide')}>
-            完整图例
-          </a>
+          <GlassButton asChild material="tinted" size="sm" className="bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.85)]">
+            <a href={routeFor('/guide')}>完整图例</a>
+          </GlassButton>
         </div>
         <div className="cols-2">
           {S.map_legend.slice(0, 3).map((item) => (
-            <div className="note" key={item.item}>
+            <GlassCard material="tinted" className="note" key={item.item}>
               <b>{item.item}</b>
               <br />
               {item.text.length > 96 ? item.text.slice(0, 96) + '…' : item.text}
-            </div>
+            </GlassCard>
           ))}
         </div>
       </section>
@@ -158,13 +158,26 @@ function HomeBody({
           {ts.some((t) => t.status === 'subject-to-homologation') ? '；其中土耳其站须通过 FIA 赛道认证后生效' : ''}。
         </p>
         <div className="filters">
-          <button className="fchip" aria-pressed={f === 'all'} onClick={() => setF('all')}>
+          <GlassButton
+            material="tinted"
+            size="sm"
+            aria-pressed={f === 'all'}
+            onClick={() => setF('all')}
+            className={f === 'all' ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+          >
             全部
-          </button>
+          </GlassButton>
           {Object.keys(ARCH).map((k) => (
-            <button key={k} className="fchip" aria-pressed={f === k} onClick={() => setF(k)}>
+            <GlassButton
+              key={k}
+              material="tinted"
+              size="sm"
+              aria-pressed={f === k}
+              onClick={() => setF(k)}
+              className={f === k ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+            >
               {ARCH[k].zh}
-            </button>
+            </GlassButton>
           ))}
           <GlassSearch
             className="home-search"
@@ -182,25 +195,27 @@ function HomeBody({
           ) : (
             filtered.map((t) => (
               <a className="tcard" key={t.id} href={routeFor('/track/' + t.id)}>
-                <div className="tcard-map">
-                  <span className="rn">{t.round}</span>
-                  <img src={assetUrl(t.thumb)} alt={t.circuit_zh + '赛道缩略图'} loading="lazy" />
-                </div>
-                <div className="tcard-body">
-                  <h3>
-                    {t.flag} {t.name_zh.replace(/大奖赛$/, '')}
-                  </h3>
-                  <div className="tcard-sub">
-                    {t.circuit_zh} · {t.city}
+                <GlassCard material="tinted" className="tcard-glass flex flex-1 flex-col rounded-[22px] bg-[#181824]">
+                  <div className="tcard-map">
+                    <span className="rn">{t.round}</span>
+                    <img src={assetUrl(t.thumb)} alt={t.circuit_zh + '赛道缩略图'} loading="lazy" />
                   </div>
-                  <p className="tcard-note">{t.intro_short}</p>
-                  <div className="tcard-meta">
-                    <ArchChip id={t.archetype} />
-                    <span className="chip">{t.length_km.toFixed(3).replace(/0+$/, '').replace(/\.$/, '')} km</span>
-                    <span className="chip">{t.corners_total} 弯</span>
-                    {t.sprint && <span className="chip solid sprint">冲刺赛</span>}
+                  <div className="tcard-body">
+                    <h3>
+                      {t.flag} {t.name_zh.replace(/大奖赛$/, '')}
+                    </h3>
+                    <div className="tcard-sub">
+                      {t.circuit_zh} · {t.city}
+                    </div>
+                    <p className="tcard-note">{t.intro_short}</p>
+                    <div className="tcard-meta">
+                      <ArchChip id={t.archetype} />
+                      <span className="chip">{t.length_km.toFixed(3).replace(/0+$/, '').replace(/\.$/, '')} km</span>
+                      <span className="chip">{t.corners_total} 弯</span>
+                      {t.sprint && <span className="chip solid sprint">冲刺赛</span>}
+                    </div>
                   </div>
-                </div>
+                </GlassCard>
               </a>
             ))
           )}
@@ -216,11 +231,13 @@ function HomeBody({
         </div>
         <div className="sectors">
           {S.archetypes.map((a) => (
-            <div
+            <GlassCard
+              material="tinted"
               className="sector"
               key={a.id}
               style={{ ['--sc' as string]: (ARCH[a.id] || {}).color } as React.CSSProperties}
             >
+              <span className="sector-bar" aria-hidden="true"></span>
               <h3>{a.zh}</h3>
               <div className="rng">{a.en}</div>
               <p>{a.desc}</p>
@@ -234,7 +251,7 @@ function HomeBody({
                   ) : null
                 })}
               </div>
-            </div>
+            </GlassCard>
           ))}
         </div>
       </section>
