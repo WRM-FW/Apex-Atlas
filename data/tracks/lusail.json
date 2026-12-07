@@ -1,6 +1,5 @@
 {
  "id": "lusail",
- "round": "R22",
  "name_zh": "卡塔尔大奖赛",
  "name_en": "Qatar Grand Prix",
  "circuit_zh": "卢赛尔国际赛车场",
@@ -8,17 +7,12 @@
  "country": "卡塔尔",
  "city": "卢赛尔",
  "flag": "🇶🇦",
- "dates": "11月27-29日",
- "sprint": false,
- "kind": "专用赛道（轮胎地狱）",
  "archetype": "high-downforce",
  "length_km": 5.419,
- "laps": 57,
  "corners": {
   "total": 16,
   "left": 6,
-  "right": 10,
-  "guide_total": 16
+  "right": 10
  },
  "record": {
   "time": "1:22.384",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "高",
+   "极高",
    5
   ],
   "throttle_pct": 68,

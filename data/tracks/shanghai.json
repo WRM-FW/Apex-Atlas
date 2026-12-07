@@ -1,6 +1,5 @@
 {
  "id": "shanghai",
- "round": "R02",
  "name_zh": "中国大奖赛",
  "name_en": "Chinese Grand Prix",
  "circuit_zh": "上海国际赛车场",
@@ -8,17 +7,12 @@
  "country": "中国",
  "city": "上海",
  "flag": "🇨🇳",
- "dates": "3月13-15日",
- "sprint": true,
- "kind": "专用赛道（冲刺赛站）",
  "archetype": "stop-and-go",
  "length_km": 5.451,
- "laps": 56,
  "corners": {
   "total": 16,
   "left": 7,
-  "right": 9,
-  "guide_total": 16
+  "right": 9
  },
  "record": {
   "time": "1:32.238",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "中高",
+   "高",
    4
   ],
   "throttle_pct": 58,
@@ -304,7 +298,7 @@
    "group": 9
   }
  ],
- "setup_2026": "1.2 公里大直道对 350kW 电机的电量分配是极限考验：直道模式开早了、前期放电过猛，后半程就会因电能耗尽（电能削波，Clipping）而出现明显掉速。这里的调校核心是能量释放曲线，而不是单纯的下压力取舍。",
+ "setup_2026": "1.2 公里大直道对 350 kW 电机的电量分配是极限考验：直道模式开早了、前期放电过猛，后半程就会因电能耗尽（电能削波，Clipping）而出现明显掉速。这里的调校核心是能量释放曲线，而不是单纯的下压力取舍。",
  "watch": "注意 T14 之前的直道尾速和两车电量状态：谁在直道末端还留着电，谁就能在发卡弯前完成超越。",
  "map": {
   "file": "assets/maps/shanghai.webp",

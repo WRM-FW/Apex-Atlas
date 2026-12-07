@@ -43,3 +43,25 @@ pip install pillow numpy scipy
 `content_a.py` … `content_d.py` 按赛站分组存放中文文案（简介、赛段、弯角解析、调校要点），
 `content_season.py` 存放赛季概览、新规、流派分类、图例、术语表与数据说明。
 改完执行 `python build_data.py <站点目录>` 重新生成 JSON。
+
+## 赛季索引的维护方式（审计 D-19 定版：手工维护，不写生成器）
+
+赛季索引（`data/season.json`、`data/season-2027.json`）为手工维护，生成脚本只覆盖
+单季结构，新赛季索引按下列口径手工建立/更新：
+
+* **字段归属（D-07）**：索引条目独占赛季字段——`round / dates / sprint / laps /
+  kind / status / length_km / corners_total` 与展示名（`name_zh` 等）；条目**不再**
+  存放 `throttle_pct / downforce / braking / tyre_wear`（四项评级只存赛道文件
+  `metrics`，前端只从赛道文件读取）。赛道文件只存与赛季无关的规格、解析与热点，
+  不得回填赛季字段。
+* **kind 口径（D-01）**：只写赛道形态（如「专用赛道」），冲刺身份只由 `sprint`
+  布尔字段 + 页面固定冲刺 chip 表达，kind 不再带「（冲刺赛站）」后缀。
+* **status 白名单**：`confirmed / cancelled / subject-to-homologation / relocated`
+  （或不写）。新增取值先改 `tools/check_site.py` 的白名单再用。
+* **评级词表（D-02）**：`metrics` 标签与 1–5 档位一一对应（下压力 最低/低/中等/
+  高/极高；制动 极轻/轻/中等/重度/极重；轮胎磨损 极低/低/中等/高/极高），
+  校验器会逐项核对，禁止自创标签。
+* **提交前清单**：① `npm run build` 通过；② `python tools/check_site.py dist`
+  与 `python tools/check_site.py . --src` 均退出码 0；③ 若动了数据内容，
+  同步 bump `src/lib/data.ts` 的 `DATA_VERSION` 与两季 `data_sources.updated`；
+  ④ 流派 `archetypes[].tracks` 与条目 `archetype` 双向对齐（校验器 R-08 会查）。

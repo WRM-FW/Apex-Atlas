@@ -7,7 +7,7 @@
     "sprints": 10,
     "continents": "亚洲 / 欧洲 / 北美洲 / 南美洲 / 大洋洲",
     "race_distance_km": 290,
-    "intro": "2027 是 2026 规则大改后的第二年：动力单元配比再平衡为内燃机/电机 58/42，正赛距离一年期缩短为 290 公里，冲刺赛扩增到 10 站。赛历共 24 站：巴林回到萨基尔任揭幕战，葡萄牙波尔蒂芒与土耳其伊斯坦布尔公园自 2021 年后回归，吉达回归；赞德弗尔特 2026 赛季后退出赛历，巴塞罗那轮换休赛一年，西班牙只剩马德里一站。本手册以官方赛道地图为基础，带你快速读懂每条赛道的布局、弯角与比赛特点。",
+    "intro": "2027 是 2026 规则大改后的第二年：动力单元配比再平衡为内燃机/电机 58/42，正赛距离一年期缩短为 290 公里，冲刺赛扩增到 10 站。赛历共 24 站：巴林回到萨基尔任揭幕战，葡萄牙波尔蒂芒与土耳其伊斯坦布尔公园自 2021 年后回归，吉达回归；赞德弗尔特 2026 赛季后退出赛历，巴塞罗那轮换休赛一年，西班牙只剩马德里一站。本手册以 Formula 1 官方分站赛道图为参考，带你快速读懂每条赛道的布局、弯角与比赛特点。",
     "note": "数据与弯角编号来源见“数据说明”页。",
     "source_url": "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/",
     "announced_date": "2026-09-16",
@@ -28,8 +28,8 @@
     {
       "id": "power-unit",
       "title": "动力单元再平衡：58/42 配比",
-      "short": "内燃机升至 420kW，MGU-K 降至 300kW",
-      "body": "2027 年动力单元配比由 2026 年的约 53/47 调整为内燃机/电机 58/42（FIA 与 F1、车队及制造商达成协议，WMSC（世界汽车运动理事会） 2026 年 6 月批准）：内燃机最大功率提升至 420kW、燃油流量增加 5%，MGU-K 最大输出降至 300kW（回收功率上限提高）。目的在于缓解 2026 年直道末端因电能耗尽出现的明显掉速（电能削波）。2028 年配比将进一步变为 60/40。"
+      "short": "内燃机升至 420 kW，MGU-K 正常驱动上限 300 kW（超车模式 350 kW）",
+      "body": "2027 年动力单元配比由 2026 年的约 53/47 调整为内燃机/电机 58/42（FIA 与 F1、车队及制造商达成协议，WMSC（世界汽车运动理事会） 2026 年 6 月批准）：内燃机最大功率提升至 420 kW、燃油流量增加 5%，MGU-K 正常驱动功率上限降至 300 kW，超车模式（Overtake Mode）下仍可达 350 kW，最大回收功率则提高至 375 kW。目的在于缓解 2026 年直道末端因电能耗尽出现的明显掉速（电能削波）。2028 年配比将进一步变为 60/40。"
     },
     {
       "id": "overtake-mode",
@@ -40,8 +40,8 @@
     {
       "id": "chassis",
       "title": "更紧凑敏捷的底盘",
-      "short": "轴距 3400mm、车宽 1900mm、减重 30kg",
-      "body": "现行赛车轴距缩短到 3400mm，车宽收窄到 1900mm，最低车重减少 30kg。更小的车身在摩纳哥、新加坡、亨格罗宁这类低速狭窄赛道上弯心灵活度明显提升，变向响应更敏锐；代价是高速弯里的稳定性更难做。"
+      "short": "轴距 3400 mm、车宽 1900 mm、减重 30 kg",
+      "body": "现行赛车轴距缩短到 3400 mm，车宽收窄到 1900 mm，最低车重减少 30 kg。更小的车身在摩纳哥、新加坡、亨格罗宁这类低速狭窄赛道上弯心灵活度明显提升，变向响应更敏锐；代价是高速弯里的稳定性更难做。"
     },
     {
       "id": "energy",
@@ -52,7 +52,7 @@
     {
       "id": "race-distance-290",
       "title": "正赛距离缩短：290 公里（仅 2027 年）",
-      "short": "多数赛道少跑 2–3 圈，摩纳哥仍为 260 公里",
+      "short": "多数赛道少跑 2-3 圈，摩纳哥仍为 260 公里",
       "body": "FIA F1 委员会通过、WMSC（世界汽车运动理事会） 2026 年 10 月批准写入《2027 竞赛规则》：标准正赛距离由 305 公里降为 290 公里，以配合 2027 动力单元燃油流量调整，属一年期临时措施，2028 年恢复 305 公里。本手册 2027 各站圈数已按新距离逐站重算（摩纳哥例外，保持 260 公里）。"
     },
     {
@@ -95,7 +95,7 @@
       "id": "stop-and-go",
       "zh": "重刹牵引型",
       "en": "Stop-and-Go / Heavy Braking & Traction",
-      "desc": "大直道与急发卡弯交替出现，刹车盘面临超过 1000°C 的热负荷，同时为 350kW 电机提供全季最充沛的动能回收。",
+      "desc": "大直道与急发卡弯交替出现，刹车盘面临超过 1000℃ 的热负荷，同时为 350 kW 电机提供全季最充沛的动能回收。",
       "tracks": [
         "montreal",
         "red-bull-ring",
@@ -303,7 +303,7 @@
       "term": "动能电机（MGU-K）",
       "en": "Motor Generator Unit – Kinetic",
       "cat": "能量",
-      "text": "回收制动动能并驱动车轮的电机单元。2027 年常规最大驱动功率降至 300kW（超车模式激活期可达 350kW），与内燃机形成约 58/42 的动力配比。"
+      "text": "回收制动动能并驱动车轮的电机单元。2027 年常规最大驱动功率降至 300 kW（超车模式激活期可达 350 kW），与内燃机形成约 58/42 的动力配比。"
     }
   ],
   "data_sources": {
@@ -314,7 +314,7 @@
         "used": "2027 赛历 24 站站序、日期、冲刺赛 10 站、季前测试安排。"
       },
       {
-        "src": "F1 官方赛道图（formula1.com 分站页 detailed 图）：27 条赛道地图中 24 条对应 2027 分站；barcelona、sepang、zandvoort 三张为 2026 遗留图，沿用 2026 版来源",
+        "src": "2027 分站赛道图（来源 formula1.com 分站页 detailed 图）：27 条赛道地图中 24 条对应 2027 分站；barcelona、sepang、zandvoort 三张为 2026 遗留图，沿用 2026 版来源",
         "used": "2027 赛季赛道布局图片与来源标注；萨基尔、波尔蒂芒、伊斯坦布尔公园三条新赛道的地图与弯角编号。"
       },
       {
@@ -324,12 +324,16 @@
     ],
     "notes": [
       "土耳其站（伊斯坦布尔公园）官方标注须通过 FIA 赛道认证（subject to FIA circuit homologation）后生效，本站以 status 字段单独标注，认证结果公布后只需改这一条数据。",
-      "萨基尔、波尔蒂芒、伊斯坦布尔公园为 2027 赛季新纳入本站数据的三条既有赛道：弯角热点坐标已按 F1 官方赛道图上的编号圆标逐个标定，逐弯解析、赛段说明与调校/观赛要点已按站内其他赛道同一口径补齐；全部赛道的四项负荷评级（metrics）为本站按同类赛道口径给出的编辑评级，非官方数据；萨基尔计时段按 T1–T4 / T5–T12 / T13–T15 划分（12 号弯属第二计时段）。",
+      "萨基尔、波尔蒂芒、伊斯坦布尔公园为 2027 赛季新纳入本站数据的三条既有赛道：弯角热点坐标已按 F1 官方赛道图上的编号圆标逐个标定，逐弯解析、赛段说明与调校/观赛要点已按站内其他赛道同一口径补齐；全部赛道的四项负荷评级（metrics）为本站按同类赛道口径给出的编辑评级，非官方数据；萨基尔计时段按 T1-T4 / T5-T12 / T13-T15 划分（12 号弯属第二计时段）。",
       "2027 各站具体时段（练习/排位/正赛发车时间）官方尚未公布，本站不预填。",
-      "赛道图为 Formula 1 官方美术资产，版权归 Formula 1 所有，本站仅作赛道认知与学习用途并标注来源。",
-      "吉达单圈长度 6.174 km 采用 FIA 中心线口径；赛道官网另列 6.176 km，两口径相差 0.002 km（约 2 米），本站保留 FIA 口径数值。"
+      "2027 赛道图来源于 Formula 1 官方分站页（formula1.com），版权归 Formula 1 所有；本站仅作赛道认知与学习用途并标注来源。",
+      "吉达单圈长度 6.174 km 采用 FIA 中心线口径；赛道官网另列 6.176 km，两口径相差 0.002 km（约 2 米），本站保留 FIA 口径数值。",
+      "站内“圈速纪录”均为正赛最快圈（Race Fastest Lap），非排位赛最快圈；跨年代纪录可能对应旧版布局，跨布局纪录不具直接可比性。",
+      "四项负荷评级采用 1-5 档标准词表，标签与档位一一对应：下压力为最低/低/中等/高/极高，制动负荷为极轻/轻/中等/重度/极重，轮胎磨损为极低/低/中等/高/极高；全油门比例为时间占比百分比。",
+      "本站数据按赛季组织：站次、日期、圈数、冲刺安排与分站状态以各赛季索引为准，赛道文件只保存与赛季无关的规格、解析与热点，两处不再重复存放同一字段。",
+      "2027 各站圈数按标准正赛距离 290 km（摩纳哥 260 km）的规则口径反推（完成超过该距离所需的最少完整圈数），非官方核定圈数；官方逐站圈数公布后以官方为准。"
     ],
-    "attribution": "2027 赛道图来源：Formula 1 官方（formula1.com），版权归 Formula 1 所有。"
+    "attribution": "2027 赛道图来源：Formula 1 官方分站页（formula1.com），版权归 Formula 1 所有。"
   },
   "tracks": [
     {
@@ -348,16 +352,16 @@
       "laps": 54,
       "corners_total": 15,
       "archetype": "stop-and-go",
-      "kind": "专用赛道（冲刺赛站）",
+      "kind": "专用赛道",
       "status": "confirmed",
       "thumb": "assets/maps/sakhir_thumb.webp",
-      "intro_short": "2027 年巴林大奖赛回到萨基尔的巴林国际赛道举行，并担任赛季揭幕战（3月12–14日）；2026 年巴林大奖赛曾由雪邦赛道异地承办。巴林站 2027 年首次采用冲刺赛周末格式，季前测试于 2 月 24–27 日在同一赛道举行。"
+      "intro_short": "2027 年巴林大奖赛回到萨基尔的巴林国际赛道举行，并担任赛季揭幕战（3月12-14日）；2026 年巴林大奖赛曾由雪邦赛道异地承办。巴林站 2027 年首次采用冲刺赛周末格式，季前测试于 2 月 24-27 日在同一赛道举行。"
     },
     {
       "id": "jeddah",
       "round": "R02",
       "name_zh": "沙特阿拉伯大奖赛",
-      "name_en": "Saudi Arabian Grand Prix",
+      "name_en": "Saudi Arabian Grand Prix (Jeddah)",
       "circuit_zh": "吉达滨海赛道",
       "circuit_en": "Jeddah Corniche Circuit",
       "country": "沙特阿拉伯",
@@ -371,15 +375,6 @@
       "archetype": "speed-temple",
       "kind": "市街高速赛道",
       "thumb": "assets/maps/jeddah_thumb.webp",
-      "throttle_pct": 79,
-      "downforce": [
-        "中低",
-        2
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "吉达 2026 年被取消后，2027 年以 R02 回归赛历：沿红海滨海大道铺开的高速街道赛道，全油门比例极高、护墙紧贴路面。",
       "status": "confirmed"
     },
@@ -401,15 +396,6 @@
       "archetype": "stop-and-go",
       "kind": "公园半永久赛道",
       "thumb": "assets/maps/albert-park_thumb.webp",
-      "throttle_pct": 72,
-      "downforce": [
-        "中高",
-        4
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "墨尔本是很多赛季的开场站，也是一条“不像街道赛的街道赛”：赛道围绕阿尔伯特湖展开，大部分路面平时为公园公共道路，赛事期间才封闭使用。",
       "status": "confirmed"
     },
@@ -431,16 +417,7 @@
       "archetype": "high-downforce",
       "kind": "专用赛道（8 字形）",
       "thumb": "assets/maps/suzuka_thumb.webp",
-      "throttle_pct": 67,
-      "downforce": [
-        "高",
-        5
-      ],
-      "braking": [
-        "中等",
-        3
-      ],
-      "intro_short": "铃鹿赛道由专业设计师精心规划打造，依自然山势起伏铺就，是全球唯一呈“8字形”立体交叉布局的 F1 赛道。",
+      "intro_short": "铃鹿赛道由专业设计师精心规划打造，依自然山势起伏铺就，是全球唯一呈“8 字形”立体交叉布局的 F1 赛道。",
       "status": "confirmed"
     },
     {
@@ -461,15 +438,6 @@
       "archetype": "stop-and-go",
       "kind": "专用赛道",
       "thumb": "assets/maps/shanghai_thumb.webp",
-      "throttle_pct": 58,
-      "downforce": [
-        "中高",
-        4
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
       "intro_short": "上海国际赛车场是一条“前段磨车、后段拼直线”的典型赛道。",
       "status": "confirmed"
     },
@@ -491,15 +459,6 @@
       "archetype": "street-precision",
       "kind": "体育场周边混合赛道",
       "thumb": "assets/maps/miami_thumb.webp",
-      "throttle_pct": 60,
-      "downforce": [
-        "中等",
-        3
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "迈阿密国际赛道围绕硬石体育场而建，兼具致敬银石与斯帕的高速连续弯段，以及高速公路立交桥下的狭窄技术弯群。",
       "status": "confirmed"
     },
@@ -519,17 +478,8 @@
       "laps": 67,
       "corners_total": 14,
       "archetype": "stop-and-go",
-      "kind": "半永久街道赛道（冲刺赛站）",
+      "kind": "半永久街道赛道",
       "thumb": "assets/maps/montreal_thumb.webp",
-      "throttle_pct": 74,
-      "downforce": [
-        "低",
-        2
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
       "intro_short": "蒙特利尔是典型的“冲刺—重刹”型赛道：布局由长直道与慢速减速弯交替组成，包含多处极具考验的高负荷刹车区。",
       "status": "confirmed"
     },
@@ -551,15 +501,6 @@
       "archetype": "street-precision",
       "kind": "街道赛道",
       "thumb": "assets/maps/monaco_thumb.webp",
-      "throttle_pct": 35,
-      "downforce": [
-        "最大",
-        5
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "摩纳哥是全年最短、最慢、也最不容许犯错的赛道。",
       "status": "confirmed"
     },
@@ -582,7 +523,7 @@
       "kind": "专用赛道（起伏地形）",
       "status": "confirmed",
       "thumb": "assets/maps/portimao_thumb.webp",
-      "intro_short": "葡萄牙大奖赛 2027 年回归波尔蒂芒的阿尔加维国际赛道（6月18–20日），上次办赛为 2021 年，时隔 6 年回归；该站已签约 2 年，覆盖 2027–2028 赛季。"
+      "intro_short": "葡萄牙大奖赛 2027 年回归波尔蒂芒的阿尔加维国际赛道（6月18-20日），上次办赛为 2021 年，时隔 6 年回归；该站已签约 2 年，覆盖 2027-2028 赛季。"
     },
     {
       "id": "silverstone",
@@ -602,15 +543,6 @@
       "archetype": "high-downforce",
       "kind": "专用赛道（高速）",
       "thumb": "assets/maps/silverstone_thumb.webp",
-      "throttle_pct": 70,
-      "downforce": [
-        "极高",
-        5
-      ],
-      "braking": [
-        "中等",
-        2
-      ],
       "intro_short": "银石是 F1 的发源地，也是全年对空气动力学下压力与车手体能要求最高的赛道之一。",
       "status": "confirmed"
     },
@@ -632,15 +564,6 @@
       "archetype": "stop-and-go",
       "kind": "专用赛道（短圈）",
       "thumb": "assets/maps/red-bull-ring_thumb.webp",
-      "throttle_pct": 77,
-      "downforce": [
-        "中低",
-        2
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "红牛环只有 10 个弯、单圈约 64 秒，是全年最快节奏的赛道之一。",
       "status": "confirmed"
     },
@@ -662,15 +585,6 @@
       "archetype": "speed-temple",
       "kind": "专用赛道（最长）",
       "thumb": "assets/maps/spa_thumb.webp",
-      "throttle_pct": 71,
-      "downforce": [
-        "中等",
-        3
-      ],
-      "braking": [
-        "中等",
-        3
-      ],
       "intro_short": "斯帕是赛历上单圈最长（约 7.004 公里）且最具传奇色彩的赛道，标志性的红水弯-拉迪隆（Eau Rouge-Raidillon）上坡盲弯更是 F1 的精神图腾。",
       "status": "confirmed"
     },
@@ -692,15 +606,6 @@
       "archetype": "street-precision",
       "kind": "专用赛道（低速多弯）",
       "thumb": "assets/maps/hungaroring_thumb.webp",
-      "throttle_pct": 55,
-      "downforce": [
-        "极高",
-        5
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "亨格罗宁常被称为“没有护栏的摩纳哥”：弯角密集、几乎没有真正的直道，全油门比例只有 55%，是全年最考验下压力和车手耐心的赛道之一。",
       "status": "confirmed"
     },
@@ -722,15 +627,6 @@
       "archetype": "speed-temple",
       "kind": "专用赛道（速度圣殿）",
       "thumb": "assets/maps/monza_thumb.webp",
-      "throttle_pct": 80,
-      "downforce": [
-        "最低",
-        1
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
       "intro_short": "蒙扎被称为“速度圣殿”：全油门比例位居全年之首（约 80%），调校下压力极低且制动负荷极大。",
       "status": "confirmed"
     },
@@ -750,17 +646,8 @@
       "laps": 54,
       "corners_total": 22,
       "archetype": "street-precision",
-      "kind": "新建市街赛道（2026 首秀）",
+      "kind": "市街赛道",
       "thumb": "assets/maps/madring_thumb.webp",
-      "throttle_pct": 62,
-      "downforce": [
-        "中等",
-        3
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "2026 年西班牙大奖赛移师马德里，围绕 IFEMA 国际会展中心新建的市街赛道已在 9 月 11 至 13 日完成历史首秀。",
       "status": "confirmed"
     },
@@ -782,15 +669,6 @@
       "archetype": "speed-temple",
       "kind": "街道赛道（矛盾之王）",
       "thumb": "assets/maps/baku_thumb.webp",
-      "throttle_pct": 66,
-      "downforce": [
-        "低",
-        2
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "巴库是 F1 里最矛盾的赛道：一边是全世界最窄的古城墙段（最窄处仅 7.6 米），另一边是长达 2.2 公里的全油门长直道。",
       "status": "confirmed"
     },
@@ -799,7 +677,7 @@
       "round": "R17",
       "name_zh": "土耳其大奖赛",
       "name_en": "Turkish Grand Prix",
-      "circuit_zh": "伊斯坦布尔公园",
+      "circuit_zh": "伊斯坦布尔公园赛道",
       "circuit_en": "Istanbul Park",
       "country": "土耳其",
       "city": "伊斯坦布尔",
@@ -813,7 +691,7 @@
       "kind": "专用赛道",
       "status": "subject-to-homologation",
       "thumb": "assets/maps/istanbul-park_thumb.webp",
-      "intro_short": "土耳其大奖赛 2027 年回归伊斯坦布尔公园（10月01–03日），上次办赛为 2021 年；该站已签约至 2031 年，但 2027 站须先通过 FIA 赛道认证（homologation）后才正式生效。"
+      "intro_short": "土耳其大奖赛 2027 年回归伊斯坦布尔公园（10月01-03日），上次办赛为 2021 年；该站已签约至 2031 年，但 2027 站须先通过 FIA 赛道认证（homologation）后才正式生效。"
     },
     {
       "id": "marina-bay",
@@ -833,15 +711,6 @@
       "archetype": "street-precision",
       "kind": "夜间街道赛道",
       "thumb": "assets/maps/marina-bay_thumb.webp",
-      "throttle_pct": 50,
-      "downforce": [
-        "极高",
-        5
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
       "intro_short": "新加坡是 F1 历史上的首场夜间大奖赛，也是全年体能消耗最为严苛的分站：这里高温高湿、路面颠簸、弯角密集且制动负荷极高。",
       "status": "confirmed"
     },
@@ -863,16 +732,7 @@
       "archetype": "high-downforce",
       "kind": "专用赛道（起伏地形）",
       "thumb": "assets/maps/cota_thumb.webp",
-      "throttle_pct": 62,
-      "downforce": [
-        "中高",
-        4
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
-      "intro_short": "COTA 是一条融合了多条经典赛道特色的赛道：发车后即迎来全赛季最陡的上坡发卡一号弯，随后是致敬银石的高速 S 弯群，后段还包含了类似土耳其站的多顶点长弯。",
+      "intro_short": "COTA 是一条融合了多条经典赛道特色的赛道：发车后即迎来以陡峭上坡著称的发卡一号弯，随后是致敬银石的高速 S 弯群，后段还包含了类似土耳其站的多顶点长弯。",
       "status": "confirmed"
     },
     {
@@ -893,16 +753,7 @@
       "archetype": "street-precision",
       "kind": "专用赛道（高海拔）",
       "thumb": "assets/maps/rodriguez_thumb.webp",
-      "throttle_pct": 54,
-      "downforce": [
-        "最大",
-        5
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
-      "intro_short": "墨西哥城海拔 2285 米，空气密度比海平面低约 25%。",
+      "intro_short": "墨西哥城海拔约 2,240 米，空气密度比海平面低约 25%。",
       "status": "confirmed"
     },
     {
@@ -923,15 +774,6 @@
       "archetype": "high-downforce",
       "kind": "专用赛道（逆时针）",
       "thumb": "assets/maps/interlagos_thumb.webp",
-      "throttle_pct": 68,
-      "downforce": [
-        "中高",
-        4
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "英特拉格斯是少数逆时针运行的赛道，对车手颈部肌肉带来反向负荷考验。",
       "status": "confirmed"
     },
@@ -953,15 +795,6 @@
       "archetype": "speed-temple",
       "kind": "街道赛道（午夜低温）",
       "thumb": "assets/maps/las-vegas_thumb.webp",
-      "throttle_pct": 78,
-      "downforce": [
-        "最低",
-        1
-      ],
-      "braking": [
-        "极重",
-        5
-      ],
       "intro_short": "拉斯维加斯是全年气温最低的分站之一，午夜正赛气温常常不足 15℃，轮胎升温极为困难。",
       "status": "confirmed"
     },
@@ -983,15 +816,6 @@
       "archetype": "high-downforce",
       "kind": "专用赛道（轮胎地狱）",
       "thumb": "assets/maps/lusail_thumb.webp",
-      "throttle_pct": 68,
-      "downforce": [
-        "高",
-        5
-      ],
-      "braking": [
-        "中等",
-        3
-      ],
       "intro_short": "卢赛尔是全年对轮胎负荷最为严苛的赛道之一：一连串时速 200-240 km/h 的高速弯持续施加极高的侧向载荷，加之沙漠吹来的沙粒令路面抓地力捉摸不定，车手体能与轮胎结构刚性都会被推向极限。",
       "status": "confirmed"
     },
@@ -1013,15 +837,6 @@
       "archetype": "stop-and-go",
       "kind": "专用赛道（日落收官战）",
       "thumb": "assets/maps/yas-marina_thumb.webp",
-      "throttle_pct": 65,
-      "downforce": [
-        "中等",
-        3
-      ],
-      "braking": [
-        "重度",
-        4
-      ],
       "intro_short": "阿布扎比是赛季收官站，比赛在日落时分开始、夜间结束，地表温度会在正赛里持续下降。",
       "status": "confirmed"
     }

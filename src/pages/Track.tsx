@@ -377,6 +377,11 @@ function TrackBody({
           <Meter title="制动负荷" barCls="acc" pct={m.braking[1] * 20} label={<span>{m.braking[0]}</span>} value={<Pips n={m.braking[1]} />} />
           <Meter title="轮胎磨损" barCls="s2" pct={m.tyre_wear[1] * 20} label={<span>{m.tyre_wear[0]}</span>} value={<Pips n={m.tyre_wear[1]} />} />
         </div>
+        {/* D-03: the ratings are editorial, not official — say so where
+            the numbers are read, not only on the data page. */}
+        <p className="spec-note">
+          注：四项负荷评级为本站编辑评级，非 F1/FIA 官方数值；圈数为按正赛距离规则派生的计划圈数。口径详见「数据说明」页。
+        </p>
       </section>
 
       <section>
@@ -462,10 +467,20 @@ function TrackBody({
         <div className="cols-2">
           <GlassCard material="tinted" className="note">
             <b>关键调校</b>
-            <br />
-            {Number(S.season.year) === 2027
-              ? '2027 调校分析待确认：本站暂无 2027 赛季专属的调校资料，不沿用 2026 赛季内容冒充本赛季分析，待可靠来源确认后补充。'
-              : t.setup_2026}
+            {/* D-10: the setup copy is written against the 2026 rules;
+                label its context instead of presenting it as current. */}
+            {Number(S.season.year) === 2027 ? (
+              <>
+                <br />
+                {'2027 调校分析待确认：本站暂无 2027 赛季专属的调校资料，不沿用 2026 赛季内容冒充本赛季分析，待可靠来源确认后补充。'}
+              </>
+            ) : (
+              <>
+                <span className="note-sub">（调校结论对应 2026 赛季规则）</span>
+                <br />
+                {t.setup_2026}
+              </>
+            )}
           </GlassCard>
           <GlassCard material="tinted" className="note green">
             <b>新手看点</b>

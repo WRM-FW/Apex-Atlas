@@ -1,6 +1,5 @@
 {
  "id": "las-vegas",
- "round": "R21",
  "name_zh": "拉斯维加斯大奖赛",
  "name_en": "Las Vegas Grand Prix",
  "circuit_zh": "拉斯维加斯街道赛道",
@@ -8,17 +7,12 @@
  "country": "美国",
  "city": "拉斯维加斯",
  "flag": "🇺🇸",
- "dates": "11月19-21日",
- "sprint": false,
- "kind": "街道赛道（午夜低温）",
  "archetype": "speed-temple",
  "length_km": 6.201,
- "laps": 50,
  "corners": {
   "total": 17,
   "left": 11,
-  "right": 6,
-  "guide_total": 17
+  "right": 6
  },
  "record": {
   "time": "1:33.365",
@@ -313,7 +307,7 @@
    "group": 9
   }
  ],
- "setup_2026": "午夜极低温让轮胎升温困难，暖胎圈和第一圈的表现被放大；低阻长直道让 2026 直道模式展现出恐怖的尾速。",
+ "setup_2026": "午夜极低温让轮胎升温困难，暖胎圈和第一圈的表现被放大；低阻长直道让现行直道模式展现出恐怖的尾速。",
  "watch": "看谁能在低温下让轮胎进入工作区间，以及 T14 之前直道尾速的差距。",
  "map": {
   "file": "assets/maps/las-vegas.webp",

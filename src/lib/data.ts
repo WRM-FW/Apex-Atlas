@@ -18,7 +18,7 @@ export function assetUrl(rel: string): string {
    update so returning visitors pick up new JSON instead of the copy their
    browser cached on first visit. (Build assets are content-hashed by Vite;
    the public/ JSON files are not, hence the explicit version parameter.) */
-export const DATA_VERSION = '20261207-3'
+export const DATA_VERSION = '20261207-4'
 
 export type SeasonYear = 2026 | 2027
 
@@ -87,7 +87,10 @@ export interface SeasonData {
     source_url?: string
     announced_date?: string
     last_verified?: string
-    testing?: string
+    /** Pre-season testing as a structured entry (dates + circuit +
+        label) — an earlier string type here let the data page render
+        the raw object and crash (found by the D-22 error boundary). */
+    testing?: { dates: string; circuit_id: string; label: string }
     [key: string]: unknown
   }
   rules: Rule[]
@@ -128,9 +131,12 @@ export interface Sector {
   corners: string[]
 }
 
+/* Track files hold season-independent content only (audit D-07):
+   circuit specs, analysis, hotspots. Everything that belongs to one
+   season — round, dates, laps, sprint, kind, status — lives in the
+   season index entries and reaches pages through resolveTrack(). */
 export interface TrackData {
   id: string
-  round: string
   name_zh: string
   name_en: string
   circuit_zh: string
@@ -138,12 +144,8 @@ export interface TrackData {
   country: string
   city: string
   flag: string
-  dates: string
-  sprint: boolean
-  kind: string
   archetype: string
   length_km: number
-  laps: number
   corners: { total: number; left: number | null; right: number | null }
   record: { time: string; driver: string; year: number } | null
   metrics: {
@@ -159,7 +161,6 @@ export interface TrackData {
   setup_2026: string
   watch: string
   map: { file: string; thumb: string; w: number; h: number }
-  status?: string
 }
 
 const cache = new Map<string, Promise<unknown>>()
@@ -220,18 +221,25 @@ export function fetchTrack(id: string): Promise<TrackData> {
 }
 
 /* ------------------------------------------------------------------
-   Season-context resolution layer (audit A-001 / A-003 / A-016).
-   The shared per-track files carry season-independent facts plus some
-   fields that were authored for one season (round, laps, kind...).
-   Every page must read track data through resolveTrack(), which
-   overlays the current season's index entry, so the detail page and
-   the compare page can never disagree about round / laps / sprint /
-   weekend type again.
+   Season-context resolution layer (audit A-001 / A-003 / A-016,
+   architecture settled by D-07). Track files no longer carry any
+   season fields, so this layer is now the single place where a track
+   meets its season: every page reads through resolveTrack(), which
+   attaches the season index entry's round / dates / laps / sprint /
+   kind / status, so the detail page and the compare page can never
+   disagree about season facts again.
    ------------------------------------------------------------------ */
 export interface ResolvedTrack extends TrackData {
-  /** kind text with any sprint wording that contradicts the season's
-      sprint flag stripped out (A-003/A-016: sprint state comes only
-      from the season's boolean). */
+  round: string
+  dates: string
+  laps: number
+  sprint: boolean
+  kind: string
+  status?: string
+  /** kind as displayed. Since D-01 the index kind names the circuit
+      form only and sprint state comes from the boolean + chip; this
+      stays as a defensive pass so a stray legacy suffix in data can
+      never contradict the season's sprint flag (A-003/A-016). */
   kindDisplay: string
 }
 
@@ -247,22 +255,32 @@ export function displayKind(kind: string, sprint: boolean): string {
 
 export function resolveTrack(track: TrackData, entry: SeasonTrackEntry | undefined): ResolvedTrack {
   if (!entry) {
-    return { ...track, kindDisplay: displayKind(track.kind, track.sprint) }
+    // Not expected in practice (pages always resolve inside a season);
+    // neutral placeholders keep the type total without inventing facts.
+    return { ...track, round: '—', dates: '', laps: 0, sprint: false, kind: '', kindDisplay: '' }
   }
-  const merged: TrackData = {
+  const merged: ResolvedTrack = {
     ...track,
     round: entry.round,
     dates: entry.dates,
     sprint: entry.sprint,
     laps: entry.laps,
     length_km: entry.length_km,
-    status: entry.status ?? track.status,
+    status: entry.status,
     name_zh: entry.name_zh,
     name_en: entry.name_en,
+    circuit_zh: entry.circuit_zh,
+    circuit_en: entry.circuit_en,
+    country: entry.country,
+    city: entry.city,
+    flag: entry.flag,
+    archetype: entry.archetype,
     kind: entry.kind,
     corners: { ...track.corners, total: entry.corners_total },
+    kindDisplay: '',
   }
-  return { ...merged, kindDisplay: displayKind(merged.kind, merged.sprint) }
+  merged.kindDisplay = displayKind(merged.kind, merged.sprint)
+  return merged
 }
 
 /* Race-distance presentation (audit A-013 / A-005): never present

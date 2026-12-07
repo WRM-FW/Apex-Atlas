@@ -1,6 +1,5 @@
 {
  "id": "marina-bay",
- "round": "R17",
  "name_zh": "新加坡大奖赛",
  "name_en": "Singapore Grand Prix",
  "circuit_zh": "滨海湾市街赛道",
@@ -8,17 +7,12 @@
  "country": "新加坡",
  "city": "滨海湾",
  "flag": "🇸🇬",
- "dates": "10月09-11日",
- "sprint": true,
- "kind": "夜间街道赛道（冲刺赛站）",
  "archetype": "street-precision",
  "length_km": 4.927,
- "laps": 62,
  "corners": {
   "total": 19,
   "left": 8,
-  "right": 11,
-  "guide_total": 19
+  "right": 11
  },
  "record": {
   "time": "1:33.808",

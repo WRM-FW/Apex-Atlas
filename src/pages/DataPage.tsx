@@ -66,7 +66,9 @@ export function DataPage({ year }: { year: SeasonYear }) {
                       <td>
                         <b>季前测试</b>
                       </td>
-                      <td>{meta.testing}</td>
+                      <td>
+                        {meta.testing.label} · {meta.testing.dates}
+                      </td>
                     </tr>
                   )}
                 </tbody>

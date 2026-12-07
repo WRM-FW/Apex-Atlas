@@ -1,6 +1,5 @@
 {
  "id": "yas-marina",
- "round": "R23",
  "name_zh": "阿布扎比大奖赛",
  "name_en": "Abu Dhabi Grand Prix",
  "circuit_zh": "亚斯码头赛道",
@@ -8,17 +7,12 @@
  "country": "阿联酋",
  "city": "阿布扎比",
  "flag": "🇦🇪",
- "dates": "12月04-06日",
- "sprint": false,
- "kind": "专用赛道（日落收官战）",
  "archetype": "stop-and-go",
  "length_km": 5.281,
- "laps": 58,
  "corners": {
   "total": 16,
   "left": 9,
-  "right": 7,
-  "guide_total": 16
+  "right": 7
  },
  "record": {
   "time": "1:25.637",

@@ -1,6 +1,5 @@
 {
  "id": "red-bull-ring",
- "round": "R08",
  "name_zh": "奥地利大奖赛",
  "name_en": "Austrian Grand Prix",
  "circuit_zh": "红牛环赛道",
@@ -8,17 +7,12 @@
  "country": "奥地利",
  "city": "施皮尔贝格",
  "flag": "🇦🇹",
- "dates": "6月26-28日",
- "sprint": false,
- "kind": "专用赛道（短圈）",
  "archetype": "stop-and-go",
  "length_km": 4.326,
- "laps": 71,
  "corners": {
   "total": 10,
   "left": 3,
-  "right": 7,
-  "guide_total": 10
+  "right": 7
  },
  "record": {
   "time": "1:07.924",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "中低",
+   "低",
    2
   ],
   "throttle_pct": 77,

@@ -1,6 +1,5 @@
 {
  "id": "spa",
- "round": "R10",
  "name_zh": "比利时大奖赛",
  "name_en": "Belgian Grand Prix",
  "circuit_zh": "斯帕-弗朗科尔尚赛道",
@@ -8,17 +7,12 @@
  "country": "比利时",
  "city": "斯塔沃洛",
  "flag": "🇧🇪",
- "dates": "7月17-19日",
- "sprint": false,
- "kind": "专用赛道（最长）",
  "archetype": "speed-temple",
  "length_km": 7.004,
- "laps": 44,
  "corners": {
   "total": 19,
   "left": 9,
-  "right": 10,
-  "guide_total": 19
+  "right": 10
  },
  "record": {
   "time": "1:44.701",
@@ -112,7 +106,7 @@
     "3",
     "4"
    ],
-   "name": "红水弯与拉迪隆弯（Eau Rouge – Raidillon）",
+   "name": "红水弯与拉迪隆弯（Eau Rouge - Raidillon）",
    "text": "全球赛车运动最富盛名的神级弯道。赛车以超过 310 km/h 先俯冲掠过红水河谷底（T2-T3），随即遭遇陡峭的盲坡并向右猛烈扬起（T4 拉迪隆），底盘受到剧烈垂直压缩；车手完全看不到坡顶出弯线路，全凭对下压力与赛车极限的绝对信任全油门盲飞冲天。",
    "sector": "S1"
   },

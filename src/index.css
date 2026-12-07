@@ -381,6 +381,10 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 .note.green::before { background: var(--overtake); }
 .note.blue::before { background: var(--s3); }
 .note b { color: var(--text); }
+.note .note-sub { font-size: 12.5px; color: var(--muted-2); font-weight: 400; }
+
+/* in-place provenance note under the spec meters (D-03) */
+.spec-note { margin: 10px 2px 0; font-size: 12.5px; line-height: 1.6; color: var(--muted-2); }
 
 .cols-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 

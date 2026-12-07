@@ -1,6 +1,5 @@
 {
  "id": "zandvoort",
- "round": "R12",
  "name_zh": "荷兰大奖赛",
  "name_en": "Dutch Grand Prix",
  "circuit_zh": "赞德弗尔特赛道",
@@ -8,17 +7,12 @@
  "country": "荷兰",
  "city": "赞德弗尔特",
  "flag": "🇳🇱",
- "dates": "8月21-23日",
- "sprint": true,
- "kind": "专用赛道（倾斜弯道）",
  "archetype": "high-downforce",
  "length_km": 4.259,
- "laps": 72,
  "corners": {
   "total": 14,
   "left": 4,
-  "right": 10,
-  "guide_total": 14
+  "right": 10
  },
  "record": {
   "time": "1:11.097",

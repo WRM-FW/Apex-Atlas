@@ -1,6 +1,5 @@
 {
  "id": "baku",
- "round": "R15",
  "name_zh": "阿塞拜疆大奖赛",
  "name_en": "Azerbaijan Grand Prix",
  "circuit_zh": "巴库城市赛道",
@@ -8,17 +7,12 @@
  "country": "阿塞拜疆",
  "city": "巴库",
  "flag": "🇦🇿",
- "dates": "9月24-26日",
- "sprint": false,
- "kind": "街道赛道（矛盾之王）",
  "archetype": "speed-temple",
  "length_km": 6.003,
- "laps": 51,
  "corners": {
   "total": 20,
   "left": 8,
-  "right": 12,
-  "guide_total": 20
+  "right": 12
  },
  "record": {
   "time": "1:43.009",

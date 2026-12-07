@@ -30,6 +30,16 @@ Content assets (not code)
 - Flag emoji and typefaces render through the visitor's operating system;
   no font files are bundled.
 
+Version policy (audit D-21)
+---------------------------
+- @ui-sdk/core and @ui-sdk/react are pinned to the exact version
+  0.1.0-beta.13 (no caret range in package.json). Rationale: this beta
+  passed full-site verification (rendering, contrast and interaction
+  regression) when the React rebuild shipped; the upstream SDK is
+  still in beta and its API may change between betas. Upgrades are
+  done only as a dedicated regression round, never as a drive-by
+  dependency bump.
+
 To verify before relying on this file
 -------------------------------------
 - The exact license of @ui-sdk/core 0.1.0-beta.13 (marked 待核实): confirm
