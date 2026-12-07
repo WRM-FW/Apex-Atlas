@@ -1,6 +1,5 @@
 {
  "id": "montreal",
- "round": "R05",
  "name_zh": "加拿大大奖赛",
  "name_en": "Canadian Grand Prix",
  "circuit_zh": "吉尔·维伦纽夫赛道",
@@ -8,17 +7,12 @@
  "country": "加拿大",
  "city": "蒙特利尔",
  "flag": "🇨🇦",
- "dates": "5月22-24日",
- "sprint": true,
- "kind": "半永久街道赛道（冲刺赛站）",
  "archetype": "stop-and-go",
  "length_km": 4.361,
- "laps": 70,
  "corners": {
   "total": 14,
   "left": 6,
-  "right": 8,
-  "guide_total": 14
+  "right": 8
  },
  "record": {
   "time": "1:13.078",
@@ -278,7 +272,7 @@
    "group": 8
   }
  ],
- "setup_2026": "刹车盘温度常年突破 1000°C，冷却与刹车平衡是第一优先级；同时这里的重刹让 MGU-K 回收效率排在全季前列，能量收支反而比较宽裕。",
+ "setup_2026": "刹车盘温度常年突破 1000℃，冷却与刹车平衡是第一优先级；同时这里的重刹让 MGU-K 回收效率排在全季前列，能量收支反而比较宽裕。",
  "watch": "看 T10 发卡的多车并排，以及 T13 之前谁还在防守线内——直道尾速差在这里最直观。",
  "map": {
   "file": "assets/maps/montreal.webp",

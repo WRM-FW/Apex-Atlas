@@ -1,6 +1,5 @@
 {
  "id": "miami",
- "round": "R04",
  "name_zh": "迈阿密大奖赛",
  "name_en": "Miami Grand Prix",
  "circuit_zh": "迈阿密国际赛道",
@@ -8,17 +7,12 @@
  "country": "美国",
  "city": "迈阿密",
  "flag": "🇺🇸",
- "dates": "5月01-03日",
- "sprint": true,
- "kind": "体育场周边混合赛道（冲刺赛站）",
  "archetype": "street-precision",
  "length_km": 5.412,
- "laps": 57,
  "corners": {
   "total": 19,
   "left": 12,
-  "right": 7,
-  "guide_total": 19
+  "right": 7
  },
  "record": {
   "time": "1:29.708",
@@ -323,7 +317,7 @@
    "group": 8
   }
  ],
- "setup_2026": "高温高湿对 2026 全新动力单元的散热是严苛考验，电控的防过热保护策略往往比底盘调校更能决定成绩。",
+ "setup_2026": "高温高湿对全新动力单元的散热是严苛考验，电控的防过热保护策略往往比底盘调校更能决定成绩。",
  "watch": "注意桥下 T14-T15 谁的车轮锁死、谁跑宽；这段之后长直道的超车往往就是这里排好的。",
  "map": {
   "file": "assets/maps/miami.webp",

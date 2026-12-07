@@ -28,6 +28,16 @@ DEV_ENTRY_PREFIXES = ('/src/',)
 # whitelist missed it); it means "announced and confirmed", the normal state.
 STATUS_WHITELIST = {None, 'confirmed', 'cancelled', 'subject-to-homologation', 'relocated'}
 DEAD_ENTRY_FIELDS = ('throttle_pct', 'downforce', 'braking', 'tyre_wear')
+# D-07: season facts live in the season index only. A track file that
+# grows any of these back is an architecture regression, not a warning.
+TRACK_SEASON_FIELDS = ('round', 'dates', 'laps', 'sprint', 'kind', 'status')
+# D-02: metric labels are a fixed 1-5 whitelist per metric; the number is
+# the calibrated value and the label must be the whitelist word for it.
+METRIC_LABELS = {
+    'downforce': {1: '最低', 2: '低', 3: '中等', 4: '高', 5: '极高'},
+    'braking': {1: '极轻', 2: '轻', 3: '中等', 4: '重度', 5: '极重'},
+    'tyre_wear': {1: '极低', 2: '低', 3: '中等', 4: '高', 5: '极高'},
+}
 errors, warnings, infos = [], [], []
 
 
@@ -68,6 +78,10 @@ for dirpath, dirs, files in os.walk(ROOT):
                 continue
             base = ROOT if rel_dir == '.' else os.path.join(ROOT, rel_dir)
             fp = os.path.normpath(os.path.join(base, target))
+            # assets/favicon.ico is generated into dist/ by scripts/make-ico.mjs
+            # at build time; it intentionally does not exist in the source tree.
+            if SRC_MODE and os.path.relpath(fp, ROOT) == os.path.join('assets', 'favicon.ico'):
+                continue
             if not os.path.exists(fp):
                 errors.append('%s: missing local file "%s"' % (os.path.relpath(p, ROOT), ref))
 
@@ -109,7 +123,6 @@ def load_json(rel):
         return json.load(f)
 
 seasons = {}
-dead_field_notes = []
 for name, rel in (('2026', 'data/season.json'), ('2027', 'data/season-2027.json')):
     p = os.path.join(ROOT, rel)
     if os.path.exists(p):
@@ -141,10 +154,12 @@ for name, season in seasons.items():
         # R-04: status enum whitelist
         if e.get('status') not in STATUS_WHITELIST:
             errors.append('%s entry %s has non-whitelisted status %r' % (name, e['id'], e.get('status')))
-        # R-06: dead redundant fields in season entries (front end reads track files)
+        # R-06 (D-07/FD-32): season entries must not carry the redundant
+        # metric fields again — metrics live in the track files only.
         dead = [f for f in DEAD_ENTRY_FIELDS if f in e]
         if dead:
-            dead_field_notes.append('%s:%s(%s)' % (name, e['id'], ','.join(dead)))
+            errors.append('%s entry %s carries removed redundant fields %s (D-07)'
+                          % (name, e['id'], ','.join(dead)))
     # R-09: dual-season counts must be non-empty
     for key in ('glossary', 'rules', 'archetypes'):
         if not season.get(key):
@@ -159,30 +174,73 @@ for tid in track_files:
     if tid not in all_ids:
         errors.append('%s: not listed in any season index' % tid)
     t = track_files[tid]
-    if t.get('status') is not None and t.get('status') not in STATUS_WHITELIST:
-        errors.append('%s: track file has non-whitelisted status %r' % (tid, t.get('status')))
+    # D-07: track files must stay season-free (see TRACK_SEASON_FIELDS).
+    leaked = [f for f in TRACK_SEASON_FIELDS if f in t]
+    if leaked:
+        errors.append('%s: track file carries season fields %s (D-07)' % (tid, ','.join(leaked)))
+    if 'guide_total' in t.get('corners', {}):
+        errors.append('%s: corners.guide_total was removed by D-07/FD-34' % tid)
+    # D-02: metric labels must be the whitelist word for their number.
+    m = t.get('metrics')
+    if m:
+        for key, table in METRIC_LABELS.items():
+            if key in m:
+                label, num = m[key]
+                if table.get(num) != label:
+                    errors.append('%s: metrics.%s label %r does not match whitelist %r for %s (D-02)'
+                                  % (tid, key, label, table.get(num), num))
+        tp = m.get('throttle_pct')
+        if not (isinstance(tp, (int, float)) and 0 <= tp <= 100):
+            errors.append('%s: metrics.throttle_pct %r out of range (D-02)' % (tid, tp))
     # corners file + thumbnails exist (FM-02)
     if not os.path.exists(os.path.join(ROOT, 'data', 'corners', '%s.json' % tid)):
         errors.append('%s: missing data/corners/%s.json' % (tid, tid))
 
 # ---- R-05: two-source field conflicts -----------------------------------------
-# Track files hold 2026-calibre season fields, so conflicts are ERRORS against
-# the 2026 index. The 2027 index legitimately overrides them per season
-# (resolveTrack); those divergences are the FD-33 open decision, hence warnings.
+# After D-07 the only fields stored in both places are the physical specs
+# length_km and corners.total; both seasons must agree with the track
+# file exactly (a per-season layout change updates all three together).
 for name, season in seasons.items():
     for e in season['tracks']:
         t = track_files.get(e['id'])
         if not t:
             continue
-        for f in ('laps', 'length_km', 'round', 'kind'):
-            if e.get(f) != t.get(f):
-                msg = ('%s entry %s.%s=%r conflicts with track file %r'
-                       % (name, e['id'], f, e.get(f), t.get(f)))
-                (errors if name == '2026' else warnings).append(msg + ('' if name == '2026' else ' (FD-33 pending)'))
+        if e.get('length_km') != t.get('length_km'):
+            errors.append('%s entry %s.length_km=%r conflicts with track file %r'
+                          % (name, e['id'], e.get('length_km'), t.get('length_km')))
         if e.get('corners_total') != t['corners']['total']:
-            msg = '%s entry %s.corners_total=%r conflicts with track file %r' % (
-                name, e['id'], e.get('corners_total'), t['corners']['total'])
-            (errors if name == '2026' else warnings).append(msg)
+            errors.append('%s entry %s.corners_total=%r conflicts with track file %r'
+                          % (name, e['id'], e.get('corners_total'), t['corners']['total']))
+
+# ---- R-13 (D-09): prose throttle percentages must match metrics ---------------
+# intro / intro_short sentences that talk about 全油门 and quote a
+# percentage are making a throttle claim; it must equal the structured
+# metrics.throttle_pct so prose and data can never drift apart.
+def throttle_claims(text):
+    out = []
+    for clause in re.split(r'[。；]', text or ''):
+        if '全油门' in clause:
+            out += [int(x) for x in re.findall(r'(\d+)\s*%', clause)]
+    return out
+
+for tid, t in track_files.items():
+    m = t.get('metrics')
+    if not m:
+        continue
+    for src, text in (('intro', t.get('intro', '')),):
+        for pct in throttle_claims(text):
+            if pct != m['throttle_pct']:
+                errors.append('%s: %s claims %d%% full throttle but metrics say %s (D-09)'
+                              % (tid, src, pct, m['throttle_pct']))
+for name, season in seasons.items():
+    for e in season['tracks']:
+        t = track_files.get(e['id'])
+        if not t or not t.get('metrics'):
+            continue
+        for pct in throttle_claims(e.get('intro_short', '')):
+            if pct != t['metrics']['throttle_pct']:
+                errors.append('%s entry %s: intro_short claims %d%% full throttle but metrics say %s (D-09)'
+                              % (name, e['id'], pct, t['metrics']['throttle_pct']))
 
 # ---- R-07: hotspot / group consistency (kept) ---------------------------------
 total_corners = 0
@@ -215,12 +273,9 @@ for tid, t in sorted(track_files.items()):
     # left/right conservation
     c = t['corners']
     if c.get('left') is not None and c.get('right') is not None and c['left'] + c['right'] != c['total']:
-        if not (tid == 'madring'):  # madring guide_total vs hotspots documented separately
+        if not (tid == 'madring'):  # madring: total counts map hotspots (incl. 5A/20A); official L/R sum to 22, see season notes
             warnings.append('%s: corners left+right != total (%s+%s != %s)' % (tid, c['left'], c['right'], c['total']))
 
-if dead_field_notes:
-    warnings.append('%d season entries carry unused redundant fields (FD-32 pending): %s'
-                    % (len(dead_field_notes), '; '.join(dead_field_notes[:6]) + (' …' if len(dead_field_notes) > 6 else '')))
 counts = ' | '.join('%s glossary: %d rules: %d' % (n, len(s['glossary']), len(s['rules']))
                     for n, s in seasons.items())
 print('tracks: %d | corners: %d | %s' % (len(all_ids), total_corners, counts))

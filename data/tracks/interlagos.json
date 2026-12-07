@@ -1,6 +1,5 @@
 {
  "id": "interlagos",
- "round": "R20",
  "name_zh": "圣保罗大奖赛",
  "name_en": "São Paulo Grand Prix",
  "circuit_zh": "英特拉格斯赛道",
@@ -8,17 +7,12 @@
  "country": "巴西",
  "city": "圣保罗",
  "flag": "🇧🇷",
- "dates": "11月06-08日",
- "sprint": false,
- "kind": "专用赛道（逆时针）",
  "archetype": "high-downforce",
  "length_km": 4.309,
- "laps": 71,
  "corners": {
   "total": 15,
   "left": 10,
-  "right": 5,
-  "guide_total": 15
+  "right": 5
  },
  "record": {
   "time": "1:10.540",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "中高",
+   "高",
    4
   ],
   "throttle_pct": 68,

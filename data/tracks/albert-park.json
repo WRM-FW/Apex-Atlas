@@ -1,6 +1,5 @@
 {
  "id": "albert-park",
- "round": "R01",
  "name_zh": "澳大利亚大奖赛",
  "name_en": "Australian Grand Prix",
  "circuit_zh": "阿尔伯特公园赛道",
@@ -8,17 +7,12 @@
  "country": "澳大利亚",
  "city": "墨尔本",
  "flag": "🇦🇺",
- "dates": "3月06-08日",
- "sprint": false,
- "kind": "公园半永久赛道",
  "archetype": "stop-and-go",
  "length_km": 5.278,
- "laps": 58,
  "corners": {
   "total": 14,
   "left": 6,
-  "right": 8,
-  "guide_total": 14
+  "right": 8
  },
  "record": {
   "time": "1:19.813",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "中高",
+   "高",
    4
   ],
   "throttle_pct": 72,

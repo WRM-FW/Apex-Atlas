@@ -1,6 +1,5 @@
 {
  "id": "monaco",
- "round": "R06",
  "name_zh": "摩纳哥大奖赛",
  "name_en": "Monaco Grand Prix",
  "circuit_zh": "蒙特卡洛市街赛道",
@@ -8,17 +7,12 @@
  "country": "摩纳哥",
  "city": "蒙特卡洛",
  "flag": "🇲🇨",
- "dates": "6月05-07日",
- "sprint": false,
- "kind": "街道赛道",
  "archetype": "street-precision",
  "length_km": 3.337,
- "laps": 78,
  "corners": {
   "total": 19,
   "left": 8,
-  "right": 11,
-  "guide_total": 19
+  "right": 11
  },
  "record": {
   "time": "1:12.909",
@@ -27,7 +21,7 @@
  },
  "metrics": {
   "downforce": [
-   "最大",
+   "极高",
    5
   ],
   "throttle_pct": 35,
@@ -40,7 +34,7 @@
    1
   ]
  },
- "intro": "摩纳哥是全年最短、最慢、也最不容许犯错的赛道。弯角之间几乎没有直道，超车极难，所以排位赛成绩基本决定正赛结果。2026 新规下它是唯一禁用直道模式的分站，全圈锁定高下压力姿态。",
+ "intro": "摩纳哥是全年最短、最慢、也最不容许犯错的赛道。弯角之间几乎没有直道，超车极难，所以排位赛成绩基本决定正赛结果。现行规则下它是唯一禁用直道模式的分站，全圈锁定高下压力姿态。",
  "sectors": [
   {
    "id": "S1",

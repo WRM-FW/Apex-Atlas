@@ -3,6 +3,7 @@ import { Footer, Header, type NavKey } from '@/components/Header'
 import type { SeasonYear } from '@/lib/data'
 import { Suspense, lazy } from 'react'
 import { Loading } from '@/components/common'
+import { ErrorBoundary } from '@/components/ErrorBoundary'
 
 const ComparePage = lazy(() => import('@/pages/Compare').then((m) => ({ default: m.ComparePage })))
 const DataPage = lazy(() => import('@/pages/DataPage').then((m) => ({ default: m.DataPage })))
@@ -169,7 +170,9 @@ export default function App() {
       </button>
       <Header year={year} navKey={navKey} routeFor={routeFor} onSeason={onSeason} />
       <main id="view" className="view" tabIndex={-1}>
-        <Suspense fallback={<Loading />}>{page}</Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={<Loading />}>{page}</Suspense>
+        </ErrorBoundary>
       </main>
       <Footer routeFor={routeFor} />
     </>

@@ -1,6 +1,5 @@
 {
  "id": "hungaroring",
- "round": "R11",
  "name_zh": "匈牙利大奖赛",
  "name_en": "Hungarian Grand Prix",
  "circuit_zh": "亨格罗宁赛道",
@@ -8,17 +7,12 @@
  "country": "匈牙利",
  "city": "布达佩斯",
  "flag": "🇭🇺",
- "dates": "7月24-26日",
- "sprint": false,
- "kind": "专用赛道（低速多弯）",
  "archetype": "street-precision",
  "length_km": 4.381,
- "laps": 70,
  "corners": {
   "total": 14,
   "left": 6,
-  "right": 8,
-  "guide_total": 14
+  "right": 8
  },
  "record": {
   "time": "1:16.627",
