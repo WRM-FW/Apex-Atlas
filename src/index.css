@@ -66,9 +66,14 @@ h1 { font-size: clamp(28px, 4.4vw, 46px); }
 h2 { font-size: clamp(21px, 2.6vw, 29px); }
 h3 { font-size: clamp(17px, 1.9vw, 21px); }
 p { margin: 0 0 .9em; }
-a { color: inherit; text-decoration: none; }
+/* These element defaults must live in @layer base: un-layered they would
+   outrank Tailwind's layered text-* utilities and silently kill every
+   text colour set via className on <a>/<button> (glass hosts included). */
+@layer base {
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+}
 img { max-width: 100%; display: block; }
-button { font: inherit; color: inherit; cursor: pointer; }
 ul { margin: 0; padding: 0; list-style: none; }
 
 :focus-visible { outline: 2px solid var(--s2); outline-offset: 3px; border-radius: 4px; }
@@ -335,7 +340,10 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 }
 .crow:hover { border-color: var(--line-2); background: var(--panel-2); }
 .crow.on { border-color: var(--s1); background: rgba(229, 16, 115, .16); }
-.crow.on .code { color: var(--s1); }
+/* #e51073 on the magenta-tinted dark face only reaches ~3.8:1; the lighter
+   pink keeps the selected hue at AA (~6.7:1 measured). */
+.crow.on .code { color: #ff6fa5; }
+.crow.on .code i { color: rgba(247, 244, 241, .75); }
 .crow:focus-visible { outline: 2px solid var(--s2); outline-offset: 3px; }
 .crow .code {
   flex: none; min-width: 62px; font-weight: 700; font-size: 14px; letter-spacing: .02em;
@@ -371,7 +379,7 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 }
 .acc > button:hover { background: rgba(255, 255, 255, .04); }
 .acc .t { font-weight: 620; font-size: 16px; margin-right: auto; }
-.acc .s { font-size: 13px; color: var(--muted-2); }
+.acc .s { font-size: 13px; color: rgba(247, 244, 241, .58); }
 .acc .caret { transition: transform .2s var(--ease); color: var(--muted); }
 .acc[data-open="true"] .caret { transform: rotate(90deg); }
 .acc .body { padding: 0 18px 16px; color: var(--muted); font-size: 15px; display: none; }
@@ -473,6 +481,15 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 
 /* compare pickers (GlassSelect) */
 .cmp-select { width: 256px; max-width: 100%; }
+/* The kit's select label is text-neutral-900 unless the OS is in dark mode;
+   this site is always dark, so pin the label to a readable light tone. */
+.cmp-select > :first-child { color: rgba(247, 244, 241, .85); }
+/* GlassTabs labels use the kit's light-theme neutrals: near-black on the
+   selected highlight (4.3:1 on magenta, and off-brand) and mid-grey when
+   unselected (4.1:1). Pin them to the site's tones: paper-78% unselected,
+   white on the highlight (the .season-hl marker class is ours). */
+[aria-label="赛季切换"] button { color: rgba(247, 244, 241, .78); }
+[aria-label="赛季切换"] button:has(> .season-hl) { color: #fff; }
 
 /* floating hotspot info card over the track artwork (GlassCard, clear) */
 .map-stage .map-glass-card {

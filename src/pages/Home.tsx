@@ -163,7 +163,7 @@ function HomeBody({
             size="sm"
             aria-pressed={f === 'all'}
             onClick={() => setF('all')}
-            className={f === 'all' ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+            className={f === 'all' ? 'bg-[#c20e63] font-semibold text-white' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
           >
             全部
           </GlassButton>
@@ -174,7 +174,7 @@ function HomeBody({
               size="sm"
               aria-pressed={f === k}
               onClick={() => setF(k)}
-              className={f === k ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
+              className={f === k ? 'bg-[#c20e63] font-semibold text-white' : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'}
             >
               {ARCH[k].zh}
             </GlassButton>

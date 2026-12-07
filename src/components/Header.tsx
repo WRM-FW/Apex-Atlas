@@ -42,7 +42,7 @@ export function Header({
               size="md"
               className={
                 navKey === n.key
-                  ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]'
+                  ? 'bg-[#c20e63] font-semibold text-white'
                   : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'
               }
             >
@@ -61,7 +61,7 @@ export function Header({
             { value: '2026', label: '2026' },
             { value: '2027', label: '2027' },
           ]}
-          highlightClassName="bg-[#e51073] text-white"
+          highlightClassName="season-hl bg-[#c20e63] text-white"
         />
         <button
           className="nav-toggle"

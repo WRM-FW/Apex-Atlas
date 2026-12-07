@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ArchChip, LoadError, Loading } from '@/components/common'
-import { GlassButton, GlassCard, GlassSelect } from '@/components/ui/glass'
+import { GlassCard, GlassSelect } from '@/components/ui/glass'
 import {
   assetUrl,
   fetchTrack,
@@ -15,11 +15,9 @@ const FALLBACKS = ['monza', 'monaco', 'suzuka', 'baku', 'silverstone']
 
 export function ComparePage({
   year,
-  ids,
   routeFor,
 }: {
   year: SeasonYear
-  ids: string[] | null
   routeFor: (p: string) => string
 }) {
   const { data: S, error } = useSeason(year)
@@ -28,20 +26,18 @@ export function ComparePage({
   }, [])
   if (error) return <LoadError error={error} />
   if (!S) return <Loading />
-  return <CompareBody S={S} ids={ids} routeFor={routeFor} />
+  return <CompareBody S={S} routeFor={routeFor} />
 }
 
 function CompareBody({
   S,
-  ids,
   routeFor,
 }: {
   S: SeasonData
-  ids: string[] | null
   routeFor: (p: string) => string
 }) {
   const initial = useMemo(() => {
-    const chosen = (ids && ids.length ? ids : ['monza', 'monaco', 'suzuka']).slice(0, 3)
+    const chosen = ['monza', 'monaco', 'suzuka'].filter((id) => S.tracks.some((t) => t.id === id))
     while (chosen.length < 3) {
       const spare =
         FALLBACKS.find((x) => !chosen.includes(x)) ?? S.tracks.find((t) => !chosen.includes(t.id))?.id
@@ -49,7 +45,7 @@ function CompareBody({
       chosen.push(spare)
     }
     return chosen
-  }, [ids, S])
+  }, [S])
 
   const [chosen, setChosen] = useState<string[]>(initial)
   const [cols, setCols] = useState<ResolvedTrack[] | null>(null)
@@ -104,9 +100,6 @@ function CompareBody({
               className="cmp-select"
             />
           ))}
-          <GlassButton material="tinted" size="lg" className="bg-[#e51073] text-white" asChild>
-            <a href={routeFor('/compare/' + chosen.join(','))}>生成可分享链接</a>
-          </GlassButton>
         </div>
         <div className="cmp">
           {cols?.map((t) => (
