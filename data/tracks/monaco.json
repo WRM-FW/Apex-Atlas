@@ -344,7 +344,7 @@
  "map": {
   "file": "assets/maps/monaco.webp",
   "thumb": "assets/maps/monaco_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

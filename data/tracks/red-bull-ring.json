@@ -12,7 +12,7 @@
  "sprint": false,
  "kind": "专用赛道（短圈）",
  "archetype": "stop-and-go",
- "length_km": 4.318,
+ "length_km": 4.326,
  "laps": 71,
  "corners": {
   "total": 10,
@@ -21,9 +21,9 @@
   "guide_total": 10
  },
  "record": {
-  "time": "1:05.619",
-  "driver": "C. Sainz",
-  "year": 2020
+  "time": "1:07.924",
+  "driver": "O. Piastri",
+  "year": 2025
  },
  "metrics": {
   "downforce": [
@@ -226,12 +226,12 @@
    "group": 6
   }
  ],
- "setup_2026": "海拔约 700 米的稀薄空气影响涡轮响应；三段长直道让超车模式的攻防极其频繁，能量管理策略比单圈速度更能决定名次。",
+ "setup_2026": "海拔约 677 米的稀薄空气影响涡轮响应；三段长直道让超车模式的攻防极其频繁，能量管理策略比单圈速度更能决定名次。",
  "watch": "看 T1 和 T3 的两次“晚刹赌博”，以及白线超限是否被记录。",
  "map": {
   "file": "assets/maps/red-bull-ring.webp",
   "thumb": "assets/maps/red-bull-ring_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

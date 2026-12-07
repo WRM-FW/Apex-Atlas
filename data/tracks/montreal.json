@@ -283,7 +283,7 @@
  "map": {
   "file": "assets/maps/montreal.webp",
   "thumb": "assets/maps/montreal_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

@@ -21,9 +21,9 @@
   "guide_total": 17
  },
  "record": {
-  "time": "1:35.490",
-  "driver": "O. Piastri",
-  "year": 2023
+  "time": "1:33.365",
+  "driver": "M. Verstappen",
+  "year": 2025
  },
  "metrics": {
   "downforce": [
@@ -318,7 +318,7 @@
  "map": {
   "file": "assets/maps/las-vegas.webp",
   "thumb": "assets/maps/las-vegas_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

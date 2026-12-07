@@ -29,6 +29,26 @@ function parseHash(): { year: SeasonYear | null; parts: string[] } {
   return { year: null, parts }
 }
 
+function NotFound({ parts, routeFor }: { parts: string[]; routeFor: (p: string) => string }) {
+  // FT-05: the 404 branch sets its own document title like every page.
+  useEffect(() => {
+    document.title = '页面不存在 · ApexAtlas'
+  }, [])
+  return (
+    <section className="err fade" style={{ marginTop: 60 }}>
+      <h2>没找到这个页面</h2>
+      <p>
+        地址 <code>#/{parts.join('/')}</code> 不存在。
+      </p>
+      <p>
+        <a className="chip solid" style={{ background: 'var(--s2)' }} href={routeFor('/')}>
+          回到赛历总览
+        </a>
+      </p>
+    </section>
+  )
+}
+
 export default function App() {
   const [year, setYear] = useState<SeasonYear>(storedYear)
   const [parts, setParts] = useState<string[]>(() => parseHash().parts)
@@ -56,7 +76,15 @@ export default function App() {
       const routeChanged = parsed.parts.join('/') !== partsRef.current.join('/')
       partsRef.current = parsed.parts
       setParts(parsed.parts)
-      if (routeChanged) window.scrollTo(0, 0)
+      if (routeChanged) {
+        window.scrollTo(0, 0)
+        // FT-07: move focus to the main region on a real route change so
+        // keyboard / screen-reader users land on the new page. Season-only
+        // changes (same route parts) deliberately do not steal focus.
+        requestAnimationFrame(() => {
+          document.getElementById('view')?.focus({ preventScroll: true })
+        })
+      }
     }
     window.addEventListener('hashchange', onHash)
     onHash()
@@ -117,19 +145,7 @@ export default function App() {
     navKey = 'data'
     page = <DataPage year={year} />
   } else {
-    page = (
-      <section className="err fade" style={{ marginTop: 60 }}>
-        <h2>没找到这个页面</h2>
-        <p>
-          地址 <code>#/{parts.join('/')}</code> 不存在。
-        </p>
-        <p>
-          <a className="chip solid" style={{ background: 'var(--s2)' }} href={routeFor('/')}>
-            回到赛历总览
-          </a>
-        </p>
-      </section>
-    )
+    page = <NotFound parts={parts} routeFor={routeFor} />
   }
 
   return (
@@ -138,9 +154,19 @@ export default function App() {
           glass refracts, so glass surfaces have something to bend on
           every screenful, not just near the top of the page. */}
       <div className="bg-scene" aria-hidden="true"></div>
-      <a className="skip" href="#view">
+      {/* FT-05: a real button — an anchor to #view would rewrite the hash
+          route; clicking focuses the main region instead. */}
+      <button
+        type="button"
+        className="skip"
+        onClick={() => {
+          const el = document.getElementById('view')
+          el?.focus()
+          el?.scrollIntoView()
+        }}
+      >
         跳到主要内容
-      </a>
+      </button>
       <Header year={year} navKey={navKey} routeFor={routeFor} onSeason={onSeason} />
       <main id="view" className="view" tabIndex={-1}>
         <Suspense fallback={<Loading />}>{page}</Suspense>

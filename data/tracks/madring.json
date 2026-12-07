@@ -357,7 +357,7 @@
   "map": {
     "file": "assets/maps/madring.webp",
     "thumb": "assets/maps/madring_thumb.webp",
-    "w": 1920,
-    "h": 1080
+    "w": 1600,
+    "h": 900
   }
 }

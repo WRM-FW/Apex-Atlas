@@ -308,8 +308,8 @@
   "map": {
     "file": "assets/maps/sepang.webp",
     "thumb": "assets/maps/sepang_thumb.webp",
-    "w": 2880,
-    "h": 1620
+    "w": 1600,
+    "h": 900
   },
   "status": "relocated",
   "host_country": "巴林"

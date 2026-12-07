@@ -116,3 +116,7 @@ if __name__ == '__main__':
         path = os.path.join(OUT, name)
         render(px).save(path, optimize=True)
         print('%-20s %dx%d  %.1f KB' % (name, px, px, os.path.getsize(path) / 1024))
+    # FT-21: legacy .ico (16/32/48) from the same render, for old browsers
+    ico_path = os.path.join(OUT, 'favicon.ico')
+    render(256).save(ico_path, format='ICO', sizes=[(16, 16), (32, 32), (48, 48)])
+    print('%-20s multi-size  %.1f KB' % ('favicon.ico', os.path.getsize(ico_path) / 1024))

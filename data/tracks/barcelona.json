@@ -291,7 +291,7 @@
   "map": {
     "file": "assets/maps/barcelona.webp",
     "thumb": "assets/maps/barcelona_thumb.webp",
-    "w": 3840,
-    "h": 2160
+    "w": 1600,
+    "h": 900
   }
 }

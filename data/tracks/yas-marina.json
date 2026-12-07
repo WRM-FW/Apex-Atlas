@@ -21,9 +21,9 @@
   "guide_total": 16
  },
  "record": {
-  "time": "1:26.103",
-  "driver": "M. Verstappen",
-  "year": 2021
+  "time": "1:25.637",
+  "driver": "K. Magnussen",
+  "year": 2024
  },
  "metrics": {
   "downforce": [
@@ -317,7 +317,7 @@
  "map": {
   "file": "assets/maps/yas-marina.webp",
   "thumb": "assets/maps/yas-marina_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

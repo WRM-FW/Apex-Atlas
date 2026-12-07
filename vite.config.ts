@@ -14,4 +14,21 @@ export default defineConfig({
       '@': path.resolve(import.meta.dirname, 'src'),
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        // FT-25: keep the framework and the glass UI SDK in their own
+        // long-lived chunks so page-code changes don't bust their cache.
+        manualChunks(id) {
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom') || id.includes('node_modules/scheduler')) {
+            return 'react'
+          }
+          if (id.includes('node_modules/@ui-sdk')) {
+            return 'ui-sdk'
+          }
+          return undefined
+        },
+      },
+    },
+  },
 })

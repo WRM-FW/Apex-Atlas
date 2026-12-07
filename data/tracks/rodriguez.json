@@ -302,7 +302,7 @@
  "map": {
   "file": "assets/maps/rodriguez.webp",
   "thumb": "assets/maps/rodriguez_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

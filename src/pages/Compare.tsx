@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ArchChip, LoadError, Loading } from '@/components/common'
+import { ArchChip, LoadError, Loading, StaleBanner } from '@/components/common'
 import { GlassCard, GlassSelect } from '@/components/ui/glass'
 import {
   assetUrl,
@@ -20,13 +20,18 @@ export function ComparePage({
   year: SeasonYear
   routeFor: (p: string) => string
 }) {
-  const { data: S, error } = useSeason(year)
+  const { data: S, error, stale, reload } = useSeason(year)
   useEffect(() => {
     document.title = '赛道对比 · ApexAtlas'
   }, [])
-  if (error) return <LoadError error={error} />
+  if (error) return <LoadError error={error} onRetry={reload} />
   if (!S) return <Loading />
-  return <CompareBody S={S} routeFor={routeFor} />
+  return (
+    <>
+      {stale && <StaleBanner onRetry={reload} />}
+      <CompareBody S={S} routeFor={routeFor} />
+    </>
+  )
 }
 
 function CompareBody({
@@ -49,22 +54,38 @@ function CompareBody({
 
   const [chosen, setChosen] = useState<string[]>(initial)
   const [cols, setCols] = useState<ResolvedTrack[] | null>(null)
+  // FT-03: a failed column fetch must surface inline with a retry, not
+  // leave the compare area silently empty (unhandled rejection before).
+  const [colsError, setColsError] = useState<Error | null>(null)
+  const [attempt, setAttempt] = useState(0)
 
   useEffect(() => {
     let alive = true
-    Promise.all(chosen.map((id) => fetchTrack(id))).then((list) => {
-      if (!alive) return
-      // A-001: compare reads the same season-resolved objects as the detail page
-      setCols(list.map((raw) => resolveTrack(raw, S.tracks.find((x) => x.id === raw.id))))
-    })
+    setColsError(null)
+    Promise.all(chosen.map((id) => fetchTrack(id))).then(
+      (list) => {
+        if (!alive) return
+        // A-001: compare reads the same season-resolved objects as the detail page
+        setCols(list.map((raw) => resolveTrack(raw, S.tracks.find((x) => x.id === raw.id))))
+      },
+      (e: Error) => {
+        if (alive) setColsError(e)
+      },
+    )
     return () => {
       alive = false
     }
-  }, [chosen, S])
+  }, [chosen, S, attempt])
 
-  const maxLen = Math.max(...S.tracks.map((t) => t.length_km))
-  const maxCorners = Math.max(...S.tracks.map((t) => t.corners_total))
-  const maxLaps = Math.max(...S.tracks.map((t) => t.laps))
+  // FT-04: guard the maxima — Math.max of an empty list is -Infinity and
+  // would poison every bar width with NaN.
+  const safeMax = (vals: number[], fallback: number) => {
+    const m = Math.max(...vals)
+    return Number.isFinite(m) && m > 0 ? m : fallback
+  }
+  const maxLen = safeMax(S.tracks.map((t) => t.length_km), 1)
+  const maxCorners = safeMax(S.tracks.map((t) => t.corners_total), 1)
+  const maxLaps = safeMax(S.tracks.map((t) => t.laps), 1)
 
   function choose(i: number, v: string | null) {
     if (!v) return
@@ -101,11 +122,28 @@ function CompareBody({
             />
           ))}
         </div>
-        <div className="cmp">
-          {cols?.map((t) => (
-            <CompareCol key={t.id} t={t} maxLen={maxLen} maxCorners={maxCorners} maxLaps={maxLaps} routeFor={routeFor} />
-          ))}
-        </div>
+        {colsError ? (
+          <div className="err fade" style={{ marginTop: 18 }}>
+            <h2>对比数据加载失败</h2>
+            <p>{colsError.message}</p>
+            <p>
+              <button
+                type="button"
+                className="chip solid"
+                style={{ background: 'var(--s2)', cursor: 'pointer' }}
+                onClick={() => setAttempt((a) => a + 1)}
+              >
+                重试
+              </button>
+            </p>
+          </div>
+        ) : (
+          <div className="cmp">
+            {cols?.map((t) => (
+              <CompareCol key={t.id} t={t} maxLen={maxLen} maxCorners={maxCorners} maxLaps={maxLaps} routeFor={routeFor} />
+            ))}
+          </div>
+        )}
       </section>
     </>
   )
@@ -129,7 +167,7 @@ function CompareCol({
     <GlassCard material="tinted" className="cmp-col rounded-[22px] bg-[#181824]">
       <div className="top">
         <a href={routeFor('/track/' + t.id)}>
-          <img src={assetUrl(t.map.thumb)} alt={t.circuit_zh} />
+          <img src={assetUrl(t.map.thumb)} alt={t.circuit_zh} loading="lazy" decoding="async" />
         </a>
       </div>
       <div className="nm">

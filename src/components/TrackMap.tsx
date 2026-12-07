@@ -77,6 +77,8 @@ export function TrackMap({
             className={hotspotClass(h)}
             style={{ left: h.x + '%', top: h.y + '%' }}
             aria-label={'弯角 ' + h.n + (g ? '：' + g.name : '')}
+            aria-pressed={sel.n === h.n}
+            aria-current={sel.n === h.n ? 'true' : undefined}
             data-n={h.n}
             onClick={() => onPick(h.group, h.n)}
             onMouseEnter={() => setTip(h)}

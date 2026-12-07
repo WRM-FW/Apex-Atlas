@@ -320,7 +320,7 @@
  "map": {
   "file": "assets/maps/spa.webp",
   "thumb": "assets/maps/spa_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

@@ -275,7 +275,7 @@
  "map": {
   "file": "assets/maps/albert-park.webp",
   "thumb": "assets/maps/albert-park_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

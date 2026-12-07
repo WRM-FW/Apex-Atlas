@@ -328,7 +328,7 @@
  "map": {
   "file": "assets/maps/miami.webp",
   "thumb": "assets/maps/miami_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

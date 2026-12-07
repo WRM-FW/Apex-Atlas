@@ -384,8 +384,8 @@
   "map": {
     "file": "assets/maps/jeddah.webp",
     "thumb": "assets/maps/jeddah_thumb.webp",
-    "w": 1920,
-    "h": 1080
+    "w": 1600,
+    "h": 900
   },
   "status": "cancelled"
 }
