@@ -50,7 +50,7 @@ for dirpath, dirs, files in os.walk(ROOT):
                 errors.append('%s: missing local file "%s"' % (os.path.relpath(p, ROOT), ref))
 
 # ---- runtime-built paths (js builds these from data) -----------------------
-for ref in ['assets/maps/', 'assets/dim/', 'data/tracks/', 'data/season.json', 'css/app.css', 'js/app.js']:
+for ref in ['assets/maps/', 'assets/dim/', 'data/tracks/', 'data/season.json', 'data/season-2027.json', 'index.html']:
     if not os.path.exists(os.path.join(ROOT, ref.rstrip('/'))):
         errors.append('expected path not found: %s' % ref)
 

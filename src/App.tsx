@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Footer, Header, type NavKey } from '@/components/Header'
 import type { SeasonYear } from '@/lib/data'
 import { Suspense, lazy } from 'react'
@@ -38,6 +38,7 @@ export default function App() {
     [year],
   )
 
+  const partsRef = useRef<string[]>(parts)
   useEffect(() => {
     function onHash() {
       const parsed = parseHash()
@@ -49,8 +50,13 @@ export default function App() {
           /* ignore */
         }
       }
+      // Only a real route change scrolls back to the top. A season-only
+      // change (same page, new year prefix) must keep the reader's place —
+      // yanking the scroll position mid-switch breaks the transition.
+      const routeChanged = parsed.parts.join('/') !== partsRef.current.join('/')
+      partsRef.current = parsed.parts
       setParts(parsed.parts)
-      window.scrollTo(0, 0)
+      if (routeChanged) window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', onHash)
     onHash()
@@ -60,14 +66,23 @@ export default function App() {
   const onSeason = useCallback(
     (y: SeasonYear) => {
       if (y === year) return
-      setYear(y)
-      try {
-        localStorage.setItem('aa-season', String(y))
-      } catch {
-        /* ignore */
-      }
+      // Single source of truth: change the hash and let onHash update the
+      // state once. (Setting state here AND in onHash rendered the header
+      // twice per switch and churned every link mid-animation.)
       const rest = location.hash.replace(/^#\/?(2026|2027)?\/?/, '')
-      location.hash = '#/' + y + '/' + rest
+      const next = '#/' + y + '/' + rest
+      if (next === location.hash) {
+        // Hash already carries this year (state was re-resolved by a
+        // track page): no hashchange will fire, so update state directly.
+        setYear(y)
+        try {
+          localStorage.setItem('aa-season', String(y))
+        } catch {
+          /* ignore */
+        }
+        return
+      }
+      location.hash = next
     },
     [year],
   )
@@ -119,6 +134,10 @@ export default function App() {
 
   return (
     <>
+      {/* Fixed colour field behind everything: the backdrop the liquid
+          glass refracts, so glass surfaces have something to bend on
+          every screenful, not just near the top of the page. */}
+      <div className="bg-scene" aria-hidden="true"></div>
       <a className="skip" href="#view">
         跳到主要内容
       </a>

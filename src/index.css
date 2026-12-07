@@ -46,8 +46,11 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(1100px 620px at 82% -8%, rgba(229, 16, 115, .16), transparent 60%),
-    radial-gradient(900px 520px at 6% 4%, rgba(64, 152, 217, .14), transparent 62%),
+    radial-gradient(1100px 620px at 82% -8%, rgba(229, 16, 115, .20), transparent 60%),
+    radial-gradient(900px 520px at 6% 4%, rgba(64, 152, 217, .17), transparent 62%),
+    radial-gradient(1000px 700px at 96% 46%, rgba(64, 152, 217, .10), transparent 60%),
+    radial-gradient(1000px 760px at 2% 68%, rgba(229, 16, 115, .10), transparent 62%),
+    radial-gradient(900px 640px at 78% 104%, rgba(255, 209, 0, .07), transparent 60%),
     var(--ink);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
@@ -77,12 +80,24 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .skip:focus { left: 0; }
 
+/* fixed colour field behind the whole app: the backdrop the liquid
+   glass refracts on every screenful (see App.tsx .bg-scene) */
+.bg-scene {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(720px 480px at 88% 6%, rgba(229, 16, 115, .13), transparent 62%),
+    radial-gradient(680px 520px at 4% 30%, rgba(64, 152, 217, .11), transparent 62%),
+    radial-gradient(760px 560px at 94% 74%, rgba(255, 209, 0, .06), transparent 60%),
+    radial-gradient(700px 520px at 10% 96%, rgba(229, 16, 115, .09), transparent 62%);
+}
+
 /* ---------------- header ---------------- */
 .site-head {
   position: sticky; top: 0; z-index: 40;
-  background: rgba(13, 13, 20, .94);
+  background: rgba(13, 13, 20, .88);
   border-bottom: 1px solid var(--line);
 }
+.site-nav { display: flex; align-items: center; gap: 8px; }
 .head-inner {
   max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad);
   height: var(--head-h); display: flex; align-items: center; gap: 18px;
@@ -98,8 +113,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--ink);
 }
 
-.site-nav a:hover { color: var(--text); background: rgba(247, 244, 241, .06); }
-.site-nav a.on { color: #0d0d14; background: var(--text); font-weight: 600; }
 .nav-toggle {
   display: none; width: 40px; height: 36px; border: 1px solid var(--line-2);
   background: transparent; border-radius: var(--r-sm); position: relative;
@@ -123,6 +136,18 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 
 /* ---------------- hero ---------------- */
 .hero { padding-top: clamp(34px, 6vw, 66px); position: relative; }
+/* colour pools behind the hero's glass stats, so the glass has
+   something saturated to bend right where the page opens */
+.hero::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -6%; right: -6%; top: -30px; height: 460px;
+  -webkit-mask-image: linear-gradient(180deg, black 52%, transparent 97%);
+  mask-image: linear-gradient(180deg, black 52%, transparent 97%);
+  background:
+    radial-gradient(520px 300px at 18% 62%, rgba(229, 16, 115, .20), transparent 65%),
+    radial-gradient(560px 320px at 62% 30%, rgba(64, 152, 217, .18), transparent 65%),
+    radial-gradient(420px 260px at 92% 70%, rgba(255, 209, 0, .10), transparent 65%);
+}
 .hero h1 { max-width: 20ch; }
 .hero h1 em { font-style: normal; color: var(--s2); }
 .hero-top { display: grid; gap: 26px; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: end; }
@@ -163,11 +188,13 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 /* calendar grid */
 .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); }
 .tcard {
-  border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; background: var(--panel);
-  display: flex; flex-direction: column; transition: transform .22s var(--ease), border-color .22s, box-shadow .22s;
+  border-radius: var(--r-lg);
+  display: flex; flex-direction: column; transition: transform .22s var(--ease);
 }
-.tcard:hover { transform: translateY(-4px); border-color: var(--line-2); box-shadow: var(--shadow); }
-.tcard-map { background: var(--paper); padding: 10px 12px; position: relative; }
+.tcard:hover { transform: translateY(-4px); }
+/* the card's surface is the GlassCard inside the link; the paper map
+   block clips its own top corners to the card radius */
+.tcard-map { background: var(--paper); padding: 10px 12px; position: relative; border-radius: 21px 21px 0 0; }
 .tcard-map img { width: 100%; height: 118px; object-fit: contain; }
 .tcard-map .rn {
   position: absolute; left: 12px; top: 10px; font-size: 11.5px; font-weight: 700; letter-spacing: .06em;
@@ -269,7 +296,12 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 .spec .sub { font-size: 12px; color: var(--muted-2); margin-top: 2px; }
 
 .meters { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
-.meter .lab { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--muted); margin-bottom: 7px; }
+.meter-glass {
+  border: 1px solid var(--line); border-radius: var(--r); background: var(--panel);
+  padding: 14px 16px;
+}
+.meter-glass .lab { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--muted); margin-bottom: 7px; }
+.meter-glass .lab:last-child { margin-bottom: 0; margin-top: 7px; }
 .bar { height: 8px; border-radius: 999px; background: rgba(247, 244, 241, .1); overflow: hidden; }
 .bar i { display: block; height: 100%; border-radius: 999px; background: var(--text); transition: width .8s var(--ease); }
 .bar.s1 i { background: var(--s1); } .bar.s2 i { background: var(--s2); }
@@ -281,8 +313,14 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 /* sector + corner lists */
 .sectors { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .sector {
-  border: 1px solid var(--line); border-left: 3px solid var(--sc, var(--line-2));
+  border: 1px solid var(--line);
   border-radius: var(--r); padding: 16px 18px; background: var(--panel);
+}
+/* accent bar as content, not border: a glass host drops its borders
+   once the glass draws, so a border-based accent would vanish */
+.sector-bar {
+  position: absolute; left: 0; top: 12px; bottom: 12px; width: 3px;
+  border-radius: 0 3px 3px 0; background: var(--sc, var(--line-2));
 }
 .sector h3 { font-size: 16.5px; }
 .sector .rng { font-size: 12.5px; color: var(--muted-2); margin-bottom: 8px; }
@@ -292,10 +330,13 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 .crow {
   width: 100%; text-align: left; border: 1px solid var(--line); border-radius: var(--r);
   background: var(--panel); padding: 14px 16px; display: flex; gap: 14px; align-items: flex-start;
+  cursor: pointer;
   transition: border-color .18s, background .18s, transform .18s;
 }
 .crow:hover { border-color: var(--line-2); background: var(--panel-2); }
-.crow.on { border-color: var(--s1); background: rgba(229, 16, 115, .1); }
+.crow.on { border-color: var(--s1); background: rgba(229, 16, 115, .16); }
+.crow.on .code { color: var(--s1); }
+.crow:focus-visible { outline: 2px solid var(--s2); outline-offset: 3px; }
 .crow .code {
   flex: none; min-width: 62px; font-weight: 700; font-size: 14px; letter-spacing: .02em;
   font-variant-numeric: tabular-nums;
@@ -306,11 +347,17 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 
 /* generic callouts */
 .note {
-  border: 1px solid var(--line); border-left: 3px solid var(--s2); border-radius: var(--r);
-  padding: 16px 18px; background: var(--panel); font-size: 15px; color: rgba(247, 244, 241, .86);
+  border: 1px solid var(--line); border-radius: var(--r);
+  padding: 16px 18px 16px 21px; background: var(--panel); font-size: 15px; color: rgba(247, 244, 241, .86);
 }
-.note.green { border-left-color: var(--overtake); }
-.note.blue { border-left-color: var(--s3); }
+/* accent as a pseudo-element bar: survives the glass host dropping its
+   borders once the glass draws (see .sector-bar) */
+.note::before {
+  content: ""; position: absolute; left: 0; top: 12px; bottom: 12px; width: 3px;
+  border-radius: 0 3px 3px 0; background: var(--s2);
+}
+.note.green::before { background: var(--overtake); }
+.note.blue::before { background: var(--s3); }
 .note b { color: var(--text); }
 
 .cols-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
@@ -337,12 +384,16 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 .tbl tbody tr:hover { background: rgba(255, 255, 255, .03); }
 .tbl td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+/* glass table surface: the GlassCard is the surface; scrolling happens
+   on the inner wrapper so the glass face never scrolls with the table */
+.tbl-glass { border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); overflow: hidden; }
+.tbl-scroll { overflow-x: auto; }
 
 /* compare */
 .picker { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 20px; }
 .cmp { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.cmp-col { border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); overflow: hidden; }
-.cmp-col .top { background: var(--paper); padding: 10px; }
+.cmp-col { border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
+.cmp-col .top { background: var(--paper); padding: 10px; border-radius: 21px 21px 0 0; }
 .cmp-col .top img { height: 96px; width: 100%; object-fit: contain; }
 .cmp-col .nm { padding: 14px 16px 0; }
 .cmp-col dl { margin: 0; padding: 10px 16px 16px; display: grid; gap: 8px; }
@@ -353,10 +404,16 @@ section { margin-top: clamp(40px, 6vw, 72px); }
 /* prev/next */
 .pager { display: flex; gap: 12px; margin-top: 34px; flex-wrap: wrap; }
 .pager a {
-  flex: 1; min-width: 220px; border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px;
-  background: var(--panel); transition: border-color .2s, transform .2s;
+  flex: 1; min-width: 220px; border-radius: var(--r);
+  transition: transform .2s;
+  display: flex;
 }
-.pager a:hover { border-color: var(--line-2); transform: translateY(-2px); }
+.pager a:hover { transform: translateY(-2px); }
+/* the link's surface is the GlassCard inside it */
+.pager-card {
+  flex: 1; border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px;
+  background: var(--panel);
+}
 .pager span { display: block; font-size: 12px; color: var(--muted-2); }
 .pager b { font-size: 15.5px; font-weight: 600; }
 .pager .next { text-align: right; }
@@ -390,13 +447,12 @@ section { margin-top: clamp(40px, 6vw, 72px); }
   :root { --head-h: 58px; }
   .nav-toggle { display: block; }
   .site-nav {
-    position: absolute; left: 0; right: 0; top: var(--head-h); flex-direction: column; gap: 0;
+    position: absolute; left: 0; right: 0; top: var(--head-h); flex-direction: column; gap: 8px;
+    align-items: stretch;
     background: rgba(13, 13, 20, .97); border-bottom: 1px solid var(--line);
-    padding: 6px var(--pad) 14px; display: none;
+    padding: 10px var(--pad) 14px; display: none;
   }
   .site-nav.open { display: flex; }
-  .site-nav a { padding: 12px 4px; border-bottom: 1px solid var(--line); border-radius: 0; }
-  .site-nav a.on { background: transparent; color: var(--s2); padding-left: 4px; }
   .hs { width: 34px; height: 34px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
   .tcard-map img { height: 88px; }

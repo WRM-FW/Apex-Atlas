@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { GlassTabs } from '@/components/ui/glass'
+import { GlassButton, GlassTabs } from '@/components/ui/glass'
 import type { SeasonYear } from '@/lib/data'
 
 export type NavKey = 'home' | 'guide' | 'compare' | 'data'
@@ -35,14 +35,21 @@ export function Header({
         </a>
         <nav className={'site-nav' + (open ? ' open' : '')} id="site-nav" aria-label="主导航">
           {NAV.map((n) => (
-            <a
+            <GlassButton
               key={n.key}
-              href={routeFor(n.path)}
-              className={navKey === n.key ? 'on' : undefined}
-              onClick={() => setOpen(false)}
+              asChild
+              material="tinted"
+              size="md"
+              className={
+                navKey === n.key
+                  ? 'bg-[#f7f4f1] font-semibold text-[#0d0d14]'
+                  : 'bg-[rgba(247,244,241,0.07)] text-[rgba(247,244,241,0.78)]'
+              }
             >
-              {n.label}
-            </a>
+              <a href={routeFor(n.path)} aria-current={navKey === n.key ? 'page' : undefined} onClick={() => setOpen(false)}>
+                {n.label}
+              </a>
+            </GlassButton>
           ))}
         </nav>
         <GlassTabs
