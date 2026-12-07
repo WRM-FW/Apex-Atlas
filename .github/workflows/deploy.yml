@@ -33,6 +33,16 @@ jobs:
       - name: Typecheck and build
         run: npm run build
 
+      # FT-02: data gate — the checker validates the built bundle (data
+      # consistency, index integrity, copy completeness) on every PR and
+      # push, so bad data can no longer reach the deploy jobs.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Validate built site and data
+        run: python tools/check_site.py dist
+
   build:
     needs: check
     runs-on: ubuntu-latest
