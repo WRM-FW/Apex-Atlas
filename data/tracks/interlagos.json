@@ -107,8 +107,8 @@
     "2",
     "3"
    ],
-   "name": "左弯接太阳弯",
-   "text": "T2 是一记快速左弯，顺势展开成 T3 太阳弯（Curva do Sol）的长半径左弧线，出弯接 Reta Oposta 长直道。",
+   "name": "右弯接太阳弯",
+   "text": "T2 是一记快速右弯（T1 左 → T2 右复合弯），顺势展开成 T3 太阳弯（Curva do Sol）的长半径左弧线，出弯接 Reta Oposta 长直道。",
    "sector": "S1"
   },
   {
@@ -292,7 +292,7 @@
  "map": {
   "file": "assets/maps/interlagos.webp",
   "thumb": "assets/maps/interlagos_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

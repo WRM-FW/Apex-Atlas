@@ -18,7 +18,7 @@ export function assetUrl(rel: string): string {
    update so returning visitors pick up new JSON instead of the copy their
    browser cached on first visit. (Build assets are content-hashed by Vite;
    the public/ JSON files are not, hence the explicit version parameter.) */
-export const DATA_VERSION = '20261207-2'
+export const DATA_VERSION = '20261207-3'
 
 export type SeasonYear = 2026 | 2027
 
@@ -83,6 +83,11 @@ export interface SeasonData {
     title: string
     subtitle: string
     intro: string
+    /** Provenance metadata (FT-20): shown on the data page when present. */
+    source_url?: string
+    announced_date?: string
+    last_verified?: string
+    testing?: string
     [key: string]: unknown
   }
   rules: Rule[]
@@ -159,21 +164,49 @@ export interface TrackData {
 
 const cache = new Map<string, Promise<unknown>>()
 
+/* FT-08: every fetch gets a 10s timeout and exactly one retry, so a hung
+   connection surfaces as an error instead of an endless spinner. */
+async function fetchWithTimeout(url: string, ms: number): Promise<Response> {
+  const ctl = new AbortController()
+  const timer = setTimeout(() => ctl.abort(), ms)
+  try {
+    return await fetch(url, { cache: 'no-cache', signal: ctl.signal })
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+async function fetchJSON<T>(rel: string): Promise<T> {
+  const url = assetUrl(rel) + '?v=' + DATA_VERSION
+  let lastError: unknown
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await fetchWithTimeout(url, 10_000)
+      // FT-06: keep the HTTP status in the message; never blame the
+      // transport for a server-side answer.
+      if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + rel)
+      return (await r.json()) as T
+    } catch (e) {
+      lastError = e
+    }
+  }
+  // FT-06: the "open over HTTP" hint is only true for file:// pages.
+  if (lastError instanceof TypeError && location.protocol === 'file:') {
+    throw new Error('无法读取 ' + rel + '（本地预览请通过 HTTP 打开，见 README）')
+  }
+  if (lastError instanceof DOMException && lastError.name === 'AbortError') {
+    throw new Error('读取 ' + rel + ' 超时，请检查网络后重试')
+  }
+  throw lastError
+}
+
 function getJSON<T>(rel: string): Promise<T> {
   const hit = cache.get(rel)
   if (hit) return hit as Promise<T>
-  const p = fetch(assetUrl(rel) + '?v=' + DATA_VERSION, { cache: 'no-cache' })
-    .then((r) => {
-      if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + rel)
-      return r.json() as Promise<T>
-    })
-    .catch((e: unknown) => {
-      cache.delete(rel)
-      if (e instanceof TypeError) {
-        throw new Error('无法读取 ' + rel + '（本地预览请通过 HTTP 打开，见 README）')
-      }
-      throw e
-    })
+  const p = fetchJSON<T>(rel).catch((e: unknown) => {
+    cache.delete(rel)
+    throw e
+  })
   cache.set(rel, p)
   return p
 }

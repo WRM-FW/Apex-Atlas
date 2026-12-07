@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { ArchChip, LoadError, Loading, Pips } from '@/components/common'
+import { ArchChip, LoadError, Loading, Pips, StaleBanner } from '@/components/common'
 import { GlassButton, GlassCard } from '@/components/ui/glass'
 import { TrackMap, type Selection } from '@/components/TrackMap'
 import {
@@ -28,6 +28,12 @@ export function TrackPage({
 }) {
   const [state, setState] = useState<{ t: ResolvedTrack; S: SeasonData } | null>(null)
   const [error, setError] = useState<Error | null>(null)
+  // FT-09: a failed refresh with a previous track on screen marks the
+  // page stale instead of failing silently.
+  const [stale, setStale] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const stateRef = useRef<typeof state>(null)
+  stateRef.current = state
 
   useEffect(() => {
     let alive = true
@@ -50,28 +56,39 @@ export function TrackPage({
       return { t: resolveTrack(raw, entry), S }
     })().then(
       (r) => {
-        if (alive) setState(r)
+        if (alive) {
+          setState(r)
+          setStale(false)
+        }
       },
       (e: Error) => {
-        if (alive) setError(e)
+        if (!alive) return
+        // With a previous track on screen, keep it and flag staleness.
+        if (stateRef.current) setStale(true)
+        else setError(e)
       },
     )
     return () => {
       alive = false
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, year])
+  }, [id, year, attempt])
 
   useEffect(() => {
     if (state) document.title = state.t.circuit_zh + ' · ApexAtlas'
   }, [state])
 
-  if (error && !state) return <LoadError error={error} />
+  if (error && !state) return <LoadError error={error} onRetry={() => setAttempt((a) => a + 1)} />
   if (!state) return <Loading />
   // Keyed by track id: a different track mounts a fresh body (its corner
   // selection state starts clean) at the moment its data arrives, while a
   // season-only change keeps the same body — and its selection — mounted.
-  return <TrackBody key={state.t.id} t={state.t} S={state.S} focus={focus} routeFor={routeFor} />
+  return (
+    <>
+      {stale && <StaleBanner onRetry={() => setAttempt((a) => a + 1)} />}
+      <TrackBody key={state.t.id} t={state.t} S={state.S} focus={focus} routeFor={routeFor} />
+    </>
+  )
 }
 
 const LEGEND_MARKS: Record<string, React.ReactNode> = {
@@ -109,7 +126,12 @@ function TrackBody({
   focus: string | null
   routeFor: (p: string) => string
 }) {
-  const list = S.tracks
+  // FT-18: prev/next navigation skips cancelled rounds (a cancelled race
+  // is kept as a track entry, not as a stop in the season sequence). When
+  // the current page IS a cancelled round, fall back to the full list so
+  // its own pager still works.
+  const activeList = S.tracks.filter((x) => x.status !== 'cancelled')
+  const list = activeList.some((x) => x.id === t.id) ? activeList : S.tracks
   const idx = list.findIndex((x) => x.id === t.id)
   const prev = idx > 0 ? list[idx - 1] : null
   const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null
@@ -155,6 +177,7 @@ function TrackBody({
       if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return
       const dir = e.key === 'ArrowRight' ? 1 : -1
       const order = t.hotspots.map((h) => h.n)
+      if (order.length === 0) return // FT-13: no hotspots — nothing to step through
       setSel((cur) => {
         const i = cur.n == null ? -1 : order.indexOf(cur.n)
         const ni = (i + dir + order.length) % order.length
@@ -196,9 +219,11 @@ function TrackBody({
                 ? '已取消分站 · 原定列入本赛季赛历'
                 : t.status === 'subject-to-homologation'
                   ? '已列入赛历 · 待 FIA 赛道认证确认'
-                  : t.round === '—'
-                    ? '赛道条目'
-                    : 'Round ' + t.round.replace('R', '')}{' '}
+                  : t.status === 'relocated'
+                    ? '异地承办站 · 本站承办其他大奖赛'
+                    : t.round === '—'
+                      ? '赛道条目'
+                      : 'Round ' + t.round.replace('R', '')}{' '}
               · {t.kindDisplay}
             </span>
             <h1>{t.name_zh}</h1>
@@ -294,6 +319,11 @@ function TrackBody({
         {t.status === 'subject-to-homologation' && (
           <GlassCard material="tinted" className="note" style={{ marginBottom: 14 }}>
             本站已列入 {S.season.year} 赛历，但赛道须通过 FIA 认证后方可正式生效；以下数据按已公布的赛道布局整理，认证结果以 FIA 后续公告为准。
+          </GlassCard>
+        )}
+        {t.status === 'relocated' && (
+          <GlassCard material="tinted" className="note" style={{ marginBottom: 14 }}>
+            本站为异地承办站：{S.season.year} 年巴林大奖赛改由马来西亚雪邦赛道承办（本站条目即按该站呈现）；以下为雪邦赛道本身的规格数据。
           </GlassCard>
         )}
         {!t.metrics && (

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search } from 'lucide-react'
-import { ArchChip, LoadError, Loading } from '@/components/common'
+import { ArchChip, LoadError, Loading, StaleBanner } from '@/components/common'
 import { GlassButton, GlassCard, GlassSearch } from '@/components/ui/glass'
 import { ARCH, assetUrl, km, type SeasonData } from '@/lib/data'
 import { useSeason } from '@/lib/hooks'
@@ -15,13 +15,18 @@ export function HomePage({
   routeFor: (p: string) => string
   go: (hash: string) => void
 }) {
-  const { data: S, error } = useSeason(year)
+  const { data: S, error, stale, reload } = useSeason(year)
   useEffect(() => {
     document.title = 'ApexAtlas · F1 赛道新手手册'
   }, [])
-  if (error) return <LoadError error={error} />
+  if (error) return <LoadError error={error} onRetry={reload} />
   if (!S) return <Loading />
-  return <HomeBody S={S} routeFor={routeFor} go={go} />
+  return (
+    <>
+      {stale && <StaleBanner onRetry={reload} />}
+      <HomeBody S={S} routeFor={routeFor} go={go} />
+    </>
+  )
 }
 
 function HomeBody({
@@ -37,11 +42,15 @@ function HomeBody({
   const [f, setF] = useState('all')
   const [q, setQ] = useState('')
 
-  const sprints = ts.filter((t) => t.sprint).length
+  // FM-01: headline statistics describe the races that actually happen —
+  // cancelled rounds are filtered out BEFORE counting / taking extremes
+  // (previously the longest-track stat named a cancelled round).
+  const active = ts.filter((t) => t.status !== 'cancelled')
+  const sprints = active.filter((t) => t.sprint).length
   const corners = ts.reduce((a, t) => a + (t.hotspots ?? t.corners_total), 0)
-  const roundsN = ts.filter((t) => t.status !== 'cancelled').length
-  const longest = ts.reduce((a, t) => (t.length_km > a.length_km ? t : a))
-  const shortest = ts.reduce((a, t) => (t.length_km < a.length_km ? t : a))
+  const roundsN = active.length
+  const longest = active.reduce((a, t) => (t.length_km > a.length_km ? t : a))
+  const shortest = active.reduce((a, t) => (t.length_km < a.length_km ? t : a))
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase()
@@ -155,7 +164,8 @@ function HomeBody({
           {S.tracks.length} 张地图 = 本赛季 {roundsN} 站大奖赛
           {ts.some((t) => t.status === 'cancelled') ? ' + 已取消分站（已标注、作为赛道范例保留）' : ''}
           。可点击弯角共 {corners} 个
-          {ts.some((t) => t.status === 'subject-to-homologation') ? '；其中土耳其站须通过 FIA 赛道认证后生效' : ''}。
+          {ts.some((t) => t.status === 'subject-to-homologation') ? '；其中土耳其站须通过 FIA 赛道认证后生效' : ''}
+          {ts.some((t) => t.status === 'relocated') ? '；其中巴林大奖赛为异地承办站，改由马来西亚雪邦赛道举行' : ''}。
         </p>
         <div className="filters">
           <GlassButton

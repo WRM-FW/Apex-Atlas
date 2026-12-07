@@ -311,7 +311,7 @@
  "map": {
   "file": "assets/maps/silverstone.webp",
   "thumb": "assets/maps/silverstone_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

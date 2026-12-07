@@ -1,8 +1,8 @@
 {
  "id": "silverstone",
  "source": "11_GreatBritain_Silverstone.png",
- "w": 3840,
- "h": 2160,
+ "w": 1600,
+ "h": 900,
  "corners": [
   {
    "n": "1",

@@ -21,9 +21,9 @@
   "guide_total": 18
  },
  "record": {
-  "time": "1:30.983",
-  "driver": "L. Hamilton",
-  "year": 2019
+  "time": "1:30.965",
+  "driver": "K. Antonelli",
+  "year": 2025
  },
  "metrics": {
   "downforce": [
@@ -335,7 +335,7 @@
  "map": {
   "file": "assets/maps/suzuka.webp",
   "thumb": "assets/maps/suzuka_thumb.webp",
-  "w": 3840,
-  "h": 2160
+  "w": 1600,
+  "h": 900
  }
 }

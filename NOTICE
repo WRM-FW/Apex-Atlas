@@ -1,0 +1,38 @@
+ApexAtlas — third-party notices
+================================
+
+This project builds on the following third-party components. License texts
+ship inside each package under node_modules/ (see each package's LICENSE
+file); this file is an index, not a substitute for those texts.
+
+Runtime / build dependencies (from package.json)
+------------------------------------------------
+- react, react-dom — MIT License (Meta Platforms, Inc.)
+- @ui-sdk/core 0.1.0-beta.13 — liquid-glass UI SDK; license: see the
+  package's own LICENSE file in node_modules/@ui-sdk/core.
+- lucide-react — ISC License (Lucide contributors)
+- vite, @vitejs/plugin-react, tailwindcss, @tailwindcss/vite,
+  typescript, oxlint — MIT / Apache-2.0 (see each package's LICENSE)
+
+Vendored components
+-------------------
+- src/components/ui/ contains UI components copied from the shadcn/ui
+  collection and adapted to this project's glass design system
+  (MIT License, shadcn). The underlying primitives come from the
+  packages listed above.
+
+Content assets (not code)
+-------------------------
+- Track map artwork in assets/maps/ and assets/dim/ is Formula 1 official
+  artwork, © Formula 1. Used on this site for track education purposes
+  only, with attribution shown on the site's data page; it is NOT covered
+  by this project's license.
+- Flag emoji and typefaces render through the visitor's operating system;
+  no font files are bundled.
+
+To verify before relying on this file
+-------------------------------------
+- The exact license of @ui-sdk/core 0.1.0-beta.13 (marked 待核实): confirm
+  the LICENSE file bundled with the installed package.
+- Whether any additional shadcn/ui upstream notices apply to the adapted
+  components in src/components/ui/ (marked 待核实).

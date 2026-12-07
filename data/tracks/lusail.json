@@ -21,9 +21,9 @@
   "guide_total": 16
  },
  "record": {
-  "time": "1:24.319",
-  "driver": "M. Verstappen",
-  "year": 2023
+  "time": "1:22.384",
+  "driver": "L. Norris",
+  "year": 2024
  },
  "metrics": {
   "downforce": [
@@ -277,7 +277,7 @@
  "map": {
   "file": "assets/maps/lusail.webp",
   "thumb": "assets/maps/lusail_thumb.webp",
-  "w": 1920,
-  "h": 1080
+  "w": 1600,
+  "h": 900
  }
 }

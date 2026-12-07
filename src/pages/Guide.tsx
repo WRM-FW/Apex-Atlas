@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import { LoadError, Loading } from '@/components/common'
+import { LoadError, Loading, StaleBanner } from '@/components/common'
 import { GlassButton, GlassCard } from '@/components/ui/glass'
 import type { SeasonYear } from '@/lib/data'
 import { useSeason } from '@/lib/hooks'
 
 export function GuidePage({ year }: { year: SeasonYear }) {
-  const { data: S, error } = useSeason(year)
+  const { data: S, error, stale, reload } = useSeason(year)
   const [open, setOpen] = useState(0)
   const [cat, setCat] = useState('全部')
 
@@ -18,13 +18,14 @@ export function GuidePage({ year }: { year: SeasonYear }) {
     return ['全部', ...S.glossary.map((g) => g.cat).filter((v, i, a) => a.indexOf(v) === i)]
   }, [S])
 
-  if (error) return <LoadError error={error} />
+  if (error) return <LoadError error={error} onRetry={reload} />
   if (!S) return <Loading />
 
   const rows = S.glossary.filter((g) => cat === '全部' || g.cat === cat)
 
   return (
     <>
+      {stale && <StaleBanner onRetry={reload} />}
       <div className="hero fade" style={{ paddingBottom: 6 }}>
         <span className="eyebrow">Beginner guide · {S.season.year}</span>
         <h1>三分钟搞懂 {S.season.year} 的规则</h1>

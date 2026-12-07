@@ -1,8 +1,8 @@
 {
  "id": "cota",
  "source": "19_USA_Austin_COTA.png",
- "w": 1920,
- "h": 1080,
+ "w": 1600,
+ "h": 900,
  "corners": [
   {
    "n": "1",
