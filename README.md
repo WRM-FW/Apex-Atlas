@@ -1,5 +1,13 @@
 # ApexAtlas · F1 赛道新手手册（2026 / 2027）
 
+<p align="center">
+  <a href="https://img.shields.io/badge/React-19-61DAFB"><img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=222" alt="React 19"></a>
+  <a href="https://img.shields.io/badge/TypeScript-5-3178C6"><img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://img.shields.io/badge/Vite-Build-646CFF"><img src="https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white" alt="Vite"></a>
+  <a href="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4"><img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
+  <a href="https://img.shields.io/badge/Data-Static%20JSON-555"><img src="https://img.shields.io/badge/Data-Static%20JSON-555" alt="Static Data"></a>
+</p>
+
 用官方风格赛道地图，带 F1 新手逐弯看懂每条赛道的布局、赛段特性与关键数据。站点内含 2026、2027 两个赛季，页头可切换。
 
 **在线地址：**
